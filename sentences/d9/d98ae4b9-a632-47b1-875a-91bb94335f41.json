@@ -1,102 +1,102 @@
 {
-  "corpusQuestion": "",
-  "corpusAnswer": "",
-  "comments": "",
-  "reading": "",
-  "audio": [],
-  "screenshots": [],
-  "configuration": {
-    "highlightedWords": [],
-    "incorrectMatches": [],
-    "hiddenMatches": []
+  "CorpusQuestion": "",
+  "CorpusAnswer": "",
+  "Comments": "",
+  "Reading": "",
+  "Audio": [],
+  "Screenshots": [],
+  "Configuration": {
+    "HighlightedWords": [],
+    "IncorrectMatches": [],
+    "HiddenMatches": []
   },
-  "parsingResult": {
-    "sentence": "くる",
-    "parserVersion": "text_analysis_0.1",
-    "parsedWords": [
+  "ParsingResult": {
+    "Sentence": "くる",
+    "ParserVersion": "text_analysis_0.1",
+    "ParsedWords": [
       {
-        "variant": "S",
-        "startIndex": 0,
-        "isDisplayed": true,
-        "parsedForm": "くる",
-        "vocabId": "d4e15e58-9e91-4b57-8b27-36a2254af928"
+        "Variant": "S",
+        "StartIndex": 0,
+        "IsDisplayed": true,
+        "ParsedForm": "くる",
+        "VocabId": "d4e15e58-9e91-4b57-8b27-36a2254af928"
       },
       {
-        "variant": "B",
-        "startIndex": 0,
-        "isDisplayed": false,
-        "parsedForm": "くる",
-        "vocabId": "d4e15e58-9e91-4b57-8b27-36a2254af928"
+        "Variant": "B",
+        "StartIndex": 0,
+        "IsDisplayed": false,
+        "ParsedForm": "くる",
+        "VocabId": "d4e15e58-9e91-4b57-8b27-36a2254af928"
       },
       {
-        "variant": "B",
-        "startIndex": 1,
-        "isDisplayed": true,
-        "parsedForm": "う",
-        "vocabId": "dcca0586-d8a4-4281-9f5f-a50f58a75fb2"
+        "Variant": "B",
+        "StartIndex": 1,
+        "IsDisplayed": true,
+        "ParsedForm": "う",
+        "VocabId": "dcca0586-d8a4-4281-9f5f-a50f58a75fb2"
       }
     ]
   },
-  "sourceName": "",
-  "sourceData": {
-    "question": "くる",
-    "answer": "",
-    "comments": "",
-    "externalId": "",
-    "audio": [],
-    "screenshots": []
+  "SourceName": "",
+  "SourceData": {
+    "Question": "くる",
+    "Answer": "",
+    "Comments": "",
+    "ExternalId": "",
+    "Audio": [],
+    "Screenshots": []
   },
-  "parsingCase": {
-    "name": "dictionary form splitting",
-    "why": "Converted from SentenceAnalysisViewModelWithSelectDataTests.DictionaryFormSplitting, against vocab copied by hand, expected the breakdown to display: くる | う.",
-    "verdictOnTheDisplayedVocab": "verified",
-    "expected": {
-      "parsedWords": [
+  "ParsingCase": {
+    "Name": "dictionary form splitting",
+    "Why": "Converted from SentenceAnalysisViewModelWithSelectDataTests.DictionaryFormSplitting, against vocab copied by hand, expected the breakdown to display: くる | う.",
+    "VerdictOnTheDisplayedVocab": "verified",
+    "Expected": {
+      "ParsedWords": [
         {
-          "variant": "S",
-          "startIndex": 0,
-          "isDisplayed": true,
-          "parsedForm": "くる",
-          "vocabId": "d4e15e58-9e91-4b57-8b27-36a2254af928"
+          "Variant": "S",
+          "StartIndex": 0,
+          "IsDisplayed": true,
+          "ParsedForm": "くる",
+          "VocabId": "d4e15e58-9e91-4b57-8b27-36a2254af928"
         },
         {
-          "variant": "B",
-          "startIndex": 0,
-          "isDisplayed": false,
-          "parsedForm": "くる",
-          "vocabId": "d4e15e58-9e91-4b57-8b27-36a2254af928"
+          "Variant": "B",
+          "StartIndex": 0,
+          "IsDisplayed": false,
+          "ParsedForm": "くる",
+          "VocabId": "d4e15e58-9e91-4b57-8b27-36a2254af928"
         },
         {
-          "variant": "B",
-          "startIndex": 1,
-          "isDisplayed": true,
-          "parsedForm": "う",
-          "vocabId": "dcca0586-d8a4-4281-9f5f-a50f58a75fb2"
+          "Variant": "B",
+          "StartIndex": 1,
+          "IsDisplayed": true,
+          "ParsedForm": "う",
+          "VocabId": "dcca0586-d8a4-4281-9f5f-a50f58a75fb2"
         }
       ],
-      "breakdowns": [
+      "Breakdowns": [
         {
-          "options": {},
-          "displayedWords": [
+          "Options": {},
+          "DisplayedWords": [
             {
-              "form": "くる",
-              "startIndex": 0,
-              "variant": "S",
-              "isEmergencyDisplayed": false,
-              "vocabId": "d4e15e58-9e91-4b57-8b27-36a2254af928"
+              "Form": "くる",
+              "StartIndex": 0,
+              "Variant": "S",
+              "IsEmergencyDisplayed": false,
+              "VocabId": "d4e15e58-9e91-4b57-8b27-36a2254af928"
             },
             {
-              "form": "う",
-              "startIndex": 1,
-              "variant": "B",
-              "isEmergencyDisplayed": false,
-              "vocabId": "dcca0586-d8a4-4281-9f5f-a50f58a75fb2"
+              "Form": "う",
+              "StartIndex": 1,
+              "Variant": "B",
+              "IsEmergencyDisplayed": false,
+              "VocabId": "dcca0586-d8a4-4281-9f5f-a50f58a75fb2"
             }
           ]
         }
       ]
     }
   },
-  "id": "d98ae4b9-a632-47b1-875a-91bb94335f41",
-  "tags": []
+  "Id": "d98ae4b9-a632-47b1-875a-91bb94335f41",
+  "Tags": []
 }

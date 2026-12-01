@@ -1,105 +1,105 @@
 {
-  "corpusQuestion": "",
-  "corpusAnswer": "",
-  "comments": "",
-  "reading": "",
-  "audio": [
+  "CorpusQuestion": "",
+  "CorpusAnswer": "",
+  "Comments": "",
+  "Reading": "",
+  "Audio": [
     {
-      "fileName": "hypertts-1048f1a935159ed08c34e3163b1fc644302041f19e02011c505c0663.mp3",
-      "isOurs": true,
-      "isTextToSpeech": true,
-      "textToSpeechVoice": "Azure ja-JP-ShioriNeural",
-      "voiceGender": "female"
+      "FileName": "hypertts-1048f1a935159ed08c34e3163b1fc644302041f19e02011c505c0663.mp3",
+      "IsOurs": true,
+      "IsTextToSpeech": true,
+      "TextToSpeechVoice": "Azure ja-JP-ShioriNeural",
+      "VoiceGender": "female"
     }
   ],
-  "screenshots": [],
-  "configuration": {
-    "highlightedWords": [
+  "Screenshots": [],
+  "Configuration": {
+    "HighlightedWords": [
       "昨日"
     ],
-    "incorrectMatches": [],
-    "hiddenMatches": []
+    "IncorrectMatches": [],
+    "HiddenMatches": []
   },
-  "parsingResult": {
-    "sentence": "昨日はジムに行きました。",
-    "parserVersion": "text_analysis_0.1",
-    "parsedWords": [
+  "ParsingResult": {
+    "Sentence": "昨日はジムに行きました。",
+    "ParserVersion": "text_analysis_0.1",
+    "ParsedWords": [
       {
-        "variant": "S",
-        "startIndex": 0,
-        "isDisplayed": true,
-        "parsedForm": "昨日",
-        "vocabId": "c0696f66-c9bc-4369-9aa6-c00fd1fa1767"
+        "Variant": "S",
+        "StartIndex": 0,
+        "IsDisplayed": true,
+        "ParsedForm": "昨日",
+        "VocabId": "c0696f66-c9bc-4369-9aa6-c00fd1fa1767"
       },
       {
-        "variant": "S",
-        "startIndex": 2,
-        "isDisplayed": true,
-        "parsedForm": "は",
-        "vocabId": "825f4f56-9e9b-4eb9-92e2-099dc6d0c677"
+        "Variant": "S",
+        "StartIndex": 2,
+        "IsDisplayed": true,
+        "ParsedForm": "は",
+        "VocabId": "825f4f56-9e9b-4eb9-92e2-099dc6d0c677"
       },
       {
-        "variant": "S",
-        "startIndex": 3,
-        "isDisplayed": true,
-        "parsedForm": "ジム",
-        "vocabId": "cfd727b6-2202-48fa-80e9-f34bd667b902"
+        "Variant": "S",
+        "StartIndex": 3,
+        "IsDisplayed": true,
+        "ParsedForm": "ジム",
+        "VocabId": "cfd727b6-2202-48fa-80e9-f34bd667b902"
       },
       {
-        "variant": "B",
-        "startIndex": 5,
-        "isDisplayed": true,
-        "parsedForm": "に行く",
-        "vocabId": "437b78a2-44ee-40a7-b677-0ddc46544b31"
+        "Variant": "B",
+        "StartIndex": 5,
+        "IsDisplayed": true,
+        "ParsedForm": "に行く",
+        "VocabId": "437b78a2-44ee-40a7-b677-0ddc46544b31"
       },
       {
-        "variant": "S",
-        "startIndex": 5,
-        "isDisplayed": false,
-        "parsedForm": "に",
-        "vocabId": "7391aab7-d24e-4260-8395-e7b757406ef6"
+        "Variant": "S",
+        "StartIndex": 5,
+        "IsDisplayed": false,
+        "ParsedForm": "に",
+        "VocabId": "7391aab7-d24e-4260-8395-e7b757406ef6"
       },
       {
-        "variant": "B",
-        "startIndex": 6,
-        "isDisplayed": false,
-        "parsedForm": "行く",
-        "vocabId": "2043af67-882f-4b7f-9e91-5d0daa10eaf0"
+        "Variant": "B",
+        "StartIndex": 6,
+        "IsDisplayed": false,
+        "ParsedForm": "行く",
+        "VocabId": "2043af67-882f-4b7f-9e91-5d0daa10eaf0"
       },
       {
-        "variant": "S",
-        "startIndex": 8,
-        "isDisplayed": true,
-        "parsedForm": "ました",
-        "vocabId": "2fc554c4-3ab8-4755-91a9-5ec2a38a5dde"
+        "Variant": "S",
+        "StartIndex": 8,
+        "IsDisplayed": true,
+        "ParsedForm": "ました",
+        "VocabId": "2fc554c4-3ab8-4755-91a9-5ec2a38a5dde"
       },
       {
-        "variant": "B",
-        "startIndex": 8,
-        "isDisplayed": false,
-        "parsedForm": "ます",
-        "vocabId": "d3765dc0-d7b5-439a-81ab-84ba2f89b7b7"
+        "Variant": "B",
+        "StartIndex": 8,
+        "IsDisplayed": false,
+        "ParsedForm": "ます",
+        "VocabId": "d3765dc0-d7b5-439a-81ab-84ba2f89b7b7"
       },
       {
-        "variant": "S",
-        "startIndex": 10,
-        "isDisplayed": false,
-        "parsedForm": "た",
-        "vocabId": "8ee8e382-e65c-4af4-81b6-ccd55babc91f"
+        "Variant": "S",
+        "StartIndex": 10,
+        "IsDisplayed": false,
+        "ParsedForm": "た",
+        "VocabId": "8ee8e382-e65c-4af4-81b6-ccd55babc91f"
       }
     ]
   },
-  "sourceName": "",
-  "sourceData": {
-    "question": "昨日はジムに行きました。",
-    "answer": "I went to the gym yesterday.",
-    "comments": "",
-    "externalId": "",
-    "audio": [],
-    "screenshots": []
+  "SourceName": "",
+  "SourceData": {
+    "Question": "昨日はジムに行きました。",
+    "Answer": "I went to the gym yesterday.",
+    "Comments": "",
+    "ExternalId": "",
+    "Audio": [],
+    "Screenshots": []
   },
-  "id": "8d3e27e0-bb41-4b19-a81f-6b298d0ec114",
-  "tags": [
+  "Id": "8d3e27e0-bb41-4b19-a81f-6b298d0ec114",
+  "Tags": [
     "source::wani::current"
   ]
 }

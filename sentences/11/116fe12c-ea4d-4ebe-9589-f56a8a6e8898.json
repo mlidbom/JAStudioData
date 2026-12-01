@@ -1,105 +1,105 @@
 {
-  "corpusQuestion": "",
-  "corpusAnswer": "",
-  "comments": "",
-  "reading": "",
-  "audio": [
+  "CorpusQuestion": "",
+  "CorpusAnswer": "",
+  "Comments": "",
+  "Reading": "",
+  "Audio": [
     {
-      "fileName": "hypertts-b4540acf35529eea05f5c22c71e96ba0ad19bce66a5c034b5c4af95d.mp3",
-      "isOurs": true,
-      "isTextToSpeech": true,
-      "textToSpeechVoice": "Azure ja-JP-ShioriNeural",
-      "voiceGender": "female"
+      "FileName": "hypertts-b4540acf35529eea05f5c22c71e96ba0ad19bce66a5c034b5c4af95d.mp3",
+      "IsOurs": true,
+      "IsTextToSpeech": true,
+      "TextToSpeechVoice": "Azure ja-JP-ShioriNeural",
+      "VoiceGender": "female"
     }
   ],
-  "screenshots": [],
-  "configuration": {
-    "highlightedWords": [
+  "Screenshots": [],
+  "Configuration": {
+    "HighlightedWords": [
       "必ず"
     ],
-    "incorrectMatches": [],
-    "hiddenMatches": []
+    "IncorrectMatches": [],
+    "HiddenMatches": []
   },
-  "parsingResult": {
-    "sentence": "必ず毎日歩くことが大切です。",
-    "parserVersion": "text_analysis_0.1",
-    "parsedWords": [
+  "ParsingResult": {
+    "Sentence": "必ず毎日歩くことが大切です。",
+    "ParserVersion": "text_analysis_0.1",
+    "ParsedWords": [
       {
-        "variant": "S",
-        "startIndex": 0,
-        "isDisplayed": true,
-        "parsedForm": "必ず",
-        "vocabId": "07f80bed-d68e-494e-9aec-3ddae4b60cb1"
+        "Variant": "S",
+        "StartIndex": 0,
+        "IsDisplayed": true,
+        "ParsedForm": "必ず",
+        "VocabId": "07f80bed-d68e-494e-9aec-3ddae4b60cb1"
       },
       {
-        "variant": "S",
-        "startIndex": 2,
-        "isDisplayed": true,
-        "parsedForm": "毎日",
-        "vocabId": "b3b2c379-fab6-4ef1-b7b4-8facbcb0f0fc"
+        "Variant": "S",
+        "StartIndex": 2,
+        "IsDisplayed": true,
+        "ParsedForm": "毎日",
+        "VocabId": "b3b2c379-fab6-4ef1-b7b4-8facbcb0f0fc"
       },
       {
-        "variant": "S",
-        "startIndex": 4,
-        "isDisplayed": true,
-        "parsedForm": "歩く",
-        "vocabId": "69352f88-1403-42ef-aeeb-d44e30c0b567"
+        "Variant": "S",
+        "StartIndex": 4,
+        "IsDisplayed": true,
+        "ParsedForm": "歩く",
+        "VocabId": "69352f88-1403-42ef-aeeb-d44e30c0b567"
       },
       {
-        "variant": "B",
-        "startIndex": 4,
-        "isDisplayed": false,
-        "parsedForm": "歩く",
-        "vocabId": "69352f88-1403-42ef-aeeb-d44e30c0b567"
+        "Variant": "B",
+        "StartIndex": 4,
+        "IsDisplayed": false,
+        "ParsedForm": "歩く",
+        "VocabId": "69352f88-1403-42ef-aeeb-d44e30c0b567"
       },
       {
-        "variant": "B",
-        "startIndex": 5,
-        "isDisplayed": true,
-        "parsedForm": "う",
-        "vocabId": "dcca0586-d8a4-4281-9f5f-a50f58a75fb2"
+        "Variant": "B",
+        "StartIndex": 5,
+        "IsDisplayed": true,
+        "ParsedForm": "う",
+        "VocabId": "dcca0586-d8a4-4281-9f5f-a50f58a75fb2"
       },
       {
-        "variant": "S",
-        "startIndex": 6,
-        "isDisplayed": true,
-        "parsedForm": "こと",
-        "vocabId": "84239620-4846-43bd-92c3-a14e405883ab"
+        "Variant": "S",
+        "StartIndex": 6,
+        "IsDisplayed": true,
+        "ParsedForm": "こと",
+        "VocabId": "84239620-4846-43bd-92c3-a14e405883ab"
       },
       {
-        "variant": "S",
-        "startIndex": 8,
-        "isDisplayed": true,
-        "parsedForm": "が",
-        "vocabId": "2abe98f2-ebd9-4aae-9562-451647960317"
+        "Variant": "S",
+        "StartIndex": 8,
+        "IsDisplayed": true,
+        "ParsedForm": "が",
+        "VocabId": "2abe98f2-ebd9-4aae-9562-451647960317"
       },
       {
-        "variant": "S",
-        "startIndex": 9,
-        "isDisplayed": true,
-        "parsedForm": "大切",
-        "vocabId": "5dbc362a-54f8-4995-994b-d37ff1975aaa"
+        "Variant": "S",
+        "StartIndex": 9,
+        "IsDisplayed": true,
+        "ParsedForm": "大切",
+        "VocabId": "5dbc362a-54f8-4995-994b-d37ff1975aaa"
       },
       {
-        "variant": "S",
-        "startIndex": 11,
-        "isDisplayed": true,
-        "parsedForm": "です",
-        "vocabId": "01fd4128-aa4d-4a4d-a529-1e7a3b5d4a0a"
+        "Variant": "S",
+        "StartIndex": 11,
+        "IsDisplayed": true,
+        "ParsedForm": "です",
+        "VocabId": "01fd4128-aa4d-4a4d-a529-1e7a3b5d4a0a"
       }
     ]
   },
-  "sourceName": "",
-  "sourceData": {
-    "question": "必ず毎日歩くことが大切です。",
-    "answer": "It is important to make sure to walk every day.",
-    "comments": "",
-    "externalId": "",
-    "audio": [],
-    "screenshots": []
+  "SourceName": "",
+  "SourceData": {
+    "Question": "必ず毎日歩くことが大切です。",
+    "Answer": "It is important to make sure to walk every day.",
+    "Comments": "",
+    "ExternalId": "",
+    "Audio": [],
+    "Screenshots": []
   },
-  "id": "116fe12c-ea4d-4ebe-9589-f56a8a6e8898",
-  "tags": [
+  "Id": "116fe12c-ea4d-4ebe-9589-f56a8a6e8898",
+  "Tags": [
     "source::wani::current"
   ]
 }

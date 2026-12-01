@@ -1,105 +1,105 @@
 {
-  "corpusQuestion": "",
-  "corpusAnswer": "",
-  "comments": "",
-  "reading": "",
-  "audio": [
+  "CorpusQuestion": "",
+  "CorpusAnswer": "",
+  "Comments": "",
+  "Reading": "",
+  "Audio": [
     {
-      "fileName": "hypertts-a85890cab378175b782ccc1aefa46f8428ae737f6feac784409e9d7d.mp3",
-      "isOurs": true,
-      "isTextToSpeech": true,
-      "textToSpeechVoice": "Azure ja-JP-KeitaNeural",
-      "voiceGender": "male"
+      "FileName": "hypertts-a85890cab378175b782ccc1aefa46f8428ae737f6feac784409e9d7d.mp3",
+      "IsOurs": true,
+      "IsTextToSpeech": true,
+      "TextToSpeechVoice": "Azure ja-JP-KeitaNeural",
+      "VoiceGender": "male"
     }
   ],
-  "screenshots": [],
-  "configuration": {
-    "highlightedWords": [
+  "Screenshots": [],
+  "Configuration": {
+    "HighlightedWords": [
       "肉"
     ],
-    "incorrectMatches": [],
-    "hiddenMatches": []
+    "IncorrectMatches": [],
+    "HiddenMatches": []
   },
-  "parsingResult": {
-    "sentence": "このカレー、肉は入ってますか？",
-    "parserVersion": "text_analysis_0.1",
-    "parsedWords": [
+  "ParsingResult": {
+    "Sentence": "このカレー、肉は入ってますか？",
+    "ParserVersion": "text_analysis_0.1",
+    "ParsedWords": [
       {
-        "variant": "S",
-        "startIndex": 0,
-        "isDisplayed": true,
-        "parsedForm": "この",
-        "vocabId": "e67e8866-8786-4b50-af9c-70a60ce6b1f6"
+        "Variant": "S",
+        "StartIndex": 0,
+        "IsDisplayed": true,
+        "ParsedForm": "この",
+        "VocabId": "e67e8866-8786-4b50-af9c-70a60ce6b1f6"
       },
       {
-        "variant": "S",
-        "startIndex": 2,
-        "isDisplayed": true,
-        "parsedForm": "カレー",
-        "vocabId": "ae6486ca-7779-4219-bec1-bd0a5c4ef504"
+        "Variant": "S",
+        "StartIndex": 2,
+        "IsDisplayed": true,
+        "ParsedForm": "カレー",
+        "VocabId": "ae6486ca-7779-4219-bec1-bd0a5c4ef504"
       },
       {
-        "variant": "S",
-        "startIndex": 6,
-        "isDisplayed": true,
-        "parsedForm": "肉",
-        "vocabId": "b12e70ce-e27b-420d-9874-39698e68bd85"
+        "Variant": "S",
+        "StartIndex": 6,
+        "IsDisplayed": true,
+        "ParsedForm": "肉",
+        "VocabId": "b12e70ce-e27b-420d-9874-39698e68bd85"
       },
       {
-        "variant": "S",
-        "startIndex": 7,
-        "isDisplayed": true,
-        "parsedForm": "は",
-        "vocabId": "825f4f56-9e9b-4eb9-92e2-099dc6d0c677"
+        "Variant": "S",
+        "StartIndex": 7,
+        "IsDisplayed": true,
+        "ParsedForm": "は",
+        "VocabId": "825f4f56-9e9b-4eb9-92e2-099dc6d0c677"
       },
       {
-        "variant": "B",
-        "startIndex": 8,
-        "isDisplayed": true,
-        "parsedForm": "入る",
-        "vocabId": "550a7bf3-49b1-4c1e-bf28-df957562d75d"
+        "Variant": "B",
+        "StartIndex": 8,
+        "IsDisplayed": true,
+        "ParsedForm": "入る",
+        "VocabId": "550a7bf3-49b1-4c1e-bf28-df957562d75d"
       },
       {
-        "variant": "S",
-        "startIndex": 10,
-        "isDisplayed": true,
-        "parsedForm": "てます",
-        "vocabId": "41edcf92-8165-4027-b2d8-be1d2c4dbd78"
+        "Variant": "S",
+        "StartIndex": 10,
+        "IsDisplayed": true,
+        "ParsedForm": "てます",
+        "VocabId": "41edcf92-8165-4027-b2d8-be1d2c4dbd78"
       },
       {
-        "variant": "S",
-        "startIndex": 10,
-        "isDisplayed": false,
-        "parsedForm": "て",
-        "vocabId": "0ecc9765-a0fe-4d19-9237-ef65054420fb"
+        "Variant": "S",
+        "StartIndex": 10,
+        "IsDisplayed": false,
+        "ParsedForm": "て",
+        "VocabId": "0ecc9765-a0fe-4d19-9237-ef65054420fb"
       },
       {
-        "variant": "S",
-        "startIndex": 11,
-        "isDisplayed": false,
-        "parsedForm": "ます",
-        "vocabId": "d3765dc0-d7b5-439a-81ab-84ba2f89b7b7"
+        "Variant": "S",
+        "StartIndex": 11,
+        "IsDisplayed": false,
+        "ParsedForm": "ます",
+        "VocabId": "d3765dc0-d7b5-439a-81ab-84ba2f89b7b7"
       },
       {
-        "variant": "S",
-        "startIndex": 13,
-        "isDisplayed": true,
-        "parsedForm": "か",
-        "vocabId": "fa01f6d1-0021-4f11-a8aa-eb4b0b6bc533"
+        "Variant": "S",
+        "StartIndex": 13,
+        "IsDisplayed": true,
+        "ParsedForm": "か",
+        "VocabId": "fa01f6d1-0021-4f11-a8aa-eb4b0b6bc533"
       }
     ]
   },
-  "sourceName": "",
-  "sourceData": {
-    "question": "このカレー、肉は入ってますか？",
-    "answer": "Does this curry have meat in it?",
-    "comments": "",
-    "externalId": "",
-    "audio": [],
-    "screenshots": []
+  "SourceName": "",
+  "SourceData": {
+    "Question": "このカレー、肉は入ってますか？",
+    "Answer": "Does this curry have meat in it?",
+    "Comments": "",
+    "ExternalId": "",
+    "Audio": [],
+    "Screenshots": []
   },
-  "id": "ccfebf7b-45c3-4ba4-9d43-8852052bee52",
-  "tags": [
+  "Id": "ccfebf7b-45c3-4ba4-9d43-8852052bee52",
+  "Tags": [
     "source::wani::current"
   ]
 }

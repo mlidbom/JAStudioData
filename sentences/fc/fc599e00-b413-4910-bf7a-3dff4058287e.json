@@ -1,96 +1,96 @@
 {
-  "corpusQuestion": "",
-  "corpusAnswer": "",
-  "comments": "",
-  "reading": "あめ が <b>ざあざあ</b> ふって いる",
-  "audio": [],
-  "screenshots": [],
-  "configuration": {
-    "highlightedWords": [
+  "CorpusQuestion": "",
+  "CorpusAnswer": "",
+  "Comments": "",
+  "Reading": "あめ が <b>ざあざあ</b> ふって いる",
+  "Audio": [],
+  "Screenshots": [],
+  "Configuration": {
+    "HighlightedWords": [
       "ざあざあ"
     ],
-    "incorrectMatches": [
+    "IncorrectMatches": [
       {
-        "word": "降って",
-        "index": -1
+        "Word": "降って",
+        "Index": -1
       }
     ],
-    "hiddenMatches": []
+    "HiddenMatches": []
   },
-  "parsingResult": {
-    "sentence": "雨がざあざあ降っている。",
-    "parserVersion": "text_analysis_0.1",
-    "parsedWords": [
+  "ParsingResult": {
+    "Sentence": "雨がざあざあ降っている。",
+    "ParserVersion": "text_analysis_0.1",
+    "ParsedWords": [
       {
-        "variant": "S",
-        "startIndex": 0,
-        "isDisplayed": true,
-        "parsedForm": "雨",
-        "vocabId": "f0f697b4-51cf-467a-855b-dfcba0730fe2"
+        "Variant": "S",
+        "StartIndex": 0,
+        "IsDisplayed": true,
+        "ParsedForm": "雨",
+        "VocabId": "f0f697b4-51cf-467a-855b-dfcba0730fe2"
       },
       {
-        "variant": "S",
-        "startIndex": 1,
-        "isDisplayed": true,
-        "parsedForm": "が",
-        "vocabId": "2abe98f2-ebd9-4aae-9562-451647960317"
+        "Variant": "S",
+        "StartIndex": 1,
+        "IsDisplayed": true,
+        "ParsedForm": "が",
+        "VocabId": "2abe98f2-ebd9-4aae-9562-451647960317"
       },
       {
-        "variant": "S",
-        "startIndex": 2,
-        "isDisplayed": true,
-        "parsedForm": "ざあざあ",
-        "vocabId": "f7edd0cb-8a68-493b-ab38-c4e8fd131b15"
+        "Variant": "S",
+        "StartIndex": 2,
+        "IsDisplayed": true,
+        "ParsedForm": "ざあざあ",
+        "VocabId": "f7edd0cb-8a68-493b-ab38-c4e8fd131b15"
       },
       {
-        "variant": "B",
-        "startIndex": 6,
-        "isDisplayed": true,
-        "parsedForm": "降る",
-        "vocabId": "c868316a-16c1-4ad1-b72f-c92389a5bab2"
+        "Variant": "B",
+        "StartIndex": 6,
+        "IsDisplayed": true,
+        "ParsedForm": "降る",
+        "VocabId": "c868316a-16c1-4ad1-b72f-c92389a5bab2"
       },
       {
-        "variant": "S",
-        "startIndex": 8,
-        "isDisplayed": true,
-        "parsedForm": "ている",
-        "vocabId": "601ea2f0-ede3-4250-841e-60968bb13785"
+        "Variant": "S",
+        "StartIndex": 8,
+        "IsDisplayed": true,
+        "ParsedForm": "ている",
+        "VocabId": "601ea2f0-ede3-4250-841e-60968bb13785"
       },
       {
-        "variant": "S",
-        "startIndex": 8,
-        "isDisplayed": false,
-        "parsedForm": "て",
-        "vocabId": "0ecc9765-a0fe-4d19-9237-ef65054420fb"
+        "Variant": "S",
+        "StartIndex": 8,
+        "IsDisplayed": false,
+        "ParsedForm": "て",
+        "VocabId": "0ecc9765-a0fe-4d19-9237-ef65054420fb"
       },
       {
-        "variant": "S",
-        "startIndex": 9,
-        "isDisplayed": false,
-        "parsedForm": "いる",
-        "vocabId": "8211800d-5642-41a5-b7e6-184e6d052d66"
+        "Variant": "S",
+        "StartIndex": 9,
+        "IsDisplayed": false,
+        "ParsedForm": "いる",
+        "VocabId": "8211800d-5642-41a5-b7e6-184e6d052d66"
       }
     ]
   },
-  "sourceName": "",
-  "sourceData": {
-    "question": "雨が<b>ざあざあ</b>降っている。",
-    "answer": "It's pouring.",
-    "comments": "",
-    "externalId": "sentence:250675",
-    "audio": [
+  "SourceName": "",
+  "SourceData": {
+    "Question": "雨が<b>ざあざあ</b>降っている。",
+    "Answer": "It's pouring.",
+    "Comments": "",
+    "ExternalId": "sentence:250675",
+    "Audio": [
       {
-        "fileName": "ed2bbc09ff7e6722684060940cf20bff.mp3"
+        "FileName": "ed2bbc09ff7e6722684060940cf20bff.mp3"
       }
     ],
-    "screenshots": [
+    "Screenshots": [
       {
-        "fileName": "19f7eac4fba4fd711e2fac72b8c68085.jpg"
+        "FileName": "19f7eac4fba4fd711e2fac72b8c68085.jpg"
       }
     ]
   },
-  "id": "fc599e00-b413-4910-bf7a-3dff4058287e",
-  "tags": [
+  "Id": "fc599e00-b413-4910-bf7a-3dff4058287e",
+  "Tags": [
     "-::sentence::uses::incorrect-matches",
     "source::core2000::step10"
   ]

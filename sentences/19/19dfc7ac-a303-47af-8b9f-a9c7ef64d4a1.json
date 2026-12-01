@@ -1,177 +1,177 @@
 {
-  "corpusQuestion": "",
-  "corpusAnswer": "",
-  "comments": "",
-  "reading": "そうだな",
-  "audio": [],
-  "screenshots": [],
-  "configuration": {
-    "highlightedWords": [],
-    "incorrectMatches": [],
-    "hiddenMatches": []
+  "CorpusQuestion": "",
+  "CorpusAnswer": "",
+  "Comments": "",
+  "Reading": "そうだな",
+  "Audio": [],
+  "Screenshots": [],
+  "Configuration": {
+    "HighlightedWords": [],
+    "IncorrectMatches": [],
+    "HiddenMatches": []
   },
-  "parsingResult": {
-    "sentence": "そうだな",
-    "parserVersion": "text_analysis_0.1",
-    "parsedWords": [
+  "ParsingResult": {
+    "Sentence": "そうだな",
+    "ParserVersion": "text_analysis_0.1",
+    "ParsedWords": [
       {
-        "variant": "S",
-        "startIndex": 0,
-        "isDisplayed": true,
-        "parsedForm": "そうだな",
-        "vocabId": "40270ee4-9b5c-4b22-ae9d-52aaeb60083a"
+        "Variant": "S",
+        "StartIndex": 0,
+        "IsDisplayed": true,
+        "ParsedForm": "そうだな",
+        "VocabId": "40270ee4-9b5c-4b22-ae9d-52aaeb60083a"
       },
       {
-        "variant": "S",
-        "startIndex": 0,
-        "isDisplayed": false,
-        "parsedForm": "そうだ",
-        "vocabId": "ab9096c0-d91c-4874-935b-905aff7fab89"
+        "Variant": "S",
+        "StartIndex": 0,
+        "IsDisplayed": false,
+        "ParsedForm": "そうだ",
+        "VocabId": "ab9096c0-d91c-4874-935b-905aff7fab89"
       },
       {
-        "variant": "S",
-        "startIndex": 0,
-        "isDisplayed": false,
-        "parsedForm": "そう",
-        "vocabId": "44716e6f-ab3a-4065-bb8f-0ef3ca5b05a3"
+        "Variant": "S",
+        "StartIndex": 0,
+        "IsDisplayed": false,
+        "ParsedForm": "そう",
+        "VocabId": "44716e6f-ab3a-4065-bb8f-0ef3ca5b05a3"
       },
       {
-        "variant": "S",
-        "startIndex": 2,
-        "isDisplayed": false,
-        "parsedForm": "だな",
-        "vocabId": "0b569302-ce46-4122-9abe-b2aa8468876d"
+        "Variant": "S",
+        "StartIndex": 2,
+        "IsDisplayed": false,
+        "ParsedForm": "だな",
+        "VocabId": "0b569302-ce46-4122-9abe-b2aa8468876d"
       },
       {
-        "variant": "S",
-        "startIndex": 2,
-        "isDisplayed": false,
-        "parsedForm": "だ",
-        "vocabId": "32d275aa-5811-482d-b2f3-7e6d2080ac53"
+        "Variant": "S",
+        "StartIndex": 2,
+        "IsDisplayed": false,
+        "ParsedForm": "だ",
+        "VocabId": "32d275aa-5811-482d-b2f3-7e6d2080ac53"
       },
       {
-        "variant": "S",
-        "startIndex": 3,
-        "isDisplayed": false,
-        "parsedForm": "な",
-        "vocabId": "89b0d902-b2dd-4f1f-a0dc-4f6565616c64"
+        "Variant": "S",
+        "StartIndex": 3,
+        "IsDisplayed": false,
+        "ParsedForm": "な",
+        "VocabId": "89b0d902-b2dd-4f1f-a0dc-4f6565616c64"
       }
     ]
   },
-  "sourceName": "",
-  "sourceData": {
-    "question": "そうだな",
-    "answer": "I guess.",
-    "comments": "",
-    "externalId": "A_VioletEvergarden_S01_E06_1460",
-    "audio": [
+  "SourceName": "",
+  "SourceData": {
+    "Question": "そうだな",
+    "Answer": "I guess.",
+    "Comments": "",
+    "ExternalId": "A_VioletEvergarden_S01_E06_1460",
+    "Audio": [
       {
-        "fileName": "A_VioletEvergarden_06_0.10.05.250-0.10.06.010.mp3"
+        "FileName": "A_VioletEvergarden_06_0.10.05.250-0.10.06.010.mp3"
       }
     ],
-    "screenshots": [
+    "Screenshots": [
       {
-        "fileName": "A_VioletEvergarden_06_0.10.05.630.jpg"
+        "FileName": "A_VioletEvergarden_06_0.10.05.630.jpg"
       }
     ]
   },
-  "parsingCase": {
-    "name": "require forbid dictionary form head and start",
-    "why": "Converted from SentenceAnalysisViewModelWithSelectDataTests.RequireForbidDictionaryFormHeadAndStart, against vocab copied by hand, expected the breakdown to display: そうだ | な:s.end.",
-    "verdictOnTheDisplayedVocab": "verified",
-    "expected": {
-      "parsedWords": [
+  "ParsingCase": {
+    "Name": "require forbid dictionary form head and start",
+    "Why": "Converted from SentenceAnalysisViewModelWithSelectDataTests.RequireForbidDictionaryFormHeadAndStart, against vocab copied by hand, expected the breakdown to display: そうだ | な:s.end.",
+    "VerdictOnTheDisplayedVocab": "verified",
+    "Expected": {
+      "ParsedWords": [
         {
-          "variant": "S",
-          "startIndex": 0,
-          "isDisplayed": true,
-          "parsedForm": "そうだな",
-          "vocabId": "40270ee4-9b5c-4b22-ae9d-52aaeb60083a"
+          "Variant": "S",
+          "StartIndex": 0,
+          "IsDisplayed": true,
+          "ParsedForm": "そうだな",
+          "VocabId": "40270ee4-9b5c-4b22-ae9d-52aaeb60083a"
         },
         {
-          "variant": "S",
-          "startIndex": 0,
-          "isDisplayed": false,
-          "parsedForm": "そうだ",
-          "vocabId": "ab9096c0-d91c-4874-935b-905aff7fab89"
+          "Variant": "S",
+          "StartIndex": 0,
+          "IsDisplayed": false,
+          "ParsedForm": "そうだ",
+          "VocabId": "ab9096c0-d91c-4874-935b-905aff7fab89"
         },
         {
-          "variant": "S",
-          "startIndex": 0,
-          "isDisplayed": false,
-          "parsedForm": "そう",
-          "vocabId": "44716e6f-ab3a-4065-bb8f-0ef3ca5b05a3"
+          "Variant": "S",
+          "StartIndex": 0,
+          "IsDisplayed": false,
+          "ParsedForm": "そう",
+          "VocabId": "44716e6f-ab3a-4065-bb8f-0ef3ca5b05a3"
         },
         {
-          "variant": "S",
-          "startIndex": 2,
-          "isDisplayed": false,
-          "parsedForm": "だな",
-          "vocabId": "0b569302-ce46-4122-9abe-b2aa8468876d"
+          "Variant": "S",
+          "StartIndex": 2,
+          "IsDisplayed": false,
+          "ParsedForm": "だな",
+          "VocabId": "0b569302-ce46-4122-9abe-b2aa8468876d"
         },
         {
-          "variant": "S",
-          "startIndex": 2,
-          "isDisplayed": false,
-          "parsedForm": "だ",
-          "vocabId": "32d275aa-5811-482d-b2f3-7e6d2080ac53"
+          "Variant": "S",
+          "StartIndex": 2,
+          "IsDisplayed": false,
+          "ParsedForm": "だ",
+          "VocabId": "32d275aa-5811-482d-b2f3-7e6d2080ac53"
         },
         {
-          "variant": "S",
-          "startIndex": 3,
-          "isDisplayed": false,
-          "parsedForm": "な",
-          "vocabId": "89b0d902-b2dd-4f1f-a0dc-4f6565616c64"
+          "Variant": "S",
+          "StartIndex": 3,
+          "IsDisplayed": false,
+          "ParsedForm": "な",
+          "VocabId": "89b0d902-b2dd-4f1f-a0dc-4f6565616c64"
         }
       ],
-      "breakdowns": [
+      "Breakdowns": [
         {
-          "options": {
+          "Options": {
             "hideAllCompounds": false
           },
-          "displayedWords": [
+          "DisplayedWords": [
             {
-              "form": "そうだな",
-              "startIndex": 0,
-              "variant": "S",
-              "isEmergencyDisplayed": false,
-              "vocabId": "40270ee4-9b5c-4b22-ae9d-52aaeb60083a"
+              "Form": "そうだな",
+              "StartIndex": 0,
+              "Variant": "S",
+              "IsEmergencyDisplayed": false,
+              "VocabId": "40270ee4-9b5c-4b22-ae9d-52aaeb60083a"
             }
           ]
         },
         {
-          "options": {
+          "Options": {
             "hideAllCompounds": true
           },
-          "displayedWords": [
+          "DisplayedWords": [
             {
-              "form": "そう",
-              "startIndex": 0,
-              "variant": "S",
-              "isEmergencyDisplayed": false,
-              "vocabId": "44716e6f-ab3a-4065-bb8f-0ef3ca5b05a3"
+              "Form": "そう",
+              "StartIndex": 0,
+              "Variant": "S",
+              "IsEmergencyDisplayed": false,
+              "VocabId": "44716e6f-ab3a-4065-bb8f-0ef3ca5b05a3"
             },
             {
-              "form": "だ",
-              "startIndex": 2,
-              "variant": "S",
-              "isEmergencyDisplayed": false,
-              "vocabId": "32d275aa-5811-482d-b2f3-7e6d2080ac53"
+              "Form": "だ",
+              "StartIndex": 2,
+              "Variant": "S",
+              "IsEmergencyDisplayed": false,
+              "VocabId": "32d275aa-5811-482d-b2f3-7e6d2080ac53"
             },
             {
-              "form": "な",
-              "startIndex": 3,
-              "variant": "S",
-              "isEmergencyDisplayed": false,
-              "vocabId": "89b0d902-b2dd-4f1f-a0dc-4f6565616c64"
+              "Form": "な",
+              "StartIndex": 3,
+              "Variant": "S",
+              "IsEmergencyDisplayed": false,
+              "VocabId": "89b0d902-b2dd-4f1f-a0dc-4f6565616c64"
             }
           ]
         }
       ]
     }
   },
-  "id": "19dfc7ac-a303-47af-8b9f-a9c7ef64d4a1",
-  "tags": [
+  "Id": "19dfc7ac-a303-47af-8b9f-a9c7ef64d4a1",
+  "Tags": [
     "source::anime::violet::06"
   ]
 }

@@ -1,123 +1,123 @@
 {
-  "corpusQuestion": "",
-  "corpusAnswer": "",
-  "comments": "",
-  "reading": "",
-  "audio": [],
-  "screenshots": [],
-  "configuration": {
-    "highlightedWords": [],
-    "incorrectMatches": [],
-    "hiddenMatches": []
+  "CorpusQuestion": "",
+  "CorpusAnswer": "",
+  "Comments": "",
+  "Reading": "",
+  "Audio": [],
+  "Screenshots": [],
+  "Configuration": {
+    "HighlightedWords": [],
+    "IncorrectMatches": [],
+    "HiddenMatches": []
   },
-  "parsingResult": {
-    "sentence": "食べれる",
-    "parserVersion": "text_analysis_0.1",
-    "parsedWords": [
+  "ParsingResult": {
+    "Sentence": "食べれる",
+    "ParserVersion": "text_analysis_0.1",
+    "ParsedWords": [
       {
-        "variant": "B",
-        "startIndex": 0,
-        "isDisplayed": true,
-        "parsedForm": "食べる",
-        "vocabId": "5118b117-8c7a-4921-a78b-2b4717227e32"
+        "Variant": "B",
+        "StartIndex": 0,
+        "IsDisplayed": true,
+        "ParsedForm": "食べる",
+        "VocabId": "5118b117-8c7a-4921-a78b-2b4717227e32"
       },
       {
-        "variant": "S",
-        "startIndex": 2,
-        "isDisplayed": true,
-        "parsedForm": "れる",
-        "vocabId": "29e1ed49-f117-4cdd-b63c-320212b0c560"
+        "Variant": "S",
+        "StartIndex": 2,
+        "IsDisplayed": true,
+        "ParsedForm": "れる",
+        "VocabId": "29e1ed49-f117-4cdd-b63c-320212b0c560"
       },
       {
-        "variant": "B",
-        "startIndex": 2,
-        "isDisplayed": false,
-        "parsedForm": "れる",
-        "vocabId": "29e1ed49-f117-4cdd-b63c-320212b0c560"
+        "Variant": "B",
+        "StartIndex": 2,
+        "IsDisplayed": false,
+        "ParsedForm": "れる",
+        "VocabId": "29e1ed49-f117-4cdd-b63c-320212b0c560"
       },
       {
-        "variant": "S",
-        "startIndex": 3,
-        "isDisplayed": true,
-        "parsedForm": "う",
-        "vocabId": "dcca0586-d8a4-4281-9f5f-a50f58a75fb2"
+        "Variant": "S",
+        "StartIndex": 3,
+        "IsDisplayed": true,
+        "ParsedForm": "う",
+        "VocabId": "dcca0586-d8a4-4281-9f5f-a50f58a75fb2"
       }
     ]
   },
-  "sourceName": "",
-  "sourceData": {
-    "question": "食べれる",
-    "answer": "",
-    "comments": "",
-    "externalId": "",
-    "audio": [],
-    "screenshots": []
+  "SourceName": "",
+  "SourceData": {
+    "Question": "食べれる",
+    "Answer": "",
+    "Comments": "",
+    "ExternalId": "",
+    "Audio": [],
+    "Screenshots": []
   },
-  "parsingCase": {
-    "name": "requires e stem",
-    "why": "Converted from SentenceAnalysisViewModelWithSelectDataTests.RequiresEStem, against vocab copied by hand, expected the breakdown to display: 食べる | れる:ichidan | る:う.",
-    "verdictOnTheDisplayedVocab": "verified",
-    "expected": {
-      "parsedWords": [
+  "ParsingCase": {
+    "Name": "requires e stem",
+    "Why": "Converted from SentenceAnalysisViewModelWithSelectDataTests.RequiresEStem, against vocab copied by hand, expected the breakdown to display: 食べる | れる:ichidan | る:う.",
+    "VerdictOnTheDisplayedVocab": "verified",
+    "Expected": {
+      "ParsedWords": [
         {
-          "variant": "B",
-          "startIndex": 0,
-          "isDisplayed": true,
-          "parsedForm": "食べる",
-          "vocabId": "5118b117-8c7a-4921-a78b-2b4717227e32"
+          "Variant": "B",
+          "StartIndex": 0,
+          "IsDisplayed": true,
+          "ParsedForm": "食べる",
+          "VocabId": "5118b117-8c7a-4921-a78b-2b4717227e32"
         },
         {
-          "variant": "S",
-          "startIndex": 2,
-          "isDisplayed": true,
-          "parsedForm": "れる",
-          "vocabId": "29e1ed49-f117-4cdd-b63c-320212b0c560"
+          "Variant": "S",
+          "StartIndex": 2,
+          "IsDisplayed": true,
+          "ParsedForm": "れる",
+          "VocabId": "29e1ed49-f117-4cdd-b63c-320212b0c560"
         },
         {
-          "variant": "B",
-          "startIndex": 2,
-          "isDisplayed": false,
-          "parsedForm": "れる",
-          "vocabId": "29e1ed49-f117-4cdd-b63c-320212b0c560"
+          "Variant": "B",
+          "StartIndex": 2,
+          "IsDisplayed": false,
+          "ParsedForm": "れる",
+          "VocabId": "29e1ed49-f117-4cdd-b63c-320212b0c560"
         },
         {
-          "variant": "S",
-          "startIndex": 3,
-          "isDisplayed": true,
-          "parsedForm": "う",
-          "vocabId": "dcca0586-d8a4-4281-9f5f-a50f58a75fb2"
+          "Variant": "S",
+          "StartIndex": 3,
+          "IsDisplayed": true,
+          "ParsedForm": "う",
+          "VocabId": "dcca0586-d8a4-4281-9f5f-a50f58a75fb2"
         }
       ],
-      "breakdowns": [
+      "Breakdowns": [
         {
-          "options": {},
-          "displayedWords": [
+          "Options": {},
+          "DisplayedWords": [
             {
-              "form": "食べる",
-              "startIndex": 0,
-              "variant": "B",
-              "isEmergencyDisplayed": false,
-              "vocabId": "5118b117-8c7a-4921-a78b-2b4717227e32"
+              "Form": "食べる",
+              "StartIndex": 0,
+              "Variant": "B",
+              "IsEmergencyDisplayed": false,
+              "VocabId": "5118b117-8c7a-4921-a78b-2b4717227e32"
             },
             {
-              "form": "れる",
-              "startIndex": 2,
-              "variant": "S",
-              "isEmergencyDisplayed": false,
-              "vocabId": "29e1ed49-f117-4cdd-b63c-320212b0c560"
+              "Form": "れる",
+              "StartIndex": 2,
+              "Variant": "S",
+              "IsEmergencyDisplayed": false,
+              "VocabId": "29e1ed49-f117-4cdd-b63c-320212b0c560"
             },
             {
-              "form": "う",
-              "startIndex": 3,
-              "variant": "S",
-              "isEmergencyDisplayed": false,
-              "vocabId": "dcca0586-d8a4-4281-9f5f-a50f58a75fb2"
+              "Form": "う",
+              "StartIndex": 3,
+              "Variant": "S",
+              "IsEmergencyDisplayed": false,
+              "VocabId": "dcca0586-d8a4-4281-9f5f-a50f58a75fb2"
             }
           ]
         }
       ]
     }
   },
-  "id": "f8f2342c-5043-4d5d-a011-e8e1fcade774",
-  "tags": []
+  "Id": "f8f2342c-5043-4d5d-a011-e8e1fcade774",
+  "Tags": []
 }

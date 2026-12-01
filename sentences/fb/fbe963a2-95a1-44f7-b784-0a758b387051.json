@@ -1,88 +1,88 @@
 {
-  "corpusQuestion": "",
-  "corpusAnswer": "",
-  "comments": "",
-  "reading": "",
-  "audio": [],
-  "screenshots": [],
-  "configuration": {
-    "highlightedWords": [],
-    "incorrectMatches": [],
-    "hiddenMatches": []
+  "CorpusQuestion": "",
+  "CorpusAnswer": "",
+  "Comments": "",
+  "Reading": "",
+  "Audio": [],
+  "Screenshots": [],
+  "Configuration": {
+    "HighlightedWords": [],
+    "IncorrectMatches": [],
+    "HiddenMatches": []
   },
-  "parsingResult": {
-    "sentence": "はしゃいでる",
-    "parserVersion": "text_analysis_0.1",
-    "parsedWords": [
+  "ParsingResult": {
+    "Sentence": "はしゃいでる",
+    "ParserVersion": "text_analysis_0.1",
+    "ParsedWords": [
       {
-        "variant": "B",
-        "startIndex": 0,
-        "isDisplayed": true,
-        "parsedForm": "はしゃぐ",
-        "vocabId": "809acaca-0917-4c44-8622-ccd47cc6f0fa"
+        "Variant": "B",
+        "StartIndex": 0,
+        "IsDisplayed": true,
+        "ParsedForm": "はしゃぐ",
+        "VocabId": "809acaca-0917-4c44-8622-ccd47cc6f0fa"
       },
       {
-        "variant": "S",
-        "startIndex": 3,
-        "isDisplayed": true,
-        "parsedForm": "いでる",
-        "vocabId": "81fa2832-6803-44e6-aed5-eef013848cf3"
+        "Variant": "S",
+        "StartIndex": 3,
+        "IsDisplayed": true,
+        "ParsedForm": "いでる",
+        "VocabId": "81fa2832-6803-44e6-aed5-eef013848cf3"
       }
     ]
   },
-  "sourceName": "",
-  "sourceData": {
-    "question": "はしゃいでる",
-    "answer": "",
-    "comments": "",
-    "externalId": "",
-    "audio": [],
-    "screenshots": []
+  "SourceName": "",
+  "SourceData": {
+    "Question": "はしゃいでる",
+    "Answer": "",
+    "Comments": "",
+    "ExternalId": "",
+    "Audio": [],
+    "Screenshots": []
   },
-  "parsingCase": {
-    "name": "dictionary form splitting",
-    "why": "Converted from SentenceAnalysisViewModelWithSelectDataTests.DictionaryFormSplitting, against vocab copied by hand, expected the breakdown to display: はしゃぐ | でる.",
-    "verdictOnTheDisplayedVocab": "verified",
-    "expected": {
-      "parsedWords": [
+  "ParsingCase": {
+    "Name": "dictionary form splitting",
+    "Why": "Converted from SentenceAnalysisViewModelWithSelectDataTests.DictionaryFormSplitting, against vocab copied by hand, expected the breakdown to display: はしゃぐ | でる.",
+    "VerdictOnTheDisplayedVocab": "verified",
+    "Expected": {
+      "ParsedWords": [
         {
-          "variant": "B",
-          "startIndex": 0,
-          "isDisplayed": true,
-          "parsedForm": "はしゃぐ",
-          "vocabId": "809acaca-0917-4c44-8622-ccd47cc6f0fa"
+          "Variant": "B",
+          "StartIndex": 0,
+          "IsDisplayed": true,
+          "ParsedForm": "はしゃぐ",
+          "VocabId": "809acaca-0917-4c44-8622-ccd47cc6f0fa"
         },
         {
-          "variant": "S",
-          "startIndex": 3,
-          "isDisplayed": true,
-          "parsedForm": "いでる",
-          "vocabId": "81fa2832-6803-44e6-aed5-eef013848cf3"
+          "Variant": "S",
+          "StartIndex": 3,
+          "IsDisplayed": true,
+          "ParsedForm": "いでる",
+          "VocabId": "81fa2832-6803-44e6-aed5-eef013848cf3"
         }
       ],
-      "breakdowns": [
+      "Breakdowns": [
         {
-          "options": {},
-          "displayedWords": [
+          "Options": {},
+          "DisplayedWords": [
             {
-              "form": "はしゃぐ",
-              "startIndex": 0,
-              "variant": "B",
-              "isEmergencyDisplayed": false,
-              "vocabId": "809acaca-0917-4c44-8622-ccd47cc6f0fa"
+              "Form": "はしゃぐ",
+              "StartIndex": 0,
+              "Variant": "B",
+              "IsEmergencyDisplayed": false,
+              "VocabId": "809acaca-0917-4c44-8622-ccd47cc6f0fa"
             },
             {
-              "form": "いでる",
-              "startIndex": 3,
-              "variant": "S",
-              "isEmergencyDisplayed": false,
-              "vocabId": "81fa2832-6803-44e6-aed5-eef013848cf3"
+              "Form": "いでる",
+              "StartIndex": 3,
+              "Variant": "S",
+              "IsEmergencyDisplayed": false,
+              "VocabId": "81fa2832-6803-44e6-aed5-eef013848cf3"
             }
           ]
         }
       ]
     }
   },
-  "id": "fbe963a2-95a1-44f7-b784-0a758b387051",
-  "tags": []
+  "Id": "fbe963a2-95a1-44f7-b784-0a758b387051",
+  "Tags": []
 }

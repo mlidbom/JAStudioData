@@ -1,160 +1,160 @@
 {
-  "corpusQuestion": "",
-  "corpusAnswer": "",
-  "comments": "",
-  "reading": "",
-  "audio": [],
-  "screenshots": [],
-  "configuration": {
-    "highlightedWords": [],
-    "incorrectMatches": [],
-    "hiddenMatches": []
+  "CorpusQuestion": "",
+  "CorpusAnswer": "",
+  "Comments": "",
+  "Reading": "",
+  "Audio": [],
+  "Screenshots": [],
+  "Configuration": {
+    "HighlightedWords": [],
+    "IncorrectMatches": [],
+    "HiddenMatches": []
   },
-  "parsingResult": {
-    "sentence": "食べる以上",
-    "parserVersion": "text_analysis_0.1",
-    "parsedWords": [
+  "ParsingResult": {
+    "Sentence": "食べる以上",
+    "ParserVersion": "text_analysis_0.1",
+    "ParsedWords": [
       {
-        "variant": "S",
-        "startIndex": 0,
-        "isDisplayed": true,
-        "parsedForm": "食べる",
-        "vocabId": "5118b117-8c7a-4921-a78b-2b4717227e32"
+        "Variant": "S",
+        "StartIndex": 0,
+        "IsDisplayed": true,
+        "ParsedForm": "食べる",
+        "VocabId": "5118b117-8c7a-4921-a78b-2b4717227e32"
       },
       {
-        "variant": "B",
-        "startIndex": 0,
-        "isDisplayed": false,
-        "parsedForm": "食べる",
-        "vocabId": "5118b117-8c7a-4921-a78b-2b4717227e32"
+        "Variant": "B",
+        "StartIndex": 0,
+        "IsDisplayed": false,
+        "ParsedForm": "食べる",
+        "VocabId": "5118b117-8c7a-4921-a78b-2b4717227e32"
       },
       {
-        "variant": "S",
-        "startIndex": 2,
-        "isDisplayed": true,
-        "parsedForm": "う以上",
-        "vocabId": "d1ee9958-29fd-496e-9047-ac60d8396340"
+        "Variant": "S",
+        "StartIndex": 2,
+        "IsDisplayed": true,
+        "ParsedForm": "う以上",
+        "VocabId": "d1ee9958-29fd-496e-9047-ac60d8396340"
       },
       {
-        "variant": "S",
-        "startIndex": 2,
-        "isDisplayed": false,
-        "parsedForm": "う",
-        "vocabId": "dcca0586-d8a4-4281-9f5f-a50f58a75fb2"
+        "Variant": "S",
+        "StartIndex": 2,
+        "IsDisplayed": false,
+        "ParsedForm": "う",
+        "VocabId": "dcca0586-d8a4-4281-9f5f-a50f58a75fb2"
       },
       {
-        "variant": "S",
-        "startIndex": 3,
-        "isDisplayed": false,
-        "parsedForm": "以上",
-        "vocabId": "046f27a6-1aaa-4372-b424-3540b7d2b975"
+        "Variant": "S",
+        "StartIndex": 3,
+        "IsDisplayed": false,
+        "ParsedForm": "以上",
+        "VocabId": "046f27a6-1aaa-4372-b424-3540b7d2b975"
       }
     ]
   },
-  "sourceName": "",
-  "sourceData": {
-    "question": "食べる以上",
-    "answer": "",
-    "comments": "",
-    "externalId": "",
-    "audio": [],
-    "screenshots": []
+  "SourceName": "",
+  "SourceData": {
+    "Question": "食べる以上",
+    "Answer": "",
+    "Comments": "",
+    "ExternalId": "",
+    "Audio": [],
+    "Screenshots": []
   },
-  "parsingCase": {
-    "name": "a vocab entered with the dictionary form ending placeholder displays after any dictionary form ending",
-    "why": "Converted from When_analyzing_a_sentence_where_a_dictionary_form_verb_is_followed_by_a_vocab_entered_with_the_dictionary_form_ending_placeholder, against vocab copied by hand, which expected the breakdown to display the vocab う以上, which requires the dictionary form start and has no forms but its question.",
-    "verdictOnTheDisplayedVocab": "verified",
-    "expected": {
-      "parsedWords": [
+  "ParsingCase": {
+    "Name": "a vocab entered with the dictionary form ending placeholder displays after any dictionary form ending",
+    "Why": "Converted from When_analyzing_a_sentence_where_a_dictionary_form_verb_is_followed_by_a_vocab_entered_with_the_dictionary_form_ending_placeholder, against vocab copied by hand, which expected the breakdown to display the vocab う以上, which requires the dictionary form start and has no forms but its question.",
+    "VerdictOnTheDisplayedVocab": "verified",
+    "Expected": {
+      "ParsedWords": [
         {
-          "variant": "S",
-          "startIndex": 0,
-          "isDisplayed": true,
-          "parsedForm": "食べる",
-          "vocabId": "5118b117-8c7a-4921-a78b-2b4717227e32"
+          "Variant": "S",
+          "StartIndex": 0,
+          "IsDisplayed": true,
+          "ParsedForm": "食べる",
+          "VocabId": "5118b117-8c7a-4921-a78b-2b4717227e32"
         },
         {
-          "variant": "B",
-          "startIndex": 0,
-          "isDisplayed": false,
-          "parsedForm": "食べる",
-          "vocabId": "5118b117-8c7a-4921-a78b-2b4717227e32"
+          "Variant": "B",
+          "StartIndex": 0,
+          "IsDisplayed": false,
+          "ParsedForm": "食べる",
+          "VocabId": "5118b117-8c7a-4921-a78b-2b4717227e32"
         },
         {
-          "variant": "S",
-          "startIndex": 2,
-          "isDisplayed": true,
-          "parsedForm": "う以上",
-          "vocabId": "d1ee9958-29fd-496e-9047-ac60d8396340"
+          "Variant": "S",
+          "StartIndex": 2,
+          "IsDisplayed": true,
+          "ParsedForm": "う以上",
+          "VocabId": "d1ee9958-29fd-496e-9047-ac60d8396340"
         },
         {
-          "variant": "S",
-          "startIndex": 2,
-          "isDisplayed": false,
-          "parsedForm": "う",
-          "vocabId": "dcca0586-d8a4-4281-9f5f-a50f58a75fb2"
+          "Variant": "S",
+          "StartIndex": 2,
+          "IsDisplayed": false,
+          "ParsedForm": "う",
+          "VocabId": "dcca0586-d8a4-4281-9f5f-a50f58a75fb2"
         },
         {
-          "variant": "S",
-          "startIndex": 3,
-          "isDisplayed": false,
-          "parsedForm": "以上",
-          "vocabId": "046f27a6-1aaa-4372-b424-3540b7d2b975"
+          "Variant": "S",
+          "StartIndex": 3,
+          "IsDisplayed": false,
+          "ParsedForm": "以上",
+          "VocabId": "046f27a6-1aaa-4372-b424-3540b7d2b975"
         }
       ],
-      "breakdowns": [
+      "Breakdowns": [
         {
-          "options": {
+          "Options": {
             "hideAllCompounds": false
           },
-          "displayedWords": [
+          "DisplayedWords": [
             {
-              "form": "食べる",
-              "startIndex": 0,
-              "variant": "S",
-              "isEmergencyDisplayed": false,
-              "vocabId": "5118b117-8c7a-4921-a78b-2b4717227e32"
+              "Form": "食べる",
+              "StartIndex": 0,
+              "Variant": "S",
+              "IsEmergencyDisplayed": false,
+              "VocabId": "5118b117-8c7a-4921-a78b-2b4717227e32"
             },
             {
-              "form": "う以上",
-              "startIndex": 2,
-              "variant": "S",
-              "isEmergencyDisplayed": false,
-              "vocabId": "d1ee9958-29fd-496e-9047-ac60d8396340"
+              "Form": "う以上",
+              "StartIndex": 2,
+              "Variant": "S",
+              "IsEmergencyDisplayed": false,
+              "VocabId": "d1ee9958-29fd-496e-9047-ac60d8396340"
             }
           ]
         },
         {
-          "options": {
+          "Options": {
             "hideAllCompounds": true
           },
-          "displayedWords": [
+          "DisplayedWords": [
             {
-              "form": "食べる",
-              "startIndex": 0,
-              "variant": "S",
-              "isEmergencyDisplayed": false,
-              "vocabId": "5118b117-8c7a-4921-a78b-2b4717227e32"
+              "Form": "食べる",
+              "StartIndex": 0,
+              "Variant": "S",
+              "IsEmergencyDisplayed": false,
+              "VocabId": "5118b117-8c7a-4921-a78b-2b4717227e32"
             },
             {
-              "form": "う",
-              "startIndex": 2,
-              "variant": "S",
-              "isEmergencyDisplayed": false,
-              "vocabId": "dcca0586-d8a4-4281-9f5f-a50f58a75fb2"
+              "Form": "う",
+              "StartIndex": 2,
+              "Variant": "S",
+              "IsEmergencyDisplayed": false,
+              "VocabId": "dcca0586-d8a4-4281-9f5f-a50f58a75fb2"
             },
             {
-              "form": "以上",
-              "startIndex": 3,
-              "variant": "S",
-              "isEmergencyDisplayed": false,
-              "vocabId": "046f27a6-1aaa-4372-b424-3540b7d2b975"
+              "Form": "以上",
+              "StartIndex": 3,
+              "Variant": "S",
+              "IsEmergencyDisplayed": false,
+              "VocabId": "046f27a6-1aaa-4372-b424-3540b7d2b975"
             }
           ]
         }
       ]
     }
   },
-  "id": "2b423960-cc92-4c3c-918a-9b0264ad7524",
-  "tags": []
+  "Id": "2b423960-cc92-4c3c-918a-9b0264ad7524",
+  "Tags": []
 }

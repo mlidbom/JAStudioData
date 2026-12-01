@@ -1,181 +1,181 @@
 {
-  "corpusQuestion": "",
-  "corpusAnswer": "",
-  "comments": "",
-  "reading": "",
-  "audio": [],
-  "screenshots": [],
-  "configuration": {
-    "highlightedWords": [],
-    "incorrectMatches": [],
-    "hiddenMatches": []
+  "CorpusQuestion": "",
+  "CorpusAnswer": "",
+  "Comments": "",
+  "Reading": "",
+  "Audio": [],
+  "Screenshots": [],
+  "Configuration": {
+    "HighlightedWords": [],
+    "IncorrectMatches": [],
+    "HiddenMatches": []
   },
-  "parsingResult": {
-    "sentence": "何言っとんだ",
-    "parserVersion": "text_analysis_0.1",
-    "parsedWords": [
+  "ParsingResult": {
+    "Sentence": "何言っとんだ",
+    "ParserVersion": "text_analysis_0.1",
+    "ParsedWords": [
       {
-        "variant": "S",
-        "startIndex": 0,
-        "isDisplayed": true,
-        "parsedForm": "何言っとん",
-        "vocabId": "b0e2ec3f-8860-4c32-b16b-05ce460a40d0"
+        "Variant": "S",
+        "StartIndex": 0,
+        "IsDisplayed": true,
+        "ParsedForm": "何言っとん",
+        "VocabId": "b0e2ec3f-8860-4c32-b16b-05ce460a40d0"
       },
       {
-        "variant": "S",
-        "startIndex": 0,
-        "isDisplayed": false,
-        "parsedForm": "何",
-        "vocabId": "de0c7b4c-ead6-4a6d-b0ce-76ab9cf3fc2d"
+        "Variant": "S",
+        "StartIndex": 0,
+        "IsDisplayed": false,
+        "ParsedForm": "何",
+        "VocabId": "de0c7b4c-ead6-4a6d-b0ce-76ab9cf3fc2d"
       },
       {
-        "variant": "S",
-        "startIndex": 1,
-        "isDisplayed": false,
-        "parsedForm": "言っとん",
-        "vocabId": "0f4f0056-519f-4379-a39a-e871a135f1a1"
+        "Variant": "S",
+        "StartIndex": 1,
+        "IsDisplayed": false,
+        "ParsedForm": "言っとん",
+        "VocabId": "0f4f0056-519f-4379-a39a-e871a135f1a1"
       },
       {
-        "variant": "B",
-        "startIndex": 1,
-        "isDisplayed": false,
-        "parsedForm": "言う",
-        "vocabId": "b7cefd46-499a-4c9c-9f06-3eed04e1d410"
+        "Variant": "B",
+        "StartIndex": 1,
+        "IsDisplayed": false,
+        "ParsedForm": "言う",
+        "VocabId": "b7cefd46-499a-4c9c-9f06-3eed04e1d410"
       },
       {
-        "variant": "S",
-        "startIndex": 3,
-        "isDisplayed": false,
-        "parsedForm": "とん",
-        "vocabId": "9e52e87f-7287-4b6c-a383-b6c4664afd5e"
+        "Variant": "S",
+        "StartIndex": 3,
+        "IsDisplayed": false,
+        "ParsedForm": "とん",
+        "VocabId": "9e52e87f-7287-4b6c-a383-b6c4664afd5e"
       },
       {
-        "variant": "S",
-        "startIndex": 4,
-        "isDisplayed": true,
-        "parsedForm": "んだ",
-        "vocabId": "b4ea9553-0c0b-491e-ae0b-95c025484070"
+        "Variant": "S",
+        "StartIndex": 4,
+        "IsDisplayed": true,
+        "ParsedForm": "んだ",
+        "VocabId": "b4ea9553-0c0b-491e-ae0b-95c025484070"
       }
     ]
   },
-  "sourceName": "",
-  "sourceData": {
-    "question": "何言っとんだ",
-    "answer": "",
-    "comments": "",
-    "externalId": "",
-    "audio": [],
-    "screenshots": []
+  "SourceName": "",
+  "SourceData": {
+    "Question": "何言っとんだ",
+    "Answer": "",
+    "Comments": "",
+    "ExternalId": "",
+    "Audio": [],
+    "Screenshots": []
   },
-  "parsingCase": {
-    "name": "require forbid te prefix or stem",
-    "why": "Converted from SentenceAnalysisViewModelWithSelectDataTests.RequireForbidTePrefixOrStem, against vocab copied by hand, expected the breakdown to display: 何 | 言う | とん | んだ:past.",
-    "verdictOnTheDisplayedVocab": "verified",
-    "expected": {
-      "parsedWords": [
+  "ParsingCase": {
+    "Name": "require forbid te prefix or stem",
+    "Why": "Converted from SentenceAnalysisViewModelWithSelectDataTests.RequireForbidTePrefixOrStem, against vocab copied by hand, expected the breakdown to display: 何 | 言う | とん | んだ:past.",
+    "VerdictOnTheDisplayedVocab": "verified",
+    "Expected": {
+      "ParsedWords": [
         {
-          "variant": "S",
-          "startIndex": 0,
-          "isDisplayed": true,
-          "parsedForm": "何言っとん",
-          "vocabId": "b0e2ec3f-8860-4c32-b16b-05ce460a40d0"
+          "Variant": "S",
+          "StartIndex": 0,
+          "IsDisplayed": true,
+          "ParsedForm": "何言っとん",
+          "VocabId": "b0e2ec3f-8860-4c32-b16b-05ce460a40d0"
         },
         {
-          "variant": "S",
-          "startIndex": 0,
-          "isDisplayed": false,
-          "parsedForm": "何",
-          "vocabId": "de0c7b4c-ead6-4a6d-b0ce-76ab9cf3fc2d"
+          "Variant": "S",
+          "StartIndex": 0,
+          "IsDisplayed": false,
+          "ParsedForm": "何",
+          "VocabId": "de0c7b4c-ead6-4a6d-b0ce-76ab9cf3fc2d"
         },
         {
-          "variant": "S",
-          "startIndex": 1,
-          "isDisplayed": false,
-          "parsedForm": "言っとん",
-          "vocabId": "0f4f0056-519f-4379-a39a-e871a135f1a1"
+          "Variant": "S",
+          "StartIndex": 1,
+          "IsDisplayed": false,
+          "ParsedForm": "言っとん",
+          "VocabId": "0f4f0056-519f-4379-a39a-e871a135f1a1"
         },
         {
-          "variant": "B",
-          "startIndex": 1,
-          "isDisplayed": false,
-          "parsedForm": "言う",
-          "vocabId": "b7cefd46-499a-4c9c-9f06-3eed04e1d410"
+          "Variant": "B",
+          "StartIndex": 1,
+          "IsDisplayed": false,
+          "ParsedForm": "言う",
+          "VocabId": "b7cefd46-499a-4c9c-9f06-3eed04e1d410"
         },
         {
-          "variant": "S",
-          "startIndex": 3,
-          "isDisplayed": false,
-          "parsedForm": "とん",
-          "vocabId": "9e52e87f-7287-4b6c-a383-b6c4664afd5e"
+          "Variant": "S",
+          "StartIndex": 3,
+          "IsDisplayed": false,
+          "ParsedForm": "とん",
+          "VocabId": "9e52e87f-7287-4b6c-a383-b6c4664afd5e"
         },
         {
-          "variant": "S",
-          "startIndex": 4,
-          "isDisplayed": true,
-          "parsedForm": "んだ",
-          "vocabId": "b4ea9553-0c0b-491e-ae0b-95c025484070"
+          "Variant": "S",
+          "StartIndex": 4,
+          "IsDisplayed": true,
+          "ParsedForm": "んだ",
+          "VocabId": "b4ea9553-0c0b-491e-ae0b-95c025484070"
         }
       ],
-      "breakdowns": [
+      "Breakdowns": [
         {
-          "options": {
+          "Options": {
             "hideAllCompounds": false
           },
-          "displayedWords": [
+          "DisplayedWords": [
             {
-              "form": "何言っとん",
-              "startIndex": 0,
-              "variant": "S",
-              "isEmergencyDisplayed": false,
-              "vocabId": "b0e2ec3f-8860-4c32-b16b-05ce460a40d0"
+              "Form": "何言っとん",
+              "StartIndex": 0,
+              "Variant": "S",
+              "IsEmergencyDisplayed": false,
+              "VocabId": "b0e2ec3f-8860-4c32-b16b-05ce460a40d0"
             },
             {
-              "form": "んだ",
-              "startIndex": 4,
-              "variant": "S",
-              "isEmergencyDisplayed": false,
-              "vocabId": "b4ea9553-0c0b-491e-ae0b-95c025484070"
+              "Form": "んだ",
+              "StartIndex": 4,
+              "Variant": "S",
+              "IsEmergencyDisplayed": false,
+              "VocabId": "b4ea9553-0c0b-491e-ae0b-95c025484070"
             }
           ]
         },
         {
-          "options": {
+          "Options": {
             "hideAllCompounds": true
           },
-          "displayedWords": [
+          "DisplayedWords": [
             {
-              "form": "何",
-              "startIndex": 0,
-              "variant": "S",
-              "isEmergencyDisplayed": false,
-              "vocabId": "de0c7b4c-ead6-4a6d-b0ce-76ab9cf3fc2d"
+              "Form": "何",
+              "StartIndex": 0,
+              "Variant": "S",
+              "IsEmergencyDisplayed": false,
+              "VocabId": "de0c7b4c-ead6-4a6d-b0ce-76ab9cf3fc2d"
             },
             {
-              "form": "言う",
-              "startIndex": 1,
-              "variant": "B",
-              "isEmergencyDisplayed": false,
-              "vocabId": "b7cefd46-499a-4c9c-9f06-3eed04e1d410"
+              "Form": "言う",
+              "StartIndex": 1,
+              "Variant": "B",
+              "IsEmergencyDisplayed": false,
+              "VocabId": "b7cefd46-499a-4c9c-9f06-3eed04e1d410"
             },
             {
-              "form": "とん",
-              "startIndex": 3,
-              "variant": "S",
-              "isEmergencyDisplayed": false,
-              "vocabId": "9e52e87f-7287-4b6c-a383-b6c4664afd5e"
+              "Form": "とん",
+              "StartIndex": 3,
+              "Variant": "S",
+              "IsEmergencyDisplayed": false,
+              "VocabId": "9e52e87f-7287-4b6c-a383-b6c4664afd5e"
             },
             {
-              "form": "んだ",
-              "startIndex": 4,
-              "variant": "S",
-              "isEmergencyDisplayed": false,
-              "vocabId": "b4ea9553-0c0b-491e-ae0b-95c025484070"
+              "Form": "んだ",
+              "StartIndex": 4,
+              "Variant": "S",
+              "IsEmergencyDisplayed": false,
+              "VocabId": "b4ea9553-0c0b-491e-ae0b-95c025484070"
             }
           ]
         }
       ]
     }
   },
-  "id": "e3e1db64-0f22-495e-9354-85f4629a1724",
-  "tags": []
+  "Id": "e3e1db64-0f22-495e-9354-85f4629a1724",
+  "Tags": []
 }

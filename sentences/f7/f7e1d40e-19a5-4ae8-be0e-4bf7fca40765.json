@@ -1,105 +1,105 @@
 {
-  "corpusQuestion": "",
-  "corpusAnswer": "",
-  "comments": "",
-  "reading": "",
-  "audio": [
+  "CorpusQuestion": "",
+  "CorpusAnswer": "",
+  "Comments": "",
+  "Reading": "",
+  "Audio": [
     {
-      "fileName": "hypertts-3b333a9030da1f367a546b8d72f5abd5e9e12b451cb1fa06c4acd2be.mp3",
-      "isOurs": true,
-      "isTextToSpeech": true,
-      "textToSpeechVoice": "Azure ja-JP-MayuNeural",
-      "voiceGender": "female"
+      "FileName": "hypertts-3b333a9030da1f367a546b8d72f5abd5e9e12b451cb1fa06c4acd2be.mp3",
+      "IsOurs": true,
+      "IsTextToSpeech": true,
+      "TextToSpeechVoice": "Azure ja-JP-MayuNeural",
+      "VoiceGender": "female"
     }
   ],
-  "screenshots": [],
-  "configuration": {
-    "highlightedWords": [
+  "Screenshots": [],
+  "Configuration": {
+    "HighlightedWords": [
       "送る"
     ],
-    "incorrectMatches": [],
-    "hiddenMatches": []
+    "IncorrectMatches": [],
+    "HiddenMatches": []
   },
-  "parsingResult": {
-    "sentence": "さっきのビデオ、LINEで送るね。",
-    "parserVersion": "text_analysis_0.1",
-    "parsedWords": [
+  "ParsingResult": {
+    "Sentence": "さっきのビデオ、LINEで送るね。",
+    "ParserVersion": "text_analysis_0.1",
+    "ParsedWords": [
       {
-        "variant": "S",
-        "startIndex": 0,
-        "isDisplayed": true,
-        "parsedForm": "さっきの",
-        "vocabId": "9c3f65ef-cbab-407f-8412-f4b8e456468f"
+        "Variant": "S",
+        "StartIndex": 0,
+        "IsDisplayed": true,
+        "ParsedForm": "さっきの",
+        "VocabId": "9c3f65ef-cbab-407f-8412-f4b8e456468f"
       },
       {
-        "variant": "S",
-        "startIndex": 0,
-        "isDisplayed": false,
-        "parsedForm": "さっき",
-        "vocabId": "e5118697-5bb0-4825-8034-75b8c2f41f5b"
+        "Variant": "S",
+        "StartIndex": 0,
+        "IsDisplayed": false,
+        "ParsedForm": "さっき",
+        "VocabId": "e5118697-5bb0-4825-8034-75b8c2f41f5b"
       },
       {
-        "variant": "S",
-        "startIndex": 3,
-        "isDisplayed": false,
-        "parsedForm": "の",
-        "vocabId": "33bf9bc1-0744-4973-8d45-5776bc54eac1"
+        "Variant": "S",
+        "StartIndex": 3,
+        "IsDisplayed": false,
+        "ParsedForm": "の",
+        "VocabId": "33bf9bc1-0744-4973-8d45-5776bc54eac1"
       },
       {
-        "variant": "S",
-        "startIndex": 4,
-        "isDisplayed": true,
-        "parsedForm": "ビデオ",
-        "vocabId": "c542827b-1255-4980-acbd-b57b6a201a81"
+        "Variant": "S",
+        "StartIndex": 4,
+        "IsDisplayed": true,
+        "ParsedForm": "ビデオ",
+        "VocabId": "c542827b-1255-4980-acbd-b57b6a201a81"
       },
       {
-        "variant": "S",
-        "startIndex": 12,
-        "isDisplayed": true,
-        "parsedForm": "で",
-        "vocabId": "67a62904-bc8a-4b97-8ea5-69364da19acd"
+        "Variant": "S",
+        "StartIndex": 12,
+        "IsDisplayed": true,
+        "ParsedForm": "で",
+        "VocabId": "67a62904-bc8a-4b97-8ea5-69364da19acd"
       },
       {
-        "variant": "S",
-        "startIndex": 13,
-        "isDisplayed": true,
-        "parsedForm": "送る",
-        "vocabId": "b41af104-f6d3-4896-a885-9737f1390148"
+        "Variant": "S",
+        "StartIndex": 13,
+        "IsDisplayed": true,
+        "ParsedForm": "送る",
+        "VocabId": "b41af104-f6d3-4896-a885-9737f1390148"
       },
       {
-        "variant": "B",
-        "startIndex": 13,
-        "isDisplayed": false,
-        "parsedForm": "送る",
-        "vocabId": "b41af104-f6d3-4896-a885-9737f1390148"
+        "Variant": "B",
+        "StartIndex": 13,
+        "IsDisplayed": false,
+        "ParsedForm": "送る",
+        "VocabId": "b41af104-f6d3-4896-a885-9737f1390148"
       },
       {
-        "variant": "B",
-        "startIndex": 14,
-        "isDisplayed": true,
-        "parsedForm": "う",
-        "vocabId": "dcca0586-d8a4-4281-9f5f-a50f58a75fb2"
+        "Variant": "B",
+        "StartIndex": 14,
+        "IsDisplayed": true,
+        "ParsedForm": "う",
+        "VocabId": "dcca0586-d8a4-4281-9f5f-a50f58a75fb2"
       },
       {
-        "variant": "S",
-        "startIndex": 15,
-        "isDisplayed": true,
-        "parsedForm": "ね",
-        "vocabId": "b85b71b0-b473-4af5-bfa2-f0d824577845"
+        "Variant": "S",
+        "StartIndex": 15,
+        "IsDisplayed": true,
+        "ParsedForm": "ね",
+        "VocabId": "b85b71b0-b473-4af5-bfa2-f0d824577845"
       }
     ]
   },
-  "sourceName": "",
-  "sourceData": {
-    "question": "さっきのビデオ、LINEで送るね。",
-    "answer": "I'll send you the video from earlier via LINE.",
-    "comments": "",
-    "externalId": "",
-    "audio": [],
-    "screenshots": []
+  "SourceName": "",
+  "SourceData": {
+    "Question": "さっきのビデオ、LINEで送るね。",
+    "Answer": "I'll send you the video from earlier via LINE.",
+    "Comments": "",
+    "ExternalId": "",
+    "Audio": [],
+    "Screenshots": []
   },
-  "id": "f7e1d40e-19a5-4ae8-be0e-4bf7fca40765",
-  "tags": [
+  "Id": "f7e1d40e-19a5-4ae8-be0e-4bf7fca40765",
+  "Tags": [
     "source::wani::current"
   ]
 }

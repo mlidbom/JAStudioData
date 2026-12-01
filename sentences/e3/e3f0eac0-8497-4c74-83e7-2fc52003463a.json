@@ -1,105 +1,105 @@
 {
-  "corpusQuestion": "",
-  "corpusAnswer": "",
-  "comments": "",
-  "reading": "",
-  "audio": [
+  "CorpusQuestion": "",
+  "CorpusAnswer": "",
+  "Comments": "",
+  "Reading": "",
+  "Audio": [
     {
-      "fileName": "hypertts-f1cf10f7e481d6b1fc023ef35aa9a2d83e1f5d05181151eac72d2a0a.mp3",
-      "isOurs": true,
-      "isTextToSpeech": true,
-      "textToSpeechVoice": "Azure ja-JP-DaichiNeural",
-      "voiceGender": "male"
+      "FileName": "hypertts-f1cf10f7e481d6b1fc023ef35aa9a2d83e1f5d05181151eac72d2a0a.mp3",
+      "IsOurs": true,
+      "IsTextToSpeech": true,
+      "TextToSpeechVoice": "Azure ja-JP-DaichiNeural",
+      "VoiceGender": "male"
     }
   ],
-  "screenshots": [],
-  "configuration": {
-    "highlightedWords": [
+  "Screenshots": [],
+  "Configuration": {
+    "HighlightedWords": [
       "毎年"
     ],
-    "incorrectMatches": [],
-    "hiddenMatches": []
+    "IncorrectMatches": [],
+    "HiddenMatches": []
   },
-  "parsingResult": {
-    "sentence": "毎年四月に花見をします。",
-    "parserVersion": "text_analysis_0.1",
-    "parsedWords": [
+  "ParsingResult": {
+    "Sentence": "毎年四月に花見をします。",
+    "ParserVersion": "text_analysis_0.1",
+    "ParsedWords": [
       {
-        "variant": "S",
-        "startIndex": 0,
-        "isDisplayed": true,
-        "parsedForm": "毎年",
-        "vocabId": "be019e97-211e-4823-aa9f-186f9cec20cc"
+        "Variant": "S",
+        "StartIndex": 0,
+        "IsDisplayed": true,
+        "ParsedForm": "毎年",
+        "VocabId": "be019e97-211e-4823-aa9f-186f9cec20cc"
       },
       {
-        "variant": "S",
-        "startIndex": 2,
-        "isDisplayed": true,
-        "parsedForm": "四月",
-        "vocabId": "9a4d1339-e810-453c-a5c7-3ecd489c519a"
+        "Variant": "S",
+        "StartIndex": 2,
+        "IsDisplayed": true,
+        "ParsedForm": "四月",
+        "VocabId": "9a4d1339-e810-453c-a5c7-3ecd489c519a"
       },
       {
-        "variant": "S",
-        "startIndex": 4,
-        "isDisplayed": true,
-        "parsedForm": "に",
-        "vocabId": "7391aab7-d24e-4260-8395-e7b757406ef6"
+        "Variant": "S",
+        "StartIndex": 4,
+        "IsDisplayed": true,
+        "ParsedForm": "に",
+        "VocabId": "7391aab7-d24e-4260-8395-e7b757406ef6"
       },
       {
-        "variant": "S",
-        "startIndex": 5,
-        "isDisplayed": true,
-        "parsedForm": "花見",
-        "vocabId": "5a05be52-5763-4ee0-820b-d06f907c4931"
+        "Variant": "S",
+        "StartIndex": 5,
+        "IsDisplayed": true,
+        "ParsedForm": "花見",
+        "VocabId": "5a05be52-5763-4ee0-820b-d06f907c4931"
       },
       {
-        "variant": "B",
-        "startIndex": 7,
-        "isDisplayed": true,
-        "parsedForm": "をする",
-        "vocabId": "f1abd73e-3b2a-4f07-a5bc-8bbb2ab67923"
+        "Variant": "B",
+        "StartIndex": 7,
+        "IsDisplayed": true,
+        "ParsedForm": "をする",
+        "VocabId": "f1abd73e-3b2a-4f07-a5bc-8bbb2ab67923"
       },
       {
-        "variant": "S",
-        "startIndex": 7,
-        "isDisplayed": false,
-        "parsedForm": "を",
-        "vocabId": "0b5bd909-4c0e-4f1c-bde3-c91719eb579a"
+        "Variant": "S",
+        "StartIndex": 7,
+        "IsDisplayed": false,
+        "ParsedForm": "を",
+        "VocabId": "0b5bd909-4c0e-4f1c-bde3-c91719eb579a"
       },
       {
-        "variant": "S",
-        "startIndex": 8,
-        "isDisplayed": false,
-        "parsedForm": "します",
-        "vocabId": "8cb6e61d-618a-4175-be52-89f137bc202f"
+        "Variant": "S",
+        "StartIndex": 8,
+        "IsDisplayed": false,
+        "ParsedForm": "します",
+        "VocabId": "8cb6e61d-618a-4175-be52-89f137bc202f"
       },
       {
-        "variant": "B",
-        "startIndex": 8,
-        "isDisplayed": false,
-        "parsedForm": "する",
-        "vocabId": "2ae61cd0-5be8-4599-b48d-a78f97423ddb"
+        "Variant": "B",
+        "StartIndex": 8,
+        "IsDisplayed": false,
+        "ParsedForm": "する",
+        "VocabId": "2ae61cd0-5be8-4599-b48d-a78f97423ddb"
       },
       {
-        "variant": "S",
-        "startIndex": 9,
-        "isDisplayed": true,
-        "parsedForm": "ます",
-        "vocabId": "d3765dc0-d7b5-439a-81ab-84ba2f89b7b7"
+        "Variant": "S",
+        "StartIndex": 9,
+        "IsDisplayed": true,
+        "ParsedForm": "ます",
+        "VocabId": "d3765dc0-d7b5-439a-81ab-84ba2f89b7b7"
       }
     ]
   },
-  "sourceName": "",
-  "sourceData": {
-    "question": "毎年四月に花見をします。",
-    "answer": "I do cherry blossom viewing every year in April.",
-    "comments": "",
-    "externalId": "",
-    "audio": [],
-    "screenshots": []
+  "SourceName": "",
+  "SourceData": {
+    "Question": "毎年四月に花見をします。",
+    "Answer": "I do cherry blossom viewing every year in April.",
+    "Comments": "",
+    "ExternalId": "",
+    "Audio": [],
+    "Screenshots": []
   },
-  "id": "e3f0eac0-8497-4c74-83e7-2fc52003463a",
-  "tags": [
+  "Id": "e3f0eac0-8497-4c74-83e7-2fc52003463a",
+  "Tags": [
     "source::wani::current"
   ]
 }

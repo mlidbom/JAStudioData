@@ -1,105 +1,105 @@
 {
-  "corpusQuestion": "",
-  "corpusAnswer": "",
-  "comments": "",
-  "reading": "",
-  "audio": [
+  "CorpusQuestion": "",
+  "CorpusAnswer": "",
+  "Comments": "",
+  "Reading": "",
+  "Audio": [
     {
-      "fileName": "hypertts-6ce68967918e128c3e6e8091485dc5363972831c29ce6785a6bc995d.mp3",
-      "isOurs": true,
-      "isTextToSpeech": true,
-      "textToSpeechVoice": "Azure ja-JP-NaokiNeural",
-      "voiceGender": "male"
+      "FileName": "hypertts-6ce68967918e128c3e6e8091485dc5363972831c29ce6785a6bc995d.mp3",
+      "IsOurs": true,
+      "IsTextToSpeech": true,
+      "TextToSpeechVoice": "Azure ja-JP-NaokiNeural",
+      "VoiceGender": "male"
     }
   ],
-  "screenshots": [],
-  "configuration": {
-    "highlightedWords": [
+  "Screenshots": [],
+  "Configuration": {
+    "HighlightedWords": [
       "区"
     ],
-    "incorrectMatches": [],
-    "hiddenMatches": []
+    "IncorrectMatches": [],
+    "HiddenMatches": []
   },
-  "parsingResult": {
-    "sentence": "東京23区、全部言えますか？",
-    "parserVersion": "text_analysis_0.1",
-    "parsedWords": [
+  "ParsingResult": {
+    "Sentence": "東京23区、全部言えますか？",
+    "ParserVersion": "text_analysis_0.1",
+    "ParsedWords": [
       {
-        "variant": "S",
-        "startIndex": 0,
-        "isDisplayed": true,
-        "parsedForm": "東京",
-        "vocabId": "1f411a29-6f28-4daf-9878-5efe827d82c5"
+        "Variant": "S",
+        "StartIndex": 0,
+        "IsDisplayed": true,
+        "ParsedForm": "東京",
+        "VocabId": "1f411a29-6f28-4daf-9878-5efe827d82c5"
       },
       {
-        "variant": "S",
-        "startIndex": 4,
-        "isDisplayed": true,
-        "parsedForm": "区",
-        "vocabId": "1271ddca-1852-4cf6-8c67-f231556ba47a"
+        "Variant": "S",
+        "StartIndex": 4,
+        "IsDisplayed": true,
+        "ParsedForm": "区",
+        "VocabId": "1271ddca-1852-4cf6-8c67-f231556ba47a"
       },
       {
-        "variant": "S",
-        "startIndex": 6,
-        "isDisplayed": true,
-        "parsedForm": "全部",
-        "vocabId": "8dfeeae6-62ca-44d2-b62d-a5fa29b82803"
+        "Variant": "S",
+        "StartIndex": 6,
+        "IsDisplayed": true,
+        "ParsedForm": "全部",
+        "VocabId": "8dfeeae6-62ca-44d2-b62d-a5fa29b82803"
       },
       {
-        "variant": "B",
-        "startIndex": 8,
-        "isDisplayed": true,
-        "parsedForm": "言える",
-        "vocabId": "5a9b1749-a89f-4db2-bf52-b3a32751e906"
+        "Variant": "B",
+        "StartIndex": 8,
+        "IsDisplayed": true,
+        "ParsedForm": "言える",
+        "VocabId": "5a9b1749-a89f-4db2-bf52-b3a32751e906"
       },
       {
-        "variant": "B",
-        "startIndex": 8,
-        "isDisplayed": false,
-        "parsedForm": "言う",
-        "vocabId": "b7cefd46-499a-4c9c-9f06-3eed04e1d410"
+        "Variant": "B",
+        "StartIndex": 8,
+        "IsDisplayed": false,
+        "ParsedForm": "言う",
+        "VocabId": "b7cefd46-499a-4c9c-9f06-3eed04e1d410"
       },
       {
-        "variant": "S",
-        "startIndex": 9,
-        "isDisplayed": false,
-        "parsedForm": "えます",
-        "vocabId": "94faadf2-2525-4549-b628-3279f5ff2b8b"
+        "Variant": "S",
+        "StartIndex": 9,
+        "IsDisplayed": false,
+        "ParsedForm": "えます",
+        "VocabId": "94faadf2-2525-4549-b628-3279f5ff2b8b"
       },
       {
-        "variant": "B",
-        "startIndex": 9,
-        "isDisplayed": false,
-        "parsedForm": "える",
-        "vocabId": "915ce682-39f5-4e53-92fe-c786863a0e86"
+        "Variant": "B",
+        "StartIndex": 9,
+        "IsDisplayed": false,
+        "ParsedForm": "える",
+        "VocabId": "915ce682-39f5-4e53-92fe-c786863a0e86"
       },
       {
-        "variant": "S",
-        "startIndex": 10,
-        "isDisplayed": true,
-        "parsedForm": "ます",
-        "vocabId": "d3765dc0-d7b5-439a-81ab-84ba2f89b7b7"
+        "Variant": "S",
+        "StartIndex": 10,
+        "IsDisplayed": true,
+        "ParsedForm": "ます",
+        "VocabId": "d3765dc0-d7b5-439a-81ab-84ba2f89b7b7"
       },
       {
-        "variant": "S",
-        "startIndex": 12,
-        "isDisplayed": true,
-        "parsedForm": "か",
-        "vocabId": "fa01f6d1-0021-4f11-a8aa-eb4b0b6bc533"
+        "Variant": "S",
+        "StartIndex": 12,
+        "IsDisplayed": true,
+        "ParsedForm": "か",
+        "VocabId": "fa01f6d1-0021-4f11-a8aa-eb4b0b6bc533"
       }
     ]
   },
-  "sourceName": "",
-  "sourceData": {
-    "question": "東京23区、全部言えますか？",
-    "answer": "Can you name all twenty three wards of Tokyo?",
-    "comments": "",
-    "externalId": "",
-    "audio": [],
-    "screenshots": []
+  "SourceName": "",
+  "SourceData": {
+    "Question": "東京23区、全部言えますか？",
+    "Answer": "Can you name all twenty three wards of Tokyo?",
+    "Comments": "",
+    "ExternalId": "",
+    "Audio": [],
+    "Screenshots": []
   },
-  "id": "4a6586b9-c133-472b-a62e-08266dbd6e70",
-  "tags": [
+  "Id": "4a6586b9-c133-472b-a62e-08266dbd6e70",
+  "Tags": [
     "source::wani::current"
   ]
 }

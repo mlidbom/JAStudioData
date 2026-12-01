@@ -1,164 +1,164 @@
 {
-  "corpusQuestion": "",
-  "corpusAnswer": "",
-  "comments": "",
-  "reading": "",
-  "audio": [],
-  "screenshots": [],
-  "configuration": {
-    "highlightedWords": [],
-    "incorrectMatches": [],
-    "hiddenMatches": []
+  "CorpusQuestion": "",
+  "CorpusAnswer": "",
+  "Comments": "",
+  "Reading": "",
+  "Audio": [],
+  "Screenshots": [],
+  "Configuration": {
+    "HighlightedWords": [],
+    "IncorrectMatches": [],
+    "HiddenMatches": []
   },
-  "parsingResult": {
-    "sentence": "外出中",
-    "parserVersion": "text_analysis_0.1",
-    "parsedWords": [
+  "ParsingResult": {
+    "Sentence": "外出中",
+    "ParserVersion": "text_analysis_0.1",
+    "ParsedWords": [
       {
-        "variant": "S",
-        "startIndex": 0,
-        "isDisplayed": true,
-        "parsedForm": "外出中",
-        "vocabId": "8b11d9a4-3fcb-4c27-bf44-940a0c34a3c5"
+        "Variant": "S",
+        "StartIndex": 0,
+        "IsDisplayed": true,
+        "ParsedForm": "外出中",
+        "VocabId": "8b11d9a4-3fcb-4c27-bf44-940a0c34a3c5"
       },
       {
-        "variant": "S",
-        "startIndex": 0,
-        "isDisplayed": false,
-        "parsedForm": "外出",
-        "vocabId": "96839c04-be2b-4781-9303-8067fadb146c"
+        "Variant": "S",
+        "StartIndex": 0,
+        "IsDisplayed": false,
+        "ParsedForm": "外出",
+        "VocabId": "96839c04-be2b-4781-9303-8067fadb146c"
       },
       {
-        "variant": "S",
-        "startIndex": 2,
-        "isDisplayed": false,
-        "parsedForm": "中",
-        "vocabId": "ee161b46-dab9-4220-96d2-6350c661aed7"
+        "Variant": "S",
+        "StartIndex": 2,
+        "IsDisplayed": false,
+        "ParsedForm": "中",
+        "VocabId": "ee161b46-dab9-4220-96d2-6350c661aed7"
       }
     ]
   },
-  "sourceName": "",
-  "sourceData": {
-    "question": "外出中",
-    "answer": "",
-    "comments": "",
-    "externalId": "",
-    "audio": [],
-    "screenshots": []
+  "SourceName": "",
+  "SourceData": {
+    "Question": "外出中",
+    "Answer": "",
+    "Comments": "",
+    "ExternalId": "",
+    "Audio": [],
+    "Screenshots": []
   },
-  "parsingCase": {
-    "name": "hide transparent compounds",
-    "why": "Converted from SentenceAnalysisViewModelWithSelectDataTests.HideTransparentCompounds, against vocab copied by hand, expected the breakdown to display: 外出 | 中.",
-    "verdictOnTheDisplayedVocab": "verified",
-    "expected": {
-      "parsedWords": [
+  "ParsingCase": {
+    "Name": "hide transparent compounds",
+    "Why": "Converted from SentenceAnalysisViewModelWithSelectDataTests.HideTransparentCompounds, against vocab copied by hand, expected the breakdown to display: 外出 | 中.",
+    "VerdictOnTheDisplayedVocab": "verified",
+    "Expected": {
+      "ParsedWords": [
         {
-          "variant": "S",
-          "startIndex": 0,
-          "isDisplayed": true,
-          "parsedForm": "外出中",
-          "vocabId": "8b11d9a4-3fcb-4c27-bf44-940a0c34a3c5"
+          "Variant": "S",
+          "StartIndex": 0,
+          "IsDisplayed": true,
+          "ParsedForm": "外出中",
+          "VocabId": "8b11d9a4-3fcb-4c27-bf44-940a0c34a3c5"
         },
         {
-          "variant": "S",
-          "startIndex": 0,
-          "isDisplayed": false,
-          "parsedForm": "外出",
-          "vocabId": "96839c04-be2b-4781-9303-8067fadb146c"
+          "Variant": "S",
+          "StartIndex": 0,
+          "IsDisplayed": false,
+          "ParsedForm": "外出",
+          "VocabId": "96839c04-be2b-4781-9303-8067fadb146c"
         },
         {
-          "variant": "S",
-          "startIndex": 2,
-          "isDisplayed": false,
-          "parsedForm": "中",
-          "vocabId": "ee161b46-dab9-4220-96d2-6350c661aed7"
+          "Variant": "S",
+          "StartIndex": 2,
+          "IsDisplayed": false,
+          "ParsedForm": "中",
+          "VocabId": "ee161b46-dab9-4220-96d2-6350c661aed7"
         }
       ],
-      "breakdowns": [
+      "Breakdowns": [
         {
-          "options": {
+          "Options": {
             "hideAllCompounds": false,
             "hideCompositionallyTransparentCompounds": false
           },
-          "displayedWords": [
+          "DisplayedWords": [
             {
-              "form": "外出中",
-              "startIndex": 0,
-              "variant": "S",
-              "isEmergencyDisplayed": false,
-              "vocabId": "8b11d9a4-3fcb-4c27-bf44-940a0c34a3c5"
+              "Form": "外出中",
+              "StartIndex": 0,
+              "Variant": "S",
+              "IsEmergencyDisplayed": false,
+              "VocabId": "8b11d9a4-3fcb-4c27-bf44-940a0c34a3c5"
             }
           ]
         },
         {
-          "options": {
+          "Options": {
             "hideAllCompounds": false,
             "hideCompositionallyTransparentCompounds": true
           },
-          "displayedWords": [
+          "DisplayedWords": [
             {
-              "form": "外出",
-              "startIndex": 0,
-              "variant": "S",
-              "isEmergencyDisplayed": false,
-              "vocabId": "96839c04-be2b-4781-9303-8067fadb146c"
+              "Form": "外出",
+              "StartIndex": 0,
+              "Variant": "S",
+              "IsEmergencyDisplayed": false,
+              "VocabId": "96839c04-be2b-4781-9303-8067fadb146c"
             },
             {
-              "form": "中",
-              "startIndex": 2,
-              "variant": "S",
-              "isEmergencyDisplayed": false,
-              "vocabId": "ee161b46-dab9-4220-96d2-6350c661aed7"
+              "Form": "中",
+              "StartIndex": 2,
+              "Variant": "S",
+              "IsEmergencyDisplayed": false,
+              "VocabId": "ee161b46-dab9-4220-96d2-6350c661aed7"
             }
           ]
         },
         {
-          "options": {
+          "Options": {
             "hideAllCompounds": true,
             "hideCompositionallyTransparentCompounds": false
           },
-          "displayedWords": [
+          "DisplayedWords": [
             {
-              "form": "外出",
-              "startIndex": 0,
-              "variant": "S",
-              "isEmergencyDisplayed": false,
-              "vocabId": "96839c04-be2b-4781-9303-8067fadb146c"
+              "Form": "外出",
+              "StartIndex": 0,
+              "Variant": "S",
+              "IsEmergencyDisplayed": false,
+              "VocabId": "96839c04-be2b-4781-9303-8067fadb146c"
             },
             {
-              "form": "中",
-              "startIndex": 2,
-              "variant": "S",
-              "isEmergencyDisplayed": false,
-              "vocabId": "ee161b46-dab9-4220-96d2-6350c661aed7"
+              "Form": "中",
+              "StartIndex": 2,
+              "Variant": "S",
+              "IsEmergencyDisplayed": false,
+              "VocabId": "ee161b46-dab9-4220-96d2-6350c661aed7"
             }
           ]
         },
         {
-          "options": {
+          "Options": {
             "hideAllCompounds": true,
             "hideCompositionallyTransparentCompounds": true
           },
-          "displayedWords": [
+          "DisplayedWords": [
             {
-              "form": "外出",
-              "startIndex": 0,
-              "variant": "S",
-              "isEmergencyDisplayed": false,
-              "vocabId": "96839c04-be2b-4781-9303-8067fadb146c"
+              "Form": "外出",
+              "StartIndex": 0,
+              "Variant": "S",
+              "IsEmergencyDisplayed": false,
+              "VocabId": "96839c04-be2b-4781-9303-8067fadb146c"
             },
             {
-              "form": "中",
-              "startIndex": 2,
-              "variant": "S",
-              "isEmergencyDisplayed": false,
-              "vocabId": "ee161b46-dab9-4220-96d2-6350c661aed7"
+              "Form": "中",
+              "StartIndex": 2,
+              "Variant": "S",
+              "IsEmergencyDisplayed": false,
+              "VocabId": "ee161b46-dab9-4220-96d2-6350c661aed7"
             }
           ]
         }
       ]
     }
   },
-  "id": "6bc3ca4b-6da2-40d6-8ba7-d53394a17956",
-  "tags": []
+  "Id": "6bc3ca4b-6da2-40d6-8ba7-d53394a17956",
+  "Tags": []
 }

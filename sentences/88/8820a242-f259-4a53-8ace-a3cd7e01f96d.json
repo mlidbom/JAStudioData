@@ -1,181 +1,181 @@
 {
-  "corpusQuestion": "",
-  "corpusAnswer": "",
-  "comments": "",
-  "reading": "",
-  "audio": [],
-  "screenshots": [],
-  "configuration": {
-    "highlightedWords": [],
-    "incorrectMatches": [],
-    "hiddenMatches": []
+  "CorpusQuestion": "",
+  "CorpusAnswer": "",
+  "Comments": "",
+  "Reading": "",
+  "Audio": [],
+  "Screenshots": [],
+  "Configuration": {
+    "HighlightedWords": [],
+    "IncorrectMatches": [],
+    "HiddenMatches": []
   },
-  "parsingResult": {
-    "sentence": "お腹空かしてない",
-    "parserVersion": "text_analysis_0.1",
-    "parsedWords": [
+  "ParsingResult": {
+    "Sentence": "お腹空かしてない",
+    "ParserVersion": "text_analysis_0.1",
+    "ParsedWords": [
       {
-        "variant": "B",
-        "startIndex": 0,
-        "isDisplayed": true,
-        "parsedForm": "お腹空かす",
-        "vocabId": "a5fd85a2-6eaa-4c56-893d-d8d32f132988"
+        "Variant": "B",
+        "StartIndex": 0,
+        "IsDisplayed": true,
+        "ParsedForm": "お腹空かす",
+        "VocabId": "a5fd85a2-6eaa-4c56-893d-d8d32f132988"
       },
       {
-        "variant": "S",
-        "startIndex": 0,
-        "isDisplayed": false,
-        "parsedForm": "お腹",
-        "vocabId": "ea038c95-621d-4764-804c-c2a491ab56a7"
+        "Variant": "S",
+        "StartIndex": 0,
+        "IsDisplayed": false,
+        "ParsedForm": "お腹",
+        "VocabId": "ea038c95-621d-4764-804c-c2a491ab56a7"
       },
       {
-        "variant": "B",
-        "startIndex": 2,
-        "isDisplayed": false,
-        "parsedForm": "空かす",
-        "vocabId": "bd0aaef2-fcd7-4b3d-a4f7-63116a7782e6"
+        "Variant": "B",
+        "StartIndex": 2,
+        "IsDisplayed": false,
+        "ParsedForm": "空かす",
+        "VocabId": "bd0aaef2-fcd7-4b3d-a4f7-63116a7782e6"
       },
       {
-        "variant": "S",
-        "startIndex": 5,
-        "isDisplayed": true,
-        "parsedForm": "てない",
-        "vocabId": "9f0a7bcc-a931-4799-8770-3d53cf0ec11b"
+        "Variant": "S",
+        "StartIndex": 5,
+        "IsDisplayed": true,
+        "ParsedForm": "てない",
+        "VocabId": "9f0a7bcc-a931-4799-8770-3d53cf0ec11b"
       },
       {
-        "variant": "B",
-        "startIndex": 5,
-        "isDisplayed": false,
-        "parsedForm": "てる",
-        "vocabId": "4c8d7119-0464-426c-88b7-ee97c1554eb5"
+        "Variant": "B",
+        "StartIndex": 5,
+        "IsDisplayed": false,
+        "ParsedForm": "てる",
+        "VocabId": "4c8d7119-0464-426c-88b7-ee97c1554eb5"
       },
       {
-        "variant": "S",
-        "startIndex": 6,
-        "isDisplayed": false,
-        "parsedForm": "ない",
-        "vocabId": "1d4932a0-8cac-4af7-8a41-3b8a0d69fe9f"
+        "Variant": "S",
+        "StartIndex": 6,
+        "IsDisplayed": false,
+        "ParsedForm": "ない",
+        "VocabId": "1d4932a0-8cac-4af7-8a41-3b8a0d69fe9f"
       }
     ]
   },
-  "sourceName": "",
-  "sourceData": {
-    "question": "お腹空かしてない",
-    "answer": "",
-    "comments": "",
-    "externalId": "",
-    "audio": [],
-    "screenshots": []
+  "SourceName": "",
+  "SourceData": {
+    "Question": "お腹空かしてない",
+    "Answer": "",
+    "Comments": "",
+    "ExternalId": "",
+    "Audio": [],
+    "Screenshots": []
   },
-  "parsingCase": {
-    "name": "require forbid te prefix or stem",
-    "why": "Converted from SentenceAnalysisViewModelWithSelectDataTests.RequireForbidTePrefixOrStem, against vocab copied by hand, expected the breakdown to display: お腹 | 空かす | てない.",
-    "verdictOnTheDisplayedVocab": "verified",
-    "expected": {
-      "parsedWords": [
+  "ParsingCase": {
+    "Name": "require forbid te prefix or stem",
+    "Why": "Converted from SentenceAnalysisViewModelWithSelectDataTests.RequireForbidTePrefixOrStem, against vocab copied by hand, expected the breakdown to display: お腹 | 空かす | てない.",
+    "VerdictOnTheDisplayedVocab": "verified",
+    "Expected": {
+      "ParsedWords": [
         {
-          "variant": "B",
-          "startIndex": 0,
-          "isDisplayed": true,
-          "parsedForm": "お腹空かす",
-          "vocabId": "a5fd85a2-6eaa-4c56-893d-d8d32f132988"
+          "Variant": "B",
+          "StartIndex": 0,
+          "IsDisplayed": true,
+          "ParsedForm": "お腹空かす",
+          "VocabId": "a5fd85a2-6eaa-4c56-893d-d8d32f132988"
         },
         {
-          "variant": "S",
-          "startIndex": 0,
-          "isDisplayed": false,
-          "parsedForm": "お腹",
-          "vocabId": "ea038c95-621d-4764-804c-c2a491ab56a7"
+          "Variant": "S",
+          "StartIndex": 0,
+          "IsDisplayed": false,
+          "ParsedForm": "お腹",
+          "VocabId": "ea038c95-621d-4764-804c-c2a491ab56a7"
         },
         {
-          "variant": "B",
-          "startIndex": 2,
-          "isDisplayed": false,
-          "parsedForm": "空かす",
-          "vocabId": "bd0aaef2-fcd7-4b3d-a4f7-63116a7782e6"
+          "Variant": "B",
+          "StartIndex": 2,
+          "IsDisplayed": false,
+          "ParsedForm": "空かす",
+          "VocabId": "bd0aaef2-fcd7-4b3d-a4f7-63116a7782e6"
         },
         {
-          "variant": "S",
-          "startIndex": 5,
-          "isDisplayed": true,
-          "parsedForm": "てない",
-          "vocabId": "9f0a7bcc-a931-4799-8770-3d53cf0ec11b"
+          "Variant": "S",
+          "StartIndex": 5,
+          "IsDisplayed": true,
+          "ParsedForm": "てない",
+          "VocabId": "9f0a7bcc-a931-4799-8770-3d53cf0ec11b"
         },
         {
-          "variant": "B",
-          "startIndex": 5,
-          "isDisplayed": false,
-          "parsedForm": "てる",
-          "vocabId": "4c8d7119-0464-426c-88b7-ee97c1554eb5"
+          "Variant": "B",
+          "StartIndex": 5,
+          "IsDisplayed": false,
+          "ParsedForm": "てる",
+          "VocabId": "4c8d7119-0464-426c-88b7-ee97c1554eb5"
         },
         {
-          "variant": "S",
-          "startIndex": 6,
-          "isDisplayed": false,
-          "parsedForm": "ない",
-          "vocabId": "1d4932a0-8cac-4af7-8a41-3b8a0d69fe9f"
+          "Variant": "S",
+          "StartIndex": 6,
+          "IsDisplayed": false,
+          "ParsedForm": "ない",
+          "VocabId": "1d4932a0-8cac-4af7-8a41-3b8a0d69fe9f"
         }
       ],
-      "breakdowns": [
+      "Breakdowns": [
         {
-          "options": {
+          "Options": {
             "hideAllCompounds": false
           },
-          "displayedWords": [
+          "DisplayedWords": [
             {
-              "form": "お腹空かす",
-              "startIndex": 0,
-              "variant": "B",
-              "isEmergencyDisplayed": false,
-              "vocabId": "a5fd85a2-6eaa-4c56-893d-d8d32f132988"
+              "Form": "お腹空かす",
+              "StartIndex": 0,
+              "Variant": "B",
+              "IsEmergencyDisplayed": false,
+              "VocabId": "a5fd85a2-6eaa-4c56-893d-d8d32f132988"
             },
             {
-              "form": "てない",
-              "startIndex": 5,
-              "variant": "S",
-              "isEmergencyDisplayed": false,
-              "vocabId": "9f0a7bcc-a931-4799-8770-3d53cf0ec11b"
+              "Form": "てない",
+              "StartIndex": 5,
+              "Variant": "S",
+              "IsEmergencyDisplayed": false,
+              "VocabId": "9f0a7bcc-a931-4799-8770-3d53cf0ec11b"
             }
           ]
         },
         {
-          "options": {
+          "Options": {
             "hideAllCompounds": true
           },
-          "displayedWords": [
+          "DisplayedWords": [
             {
-              "form": "お腹",
-              "startIndex": 0,
-              "variant": "S",
-              "isEmergencyDisplayed": false,
-              "vocabId": "ea038c95-621d-4764-804c-c2a491ab56a7"
+              "Form": "お腹",
+              "StartIndex": 0,
+              "Variant": "S",
+              "IsEmergencyDisplayed": false,
+              "VocabId": "ea038c95-621d-4764-804c-c2a491ab56a7"
             },
             {
-              "form": "空かす",
-              "startIndex": 2,
-              "variant": "B",
-              "isEmergencyDisplayed": false,
-              "vocabId": "bd0aaef2-fcd7-4b3d-a4f7-63116a7782e6"
+              "Form": "空かす",
+              "StartIndex": 2,
+              "Variant": "B",
+              "IsEmergencyDisplayed": false,
+              "VocabId": "bd0aaef2-fcd7-4b3d-a4f7-63116a7782e6"
             },
             {
-              "form": "てる",
-              "startIndex": 5,
-              "variant": "B",
-              "isEmergencyDisplayed": false,
-              "vocabId": "4c8d7119-0464-426c-88b7-ee97c1554eb5"
+              "Form": "てる",
+              "StartIndex": 5,
+              "Variant": "B",
+              "IsEmergencyDisplayed": false,
+              "VocabId": "4c8d7119-0464-426c-88b7-ee97c1554eb5"
             },
             {
-              "form": "ない",
-              "startIndex": 6,
-              "variant": "S",
-              "isEmergencyDisplayed": false,
-              "vocabId": "1d4932a0-8cac-4af7-8a41-3b8a0d69fe9f"
+              "Form": "ない",
+              "StartIndex": 6,
+              "Variant": "S",
+              "IsEmergencyDisplayed": false,
+              "VocabId": "1d4932a0-8cac-4af7-8a41-3b8a0d69fe9f"
             }
           ]
         }
       ]
     }
   },
-  "id": "8820a242-f259-4a53-8ace-a3cd7e01f96d",
-  "tags": []
+  "Id": "8820a242-f259-4a53-8ace-a3cd7e01f96d",
+  "Tags": []
 }

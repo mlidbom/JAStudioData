@@ -1,160 +1,160 @@
 {
-  "corpusQuestion": "",
-  "corpusAnswer": "",
-  "comments": "",
-  "reading": "",
-  "audio": [],
-  "screenshots": [],
-  "configuration": {
-    "highlightedWords": [],
-    "incorrectMatches": [],
-    "hiddenMatches": []
+  "CorpusQuestion": "",
+  "CorpusAnswer": "",
+  "Comments": "",
+  "Reading": "",
+  "Audio": [],
+  "Screenshots": [],
+  "Configuration": {
+    "HighlightedWords": [],
+    "IncorrectMatches": [],
+    "HiddenMatches": []
   },
-  "parsingResult": {
-    "sentence": "読む以上",
-    "parserVersion": "text_analysis_0.1",
-    "parsedWords": [
+  "ParsingResult": {
+    "Sentence": "読む以上",
+    "ParserVersion": "text_analysis_0.1",
+    "ParsedWords": [
       {
-        "variant": "S",
-        "startIndex": 0,
-        "isDisplayed": true,
-        "parsedForm": "読む",
-        "vocabId": "68289ba9-8512-49cb-b6c6-b9185ec53434"
+        "Variant": "S",
+        "StartIndex": 0,
+        "IsDisplayed": true,
+        "ParsedForm": "読む",
+        "VocabId": "68289ba9-8512-49cb-b6c6-b9185ec53434"
       },
       {
-        "variant": "B",
-        "startIndex": 0,
-        "isDisplayed": false,
-        "parsedForm": "読む",
-        "vocabId": "68289ba9-8512-49cb-b6c6-b9185ec53434"
+        "Variant": "B",
+        "StartIndex": 0,
+        "IsDisplayed": false,
+        "ParsedForm": "読む",
+        "VocabId": "68289ba9-8512-49cb-b6c6-b9185ec53434"
       },
       {
-        "variant": "S",
-        "startIndex": 1,
-        "isDisplayed": true,
-        "parsedForm": "う以上",
-        "vocabId": "d1ee9958-29fd-496e-9047-ac60d8396340"
+        "Variant": "S",
+        "StartIndex": 1,
+        "IsDisplayed": true,
+        "ParsedForm": "う以上",
+        "VocabId": "d1ee9958-29fd-496e-9047-ac60d8396340"
       },
       {
-        "variant": "B",
-        "startIndex": 1,
-        "isDisplayed": false,
-        "parsedForm": "う",
-        "vocabId": "dcca0586-d8a4-4281-9f5f-a50f58a75fb2"
+        "Variant": "B",
+        "StartIndex": 1,
+        "IsDisplayed": false,
+        "ParsedForm": "う",
+        "VocabId": "dcca0586-d8a4-4281-9f5f-a50f58a75fb2"
       },
       {
-        "variant": "S",
-        "startIndex": 2,
-        "isDisplayed": false,
-        "parsedForm": "以上",
-        "vocabId": "046f27a6-1aaa-4372-b424-3540b7d2b975"
+        "Variant": "S",
+        "StartIndex": 2,
+        "IsDisplayed": false,
+        "ParsedForm": "以上",
+        "VocabId": "046f27a6-1aaa-4372-b424-3540b7d2b975"
       }
     ]
   },
-  "sourceName": "",
-  "sourceData": {
-    "question": "読む以上",
-    "answer": "",
-    "comments": "",
-    "externalId": "",
-    "audio": [],
-    "screenshots": []
+  "SourceName": "",
+  "SourceData": {
+    "Question": "読む以上",
+    "Answer": "",
+    "Comments": "",
+    "ExternalId": "",
+    "Audio": [],
+    "Screenshots": []
   },
-  "parsingCase": {
-    "name": "a vocab entered with the dictionary form ending placeholder displays after any dictionary form ending",
-    "why": "Converted from When_analyzing_a_sentence_where_a_dictionary_form_verb_is_followed_by_a_vocab_entered_with_the_dictionary_form_ending_placeholder, against vocab copied by hand, which expected the breakdown to display the vocab う以上, which requires the dictionary form start and has no forms but its question.",
-    "verdictOnTheDisplayedVocab": "verified",
-    "expected": {
-      "parsedWords": [
+  "ParsingCase": {
+    "Name": "a vocab entered with the dictionary form ending placeholder displays after any dictionary form ending",
+    "Why": "Converted from When_analyzing_a_sentence_where_a_dictionary_form_verb_is_followed_by_a_vocab_entered_with_the_dictionary_form_ending_placeholder, against vocab copied by hand, which expected the breakdown to display the vocab う以上, which requires the dictionary form start and has no forms but its question.",
+    "VerdictOnTheDisplayedVocab": "verified",
+    "Expected": {
+      "ParsedWords": [
         {
-          "variant": "S",
-          "startIndex": 0,
-          "isDisplayed": true,
-          "parsedForm": "読む",
-          "vocabId": "68289ba9-8512-49cb-b6c6-b9185ec53434"
+          "Variant": "S",
+          "StartIndex": 0,
+          "IsDisplayed": true,
+          "ParsedForm": "読む",
+          "VocabId": "68289ba9-8512-49cb-b6c6-b9185ec53434"
         },
         {
-          "variant": "B",
-          "startIndex": 0,
-          "isDisplayed": false,
-          "parsedForm": "読む",
-          "vocabId": "68289ba9-8512-49cb-b6c6-b9185ec53434"
+          "Variant": "B",
+          "StartIndex": 0,
+          "IsDisplayed": false,
+          "ParsedForm": "読む",
+          "VocabId": "68289ba9-8512-49cb-b6c6-b9185ec53434"
         },
         {
-          "variant": "S",
-          "startIndex": 1,
-          "isDisplayed": true,
-          "parsedForm": "う以上",
-          "vocabId": "d1ee9958-29fd-496e-9047-ac60d8396340"
+          "Variant": "S",
+          "StartIndex": 1,
+          "IsDisplayed": true,
+          "ParsedForm": "う以上",
+          "VocabId": "d1ee9958-29fd-496e-9047-ac60d8396340"
         },
         {
-          "variant": "B",
-          "startIndex": 1,
-          "isDisplayed": false,
-          "parsedForm": "う",
-          "vocabId": "dcca0586-d8a4-4281-9f5f-a50f58a75fb2"
+          "Variant": "B",
+          "StartIndex": 1,
+          "IsDisplayed": false,
+          "ParsedForm": "う",
+          "VocabId": "dcca0586-d8a4-4281-9f5f-a50f58a75fb2"
         },
         {
-          "variant": "S",
-          "startIndex": 2,
-          "isDisplayed": false,
-          "parsedForm": "以上",
-          "vocabId": "046f27a6-1aaa-4372-b424-3540b7d2b975"
+          "Variant": "S",
+          "StartIndex": 2,
+          "IsDisplayed": false,
+          "ParsedForm": "以上",
+          "VocabId": "046f27a6-1aaa-4372-b424-3540b7d2b975"
         }
       ],
-      "breakdowns": [
+      "Breakdowns": [
         {
-          "options": {
+          "Options": {
             "hideAllCompounds": false
           },
-          "displayedWords": [
+          "DisplayedWords": [
             {
-              "form": "読む",
-              "startIndex": 0,
-              "variant": "S",
-              "isEmergencyDisplayed": false,
-              "vocabId": "68289ba9-8512-49cb-b6c6-b9185ec53434"
+              "Form": "読む",
+              "StartIndex": 0,
+              "Variant": "S",
+              "IsEmergencyDisplayed": false,
+              "VocabId": "68289ba9-8512-49cb-b6c6-b9185ec53434"
             },
             {
-              "form": "う以上",
-              "startIndex": 1,
-              "variant": "S",
-              "isEmergencyDisplayed": false,
-              "vocabId": "d1ee9958-29fd-496e-9047-ac60d8396340"
+              "Form": "う以上",
+              "StartIndex": 1,
+              "Variant": "S",
+              "IsEmergencyDisplayed": false,
+              "VocabId": "d1ee9958-29fd-496e-9047-ac60d8396340"
             }
           ]
         },
         {
-          "options": {
+          "Options": {
             "hideAllCompounds": true
           },
-          "displayedWords": [
+          "DisplayedWords": [
             {
-              "form": "読む",
-              "startIndex": 0,
-              "variant": "S",
-              "isEmergencyDisplayed": false,
-              "vocabId": "68289ba9-8512-49cb-b6c6-b9185ec53434"
+              "Form": "読む",
+              "StartIndex": 0,
+              "Variant": "S",
+              "IsEmergencyDisplayed": false,
+              "VocabId": "68289ba9-8512-49cb-b6c6-b9185ec53434"
             },
             {
-              "form": "う",
-              "startIndex": 1,
-              "variant": "B",
-              "isEmergencyDisplayed": false,
-              "vocabId": "dcca0586-d8a4-4281-9f5f-a50f58a75fb2"
+              "Form": "う",
+              "StartIndex": 1,
+              "Variant": "B",
+              "IsEmergencyDisplayed": false,
+              "VocabId": "dcca0586-d8a4-4281-9f5f-a50f58a75fb2"
             },
             {
-              "form": "以上",
-              "startIndex": 2,
-              "variant": "S",
-              "isEmergencyDisplayed": false,
-              "vocabId": "046f27a6-1aaa-4372-b424-3540b7d2b975"
+              "Form": "以上",
+              "StartIndex": 2,
+              "Variant": "S",
+              "IsEmergencyDisplayed": false,
+              "VocabId": "046f27a6-1aaa-4372-b424-3540b7d2b975"
             }
           ]
         }
       ]
     }
   },
-  "id": "9bdd6cc9-269d-4925-940b-1155bd264a78",
-  "tags": []
+  "Id": "9bdd6cc9-269d-4925-940b-1155bd264a78",
+  "Tags": []
 }

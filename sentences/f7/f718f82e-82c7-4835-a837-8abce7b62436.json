@@ -1,105 +1,105 @@
 {
-  "corpusQuestion": "",
-  "corpusAnswer": "",
-  "comments": "",
-  "reading": "",
-  "audio": [
+  "CorpusQuestion": "",
+  "CorpusAnswer": "",
+  "Comments": "",
+  "Reading": "",
+  "Audio": [
     {
-      "fileName": "hypertts-612386503240afde025f1d355a7fece09d3db1ceaf9a957cb83e048e.mp3",
-      "isOurs": true,
-      "isTextToSpeech": true,
-      "textToSpeechVoice": "Azure ja-JP-MayuNeural",
-      "voiceGender": "female"
+      "FileName": "hypertts-612386503240afde025f1d355a7fece09d3db1ceaf9a957cb83e048e.mp3",
+      "IsOurs": true,
+      "IsTextToSpeech": true,
+      "TextToSpeechVoice": "Azure ja-JP-MayuNeural",
+      "VoiceGender": "female"
     }
   ],
-  "screenshots": [],
-  "configuration": {
-    "highlightedWords": [
+  "Screenshots": [],
+  "Configuration": {
+    "HighlightedWords": [
       "上がる"
     ],
-    "incorrectMatches": [],
-    "hiddenMatches": []
+    "IncorrectMatches": [],
+    "HiddenMatches": []
   },
-  "parsingResult": {
-    "sentence": "三フロア上までエレベーターで上がりましょう。",
-    "parserVersion": "text_analysis_0.1",
-    "parsedWords": [
+  "ParsingResult": {
+    "Sentence": "三フロア上までエレベーターで上がりましょう。",
+    "ParserVersion": "text_analysis_0.1",
+    "ParsedWords": [
       {
-        "variant": "S",
-        "startIndex": 0,
-        "isDisplayed": true,
-        "parsedForm": "三",
-        "vocabId": "9d3a384a-b3df-4afc-a52d-e7c14c1be994"
+        "Variant": "S",
+        "StartIndex": 0,
+        "IsDisplayed": true,
+        "ParsedForm": "三",
+        "VocabId": "9d3a384a-b3df-4afc-a52d-e7c14c1be994"
       },
       {
-        "variant": "S",
-        "startIndex": 1,
-        "isDisplayed": true,
-        "parsedForm": "フロア",
-        "vocabId": "99ef00ea-f13c-495b-be1a-40408adb66bf"
+        "Variant": "S",
+        "StartIndex": 1,
+        "IsDisplayed": true,
+        "ParsedForm": "フロア",
+        "VocabId": "99ef00ea-f13c-495b-be1a-40408adb66bf"
       },
       {
-        "variant": "S",
-        "startIndex": 4,
-        "isDisplayed": true,
-        "parsedForm": "上",
-        "vocabId": "089d5c3f-9358-4e16-b555-c0cc33d8cd7b"
+        "Variant": "S",
+        "StartIndex": 4,
+        "IsDisplayed": true,
+        "ParsedForm": "上",
+        "VocabId": "089d5c3f-9358-4e16-b555-c0cc33d8cd7b"
       },
       {
-        "variant": "S",
-        "startIndex": 5,
-        "isDisplayed": true,
-        "parsedForm": "まで",
-        "vocabId": "26028f99-eb3d-43f9-981f-d70539403c08"
+        "Variant": "S",
+        "StartIndex": 5,
+        "IsDisplayed": true,
+        "ParsedForm": "まで",
+        "VocabId": "26028f99-eb3d-43f9-981f-d70539403c08"
       },
       {
-        "variant": "S",
-        "startIndex": 7,
-        "isDisplayed": true,
-        "parsedForm": "エレベーター",
-        "vocabId": "9e91a103-21e8-458d-b0c5-b01f64bf625a"
+        "Variant": "S",
+        "StartIndex": 7,
+        "IsDisplayed": true,
+        "ParsedForm": "エレベーター",
+        "VocabId": "9e91a103-21e8-458d-b0c5-b01f64bf625a"
       },
       {
-        "variant": "S",
-        "startIndex": 13,
-        "isDisplayed": true,
-        "parsedForm": "で",
-        "vocabId": "67a62904-bc8a-4b97-8ea5-69364da19acd"
+        "Variant": "S",
+        "StartIndex": 13,
+        "IsDisplayed": true,
+        "ParsedForm": "で",
+        "VocabId": "67a62904-bc8a-4b97-8ea5-69364da19acd"
       },
       {
-        "variant": "B",
-        "startIndex": 14,
-        "isDisplayed": true,
-        "parsedForm": "上がる",
-        "vocabId": "070bad79-2cd6-464c-97b4-6af002bd6b51"
+        "Variant": "B",
+        "StartIndex": 14,
+        "IsDisplayed": true,
+        "ParsedForm": "上がる",
+        "VocabId": "070bad79-2cd6-464c-97b4-6af002bd6b51"
       },
       {
-        "variant": "S",
-        "startIndex": 17,
-        "isDisplayed": true,
-        "parsedForm": "ましょう",
-        "vocabId": "ac05f827-6b0c-4446-85e6-088df140eb9c"
+        "Variant": "S",
+        "StartIndex": 17,
+        "IsDisplayed": true,
+        "ParsedForm": "ましょう",
+        "VocabId": "ac05f827-6b0c-4446-85e6-088df140eb9c"
       },
       {
-        "variant": "B",
-        "startIndex": 17,
-        "isDisplayed": false,
-        "parsedForm": "ます",
-        "vocabId": "d3765dc0-d7b5-439a-81ab-84ba2f89b7b7"
+        "Variant": "B",
+        "StartIndex": 17,
+        "IsDisplayed": false,
+        "ParsedForm": "ます",
+        "VocabId": "d3765dc0-d7b5-439a-81ab-84ba2f89b7b7"
       }
     ]
   },
-  "sourceName": "",
-  "sourceData": {
-    "question": "三フロア上までエレベーターで上がりましょう。",
-    "answer": "Let's take the elevator up three floors.",
-    "comments": "",
-    "externalId": "",
-    "audio": [],
-    "screenshots": []
+  "SourceName": "",
+  "SourceData": {
+    "Question": "三フロア上までエレベーターで上がりましょう。",
+    "Answer": "Let's take the elevator up three floors.",
+    "Comments": "",
+    "ExternalId": "",
+    "Audio": [],
+    "Screenshots": []
   },
-  "id": "f718f82e-82c7-4835-a837-8abce7b62436",
-  "tags": [
+  "Id": "f718f82e-82c7-4835-a837-8abce7b62436",
+  "Tags": [
     "source::wani::current"
   ]
 }

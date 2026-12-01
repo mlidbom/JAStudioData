@@ -1,230 +1,230 @@
 {
-  "corpusQuestion": "",
-  "corpusAnswer": "",
-  "comments": "",
-  "reading": "",
-  "audio": [],
-  "screenshots": [],
-  "configuration": {
-    "highlightedWords": [],
-    "incorrectMatches": [],
-    "hiddenMatches": []
+  "CorpusQuestion": "",
+  "CorpusAnswer": "",
+  "Comments": "",
+  "Reading": "",
+  "Audio": [],
+  "Screenshots": [],
+  "Configuration": {
+    "HighlightedWords": [],
+    "IncorrectMatches": [],
+    "HiddenMatches": []
   },
-  "parsingResult": {
-    "sentence": "見えなくなったって そんな",
-    "parserVersion": "text_analysis_0.1",
-    "parsedWords": [
+  "ParsingResult": {
+    "Sentence": "見えなくなったって そんな",
+    "ParserVersion": "text_analysis_0.1",
+    "ParsedWords": [
       {
-        "variant": "B",
-        "startIndex": 0,
-        "isDisplayed": true,
-        "parsedForm": "見えない",
-        "vocabId": "74503724-c033-4378-b939-30894c81688a"
+        "Variant": "B",
+        "StartIndex": 0,
+        "IsDisplayed": true,
+        "ParsedForm": "見えない",
+        "VocabId": "74503724-c033-4378-b939-30894c81688a"
       },
       {
-        "variant": "B",
-        "startIndex": 0,
-        "isDisplayed": false,
-        "parsedForm": "見える",
-        "vocabId": "ce9c2ee9-3dc1-4e35-b8f8-5ea87558edfb"
+        "Variant": "B",
+        "StartIndex": 0,
+        "IsDisplayed": false,
+        "ParsedForm": "見える",
+        "VocabId": "ce9c2ee9-3dc1-4e35-b8f8-5ea87558edfb"
       },
       {
-        "variant": "B",
-        "startIndex": 2,
-        "isDisplayed": false,
-        "parsedForm": "なくなる",
-        "vocabId": "50a74d8f-cfa8-4311-a586-238e3c6a717d"
+        "Variant": "B",
+        "StartIndex": 2,
+        "IsDisplayed": false,
+        "ParsedForm": "なくなる",
+        "VocabId": "50a74d8f-cfa8-4311-a586-238e3c6a717d"
       },
       {
-        "variant": "S",
-        "startIndex": 2,
-        "isDisplayed": false,
-        "parsedForm": "なく",
-        "vocabId": "7e6a66f8-fa48-4ec2-b7ed-89f9ee3eaa20"
+        "Variant": "S",
+        "StartIndex": 2,
+        "IsDisplayed": false,
+        "ParsedForm": "なく",
+        "VocabId": "7e6a66f8-fa48-4ec2-b7ed-89f9ee3eaa20"
       },
       {
-        "variant": "B",
-        "startIndex": 2,
-        "isDisplayed": false,
-        "parsedForm": "ない",
-        "vocabId": "1d4932a0-8cac-4af7-8a41-3b8a0d69fe9f"
+        "Variant": "B",
+        "StartIndex": 2,
+        "IsDisplayed": false,
+        "ParsedForm": "ない",
+        "VocabId": "1d4932a0-8cac-4af7-8a41-3b8a0d69fe9f"
       },
       {
-        "variant": "B",
-        "startIndex": 4,
-        "isDisplayed": true,
-        "parsedForm": "なる",
-        "vocabId": "9b45c525-8634-48f9-9a05-7b7c37a828c4"
+        "Variant": "B",
+        "StartIndex": 4,
+        "IsDisplayed": true,
+        "ParsedForm": "なる",
+        "VocabId": "9b45c525-8634-48f9-9a05-7b7c37a828c4"
       },
       {
-        "variant": "S",
-        "startIndex": 6,
-        "isDisplayed": true,
-        "parsedForm": "たって",
-        "vocabId": "8648ac0e-7968-4ef9-9283-9dd15a5b5f98"
+        "Variant": "S",
+        "StartIndex": 6,
+        "IsDisplayed": true,
+        "ParsedForm": "たって",
+        "VocabId": "8648ac0e-7968-4ef9-9283-9dd15a5b5f98"
       },
       {
-        "variant": "S",
-        "startIndex": 10,
-        "isDisplayed": true,
-        "parsedForm": "そんな",
-        "vocabId": "77f856e1-d5af-4607-9f2d-88dde70cdb30"
+        "Variant": "S",
+        "StartIndex": 10,
+        "IsDisplayed": true,
+        "ParsedForm": "そんな",
+        "VocabId": "77f856e1-d5af-4607-9f2d-88dde70cdb30"
       }
     ]
   },
-  "sourceName": "",
-  "sourceData": {
-    "question": "見えなくなったって そんな",
-    "answer": "",
-    "comments": "",
-    "externalId": "",
-    "audio": [],
-    "screenshots": []
+  "SourceName": "",
+  "SourceData": {
+    "Question": "見えなくなったって そんな",
+    "Answer": "",
+    "Comments": "",
+    "ExternalId": "",
+    "Audio": [],
+    "Screenshots": []
   },
-  "parsingCase": {
-    "name": "misc stuff",
-    "why": "Converted from SentenceAnalysisViewModelWithSelectDataTests.MiscStuff, against vocab copied by hand, expected the breakdown to display: 見える | なくなる | たって:emergency | そんな.",
-    "verdictOnTheDisplayedVocab": "verified",
-    "expected": {
-      "parsedWords": [
+  "ParsingCase": {
+    "Name": "misc stuff",
+    "Why": "Converted from SentenceAnalysisViewModelWithSelectDataTests.MiscStuff, against vocab copied by hand, expected the breakdown to display: 見える | なくなる | たって:emergency | そんな.",
+    "VerdictOnTheDisplayedVocab": "verified",
+    "Expected": {
+      "ParsedWords": [
         {
-          "variant": "B",
-          "startIndex": 0,
-          "isDisplayed": true,
-          "parsedForm": "見えない",
-          "vocabId": "74503724-c033-4378-b939-30894c81688a"
+          "Variant": "B",
+          "StartIndex": 0,
+          "IsDisplayed": true,
+          "ParsedForm": "見えない",
+          "VocabId": "74503724-c033-4378-b939-30894c81688a"
         },
         {
-          "variant": "B",
-          "startIndex": 0,
-          "isDisplayed": false,
-          "parsedForm": "見える",
-          "vocabId": "ce9c2ee9-3dc1-4e35-b8f8-5ea87558edfb"
+          "Variant": "B",
+          "StartIndex": 0,
+          "IsDisplayed": false,
+          "ParsedForm": "見える",
+          "VocabId": "ce9c2ee9-3dc1-4e35-b8f8-5ea87558edfb"
         },
         {
-          "variant": "B",
-          "startIndex": 2,
-          "isDisplayed": false,
-          "parsedForm": "なくなる",
-          "vocabId": "50a74d8f-cfa8-4311-a586-238e3c6a717d"
+          "Variant": "B",
+          "StartIndex": 2,
+          "IsDisplayed": false,
+          "ParsedForm": "なくなる",
+          "VocabId": "50a74d8f-cfa8-4311-a586-238e3c6a717d"
         },
         {
-          "variant": "S",
-          "startIndex": 2,
-          "isDisplayed": false,
-          "parsedForm": "なく",
-          "vocabId": "7e6a66f8-fa48-4ec2-b7ed-89f9ee3eaa20"
+          "Variant": "S",
+          "StartIndex": 2,
+          "IsDisplayed": false,
+          "ParsedForm": "なく",
+          "VocabId": "7e6a66f8-fa48-4ec2-b7ed-89f9ee3eaa20"
         },
         {
-          "variant": "B",
-          "startIndex": 2,
-          "isDisplayed": false,
-          "parsedForm": "ない",
-          "vocabId": "1d4932a0-8cac-4af7-8a41-3b8a0d69fe9f"
+          "Variant": "B",
+          "StartIndex": 2,
+          "IsDisplayed": false,
+          "ParsedForm": "ない",
+          "VocabId": "1d4932a0-8cac-4af7-8a41-3b8a0d69fe9f"
         },
         {
-          "variant": "B",
-          "startIndex": 4,
-          "isDisplayed": true,
-          "parsedForm": "なる",
-          "vocabId": "9b45c525-8634-48f9-9a05-7b7c37a828c4"
+          "Variant": "B",
+          "StartIndex": 4,
+          "IsDisplayed": true,
+          "ParsedForm": "なる",
+          "VocabId": "9b45c525-8634-48f9-9a05-7b7c37a828c4"
         },
         {
-          "variant": "S",
-          "startIndex": 6,
-          "isDisplayed": true,
-          "parsedForm": "たって",
-          "vocabId": "8648ac0e-7968-4ef9-9283-9dd15a5b5f98"
+          "Variant": "S",
+          "StartIndex": 6,
+          "IsDisplayed": true,
+          "ParsedForm": "たって",
+          "VocabId": "8648ac0e-7968-4ef9-9283-9dd15a5b5f98"
         },
         {
-          "variant": "S",
-          "startIndex": 10,
-          "isDisplayed": true,
-          "parsedForm": "そんな",
-          "vocabId": "77f856e1-d5af-4607-9f2d-88dde70cdb30"
+          "Variant": "S",
+          "StartIndex": 10,
+          "IsDisplayed": true,
+          "ParsedForm": "そんな",
+          "VocabId": "77f856e1-d5af-4607-9f2d-88dde70cdb30"
         }
       ],
-      "breakdowns": [
+      "Breakdowns": [
         {
-          "options": {
+          "Options": {
             "hideAllCompounds": false
           },
-          "displayedWords": [
+          "DisplayedWords": [
             {
-              "form": "見えない",
-              "startIndex": 0,
-              "variant": "B",
-              "isEmergencyDisplayed": false,
-              "vocabId": "74503724-c033-4378-b939-30894c81688a"
+              "Form": "見えない",
+              "StartIndex": 0,
+              "Variant": "B",
+              "IsEmergencyDisplayed": false,
+              "VocabId": "74503724-c033-4378-b939-30894c81688a"
             },
             {
-              "form": "なる",
-              "startIndex": 4,
-              "variant": "B",
-              "isEmergencyDisplayed": false,
-              "vocabId": "9b45c525-8634-48f9-9a05-7b7c37a828c4"
+              "Form": "なる",
+              "StartIndex": 4,
+              "Variant": "B",
+              "IsEmergencyDisplayed": false,
+              "VocabId": "9b45c525-8634-48f9-9a05-7b7c37a828c4"
             },
             {
-              "form": "たって",
-              "startIndex": 6,
-              "variant": "S",
-              "isEmergencyDisplayed": false,
-              "vocabId": "8648ac0e-7968-4ef9-9283-9dd15a5b5f98"
+              "Form": "たって",
+              "StartIndex": 6,
+              "Variant": "S",
+              "IsEmergencyDisplayed": false,
+              "VocabId": "8648ac0e-7968-4ef9-9283-9dd15a5b5f98"
             },
             {
-              "form": "そんな",
-              "startIndex": 10,
-              "variant": "S",
-              "isEmergencyDisplayed": false,
-              "vocabId": "77f856e1-d5af-4607-9f2d-88dde70cdb30"
+              "Form": "そんな",
+              "StartIndex": 10,
+              "Variant": "S",
+              "IsEmergencyDisplayed": false,
+              "VocabId": "77f856e1-d5af-4607-9f2d-88dde70cdb30"
             }
           ]
         },
         {
-          "options": {
+          "Options": {
             "hideAllCompounds": true
           },
-          "displayedWords": [
+          "DisplayedWords": [
             {
-              "form": "見える",
-              "startIndex": 0,
-              "variant": "B",
-              "isEmergencyDisplayed": false,
-              "vocabId": "ce9c2ee9-3dc1-4e35-b8f8-5ea87558edfb"
+              "Form": "見える",
+              "StartIndex": 0,
+              "Variant": "B",
+              "IsEmergencyDisplayed": false,
+              "VocabId": "ce9c2ee9-3dc1-4e35-b8f8-5ea87558edfb"
             },
             {
-              "form": "なく",
-              "startIndex": 2,
-              "variant": "S",
-              "isEmergencyDisplayed": false,
-              "vocabId": "7e6a66f8-fa48-4ec2-b7ed-89f9ee3eaa20"
+              "Form": "なく",
+              "StartIndex": 2,
+              "Variant": "S",
+              "IsEmergencyDisplayed": false,
+              "VocabId": "7e6a66f8-fa48-4ec2-b7ed-89f9ee3eaa20"
             },
             {
-              "form": "なる",
-              "startIndex": 4,
-              "variant": "B",
-              "isEmergencyDisplayed": false,
-              "vocabId": "9b45c525-8634-48f9-9a05-7b7c37a828c4"
+              "Form": "なる",
+              "StartIndex": 4,
+              "Variant": "B",
+              "IsEmergencyDisplayed": false,
+              "VocabId": "9b45c525-8634-48f9-9a05-7b7c37a828c4"
             },
             {
-              "form": "たって",
-              "startIndex": 6,
-              "variant": "S",
-              "isEmergencyDisplayed": false,
-              "vocabId": "8648ac0e-7968-4ef9-9283-9dd15a5b5f98"
+              "Form": "たって",
+              "StartIndex": 6,
+              "Variant": "S",
+              "IsEmergencyDisplayed": false,
+              "VocabId": "8648ac0e-7968-4ef9-9283-9dd15a5b5f98"
             },
             {
-              "form": "そんな",
-              "startIndex": 10,
-              "variant": "S",
-              "isEmergencyDisplayed": false,
-              "vocabId": "77f856e1-d5af-4607-9f2d-88dde70cdb30"
+              "Form": "そんな",
+              "StartIndex": 10,
+              "Variant": "S",
+              "IsEmergencyDisplayed": false,
+              "VocabId": "77f856e1-d5af-4607-9f2d-88dde70cdb30"
             }
           ]
         }
       ]
     }
   },
-  "id": "168359af-6afc-46ce-8055-3f9f36e26ba5",
-  "tags": []
+  "Id": "168359af-6afc-46ce-8055-3f9f36e26ba5",
+  "Tags": []
 }

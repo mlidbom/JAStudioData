@@ -1,105 +1,105 @@
 {
-  "corpusQuestion": "",
-  "corpusAnswer": "",
-  "comments": "",
-  "reading": "",
-  "audio": [
+  "CorpusQuestion": "",
+  "CorpusAnswer": "",
+  "Comments": "",
+  "Reading": "",
+  "Audio": [
     {
-      "fileName": "hypertts-e10c21fc67fb97ce1e07b6c341ebd0713f63aefd6019ce5bbf380bd6.mp3",
-      "isOurs": true,
-      "isTextToSpeech": true,
-      "textToSpeechVoice": "Azure ja-JP-ShioriNeural",
-      "voiceGender": "female"
+      "FileName": "hypertts-e10c21fc67fb97ce1e07b6c341ebd0713f63aefd6019ce5bbf380bd6.mp3",
+      "IsOurs": true,
+      "IsTextToSpeech": true,
+      "TextToSpeechVoice": "Azure ja-JP-ShioriNeural",
+      "VoiceGender": "female"
     }
   ],
-  "screenshots": [],
-  "configuration": {
-    "highlightedWords": [
+  "Screenshots": [],
+  "Configuration": {
+    "HighlightedWords": [
       "明らか"
     ],
-    "incorrectMatches": [],
-    "hiddenMatches": []
+    "IncorrectMatches": [],
+    "HiddenMatches": []
   },
-  "parsingResult": {
-    "sentence": "今日のコウイチは明らかにおかしい。",
-    "parserVersion": "text_analysis_0.1",
-    "parsedWords": [
+  "ParsingResult": {
+    "Sentence": "今日のコウイチは明らかにおかしい。",
+    "ParserVersion": "text_analysis_0.1",
+    "ParsedWords": [
       {
-        "variant": "S",
-        "startIndex": 0,
-        "isDisplayed": true,
-        "parsedForm": "今日",
-        "vocabId": "d261f5d8-157b-4fe7-ad9c-ca1303d84398"
+        "Variant": "S",
+        "StartIndex": 0,
+        "IsDisplayed": true,
+        "ParsedForm": "今日",
+        "VocabId": "d261f5d8-157b-4fe7-ad9c-ca1303d84398"
       },
       {
-        "variant": "S",
-        "startIndex": 2,
-        "isDisplayed": true,
-        "parsedForm": "の",
-        "vocabId": "33bf9bc1-0744-4973-8d45-5776bc54eac1"
+        "Variant": "S",
+        "StartIndex": 2,
+        "IsDisplayed": true,
+        "ParsedForm": "の",
+        "VocabId": "33bf9bc1-0744-4973-8d45-5776bc54eac1"
       },
       {
-        "variant": "S",
-        "startIndex": 3,
-        "isDisplayed": true,
-        "parsedForm": "コウイチ",
-        "vocabId": "0f9f5341-381a-4343-88d1-d304a4fa828c"
+        "Variant": "S",
+        "StartIndex": 3,
+        "IsDisplayed": true,
+        "ParsedForm": "コウイチ",
+        "VocabId": "0f9f5341-381a-4343-88d1-d304a4fa828c"
       },
       {
-        "variant": "S",
-        "startIndex": 3,
-        "isDisplayed": false,
-        "parsedForm": "コウ",
-        "vocabId": "d992e49f-4d8a-4865-b182-c8f637156f37"
+        "Variant": "S",
+        "StartIndex": 3,
+        "IsDisplayed": false,
+        "ParsedForm": "コウ",
+        "VocabId": "d992e49f-4d8a-4865-b182-c8f637156f37"
       },
       {
-        "variant": "S",
-        "startIndex": 7,
-        "isDisplayed": true,
-        "parsedForm": "は",
-        "vocabId": "825f4f56-9e9b-4eb9-92e2-099dc6d0c677"
+        "Variant": "S",
+        "StartIndex": 7,
+        "IsDisplayed": true,
+        "ParsedForm": "は",
+        "VocabId": "825f4f56-9e9b-4eb9-92e2-099dc6d0c677"
       },
       {
-        "variant": "S",
-        "startIndex": 8,
-        "isDisplayed": true,
-        "parsedForm": "明らかに",
-        "vocabId": "38f8366a-55ef-4b10-8506-88d43a217362"
+        "Variant": "S",
+        "StartIndex": 8,
+        "IsDisplayed": true,
+        "ParsedForm": "明らかに",
+        "VocabId": "38f8366a-55ef-4b10-8506-88d43a217362"
       },
       {
-        "variant": "S",
-        "startIndex": 8,
-        "isDisplayed": false,
-        "parsedForm": "明らか",
-        "vocabId": "2a69b639-2251-4114-893a-708eb7ba03ee"
+        "Variant": "S",
+        "StartIndex": 8,
+        "IsDisplayed": false,
+        "ParsedForm": "明らか",
+        "VocabId": "2a69b639-2251-4114-893a-708eb7ba03ee"
       },
       {
-        "variant": "S",
-        "startIndex": 11,
-        "isDisplayed": false,
-        "parsedForm": "に",
-        "vocabId": "7391aab7-d24e-4260-8395-e7b757406ef6"
+        "Variant": "S",
+        "StartIndex": 11,
+        "IsDisplayed": false,
+        "ParsedForm": "に",
+        "VocabId": "7391aab7-d24e-4260-8395-e7b757406ef6"
       },
       {
-        "variant": "S",
-        "startIndex": 12,
-        "isDisplayed": true,
-        "parsedForm": "おかしい",
-        "vocabId": "99e6fcb1-046c-4e13-8de4-bb25d0a7b681"
+        "Variant": "S",
+        "StartIndex": 12,
+        "IsDisplayed": true,
+        "ParsedForm": "おかしい",
+        "VocabId": "99e6fcb1-046c-4e13-8de4-bb25d0a7b681"
       }
     ]
   },
-  "sourceName": "",
-  "sourceData": {
-    "question": "今日のコウイチは明らかにおかしい。",
-    "answer": "Koichi is clearly acting strange today.",
-    "comments": "",
-    "externalId": "",
-    "audio": [],
-    "screenshots": []
+  "SourceName": "",
+  "SourceData": {
+    "Question": "今日のコウイチは明らかにおかしい。",
+    "Answer": "Koichi is clearly acting strange today.",
+    "Comments": "",
+    "ExternalId": "",
+    "Audio": [],
+    "Screenshots": []
   },
-  "id": "605265a6-5231-4376-af72-fc1717ac19bf",
-  "tags": [
+  "Id": "605265a6-5231-4376-af72-fc1717ac19bf",
+  "Tags": [
     "source::wani::current"
   ]
 }

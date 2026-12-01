@@ -1,105 +1,105 @@
 {
-  "corpusQuestion": "",
-  "corpusAnswer": "",
-  "comments": "",
-  "reading": "",
-  "audio": [
+  "CorpusQuestion": "",
+  "CorpusAnswer": "",
+  "Comments": "",
+  "Reading": "",
+  "Audio": [
     {
-      "fileName": "hypertts-cc5a29813a97693da156d0e80704f9e55de416449e716bc6c34983be.mp3",
-      "isOurs": true,
-      "isTextToSpeech": true,
-      "textToSpeechVoice": "Azure ja-JP-ShioriNeural",
-      "voiceGender": "female"
+      "FileName": "hypertts-cc5a29813a97693da156d0e80704f9e55de416449e716bc6c34983be.mp3",
+      "IsOurs": true,
+      "IsTextToSpeech": true,
+      "TextToSpeechVoice": "Azure ja-JP-ShioriNeural",
+      "VoiceGender": "female"
     }
   ],
-  "screenshots": [],
-  "configuration": {
-    "highlightedWords": [
+  "Screenshots": [],
+  "Configuration": {
+    "HighlightedWords": [
       "山びこ"
     ],
-    "incorrectMatches": [],
-    "hiddenMatches": []
+    "IncorrectMatches": [],
+    "HiddenMatches": []
   },
-  "parsingResult": {
-    "sentence": "それは、「山びこ」というレストランでした。",
-    "parserVersion": "text_analysis_0.1",
-    "parsedWords": [
+  "ParsingResult": {
+    "Sentence": "それは、「山びこ」というレストランでした。",
+    "ParserVersion": "text_analysis_0.1",
+    "ParsedWords": [
       {
-        "variant": "S",
-        "startIndex": 0,
-        "isDisplayed": true,
-        "parsedForm": "それは",
-        "vocabId": "fea870fe-dab5-483b-86a2-24c2b6b370af"
+        "Variant": "S",
+        "StartIndex": 0,
+        "IsDisplayed": true,
+        "ParsedForm": "それは",
+        "VocabId": "fea870fe-dab5-483b-86a2-24c2b6b370af"
       },
       {
-        "variant": "S",
-        "startIndex": 0,
-        "isDisplayed": false,
-        "parsedForm": "それ",
-        "vocabId": "649623f9-ee80-4187-b7b3-955e4738b82d"
+        "Variant": "S",
+        "StartIndex": 0,
+        "IsDisplayed": false,
+        "ParsedForm": "それ",
+        "VocabId": "649623f9-ee80-4187-b7b3-955e4738b82d"
       },
       {
-        "variant": "S",
-        "startIndex": 2,
-        "isDisplayed": false,
-        "parsedForm": "は",
-        "vocabId": "825f4f56-9e9b-4eb9-92e2-099dc6d0c677"
+        "Variant": "S",
+        "StartIndex": 2,
+        "IsDisplayed": false,
+        "ParsedForm": "は",
+        "VocabId": "825f4f56-9e9b-4eb9-92e2-099dc6d0c677"
       },
       {
-        "variant": "S",
-        "startIndex": 5,
-        "isDisplayed": true,
-        "parsedForm": "山びこ",
-        "vocabId": "687f5493-2b30-4f27-9fde-7b5b09dfb63d"
+        "Variant": "S",
+        "StartIndex": 5,
+        "IsDisplayed": true,
+        "ParsedForm": "山びこ",
+        "VocabId": "687f5493-2b30-4f27-9fde-7b5b09dfb63d"
       },
       {
-        "variant": "S",
-        "startIndex": 9,
-        "isDisplayed": true,
-        "parsedForm": "という",
-        "vocabId": "b7d43154-7f1a-4996-be3d-41a7157a734a"
+        "Variant": "S",
+        "StartIndex": 9,
+        "IsDisplayed": true,
+        "ParsedForm": "という",
+        "VocabId": "b7d43154-7f1a-4996-be3d-41a7157a734a"
       },
       {
-        "variant": "S",
-        "startIndex": 12,
-        "isDisplayed": true,
-        "parsedForm": "レストラン",
-        "vocabId": "53037233-e412-4149-9b9f-0ddfc88244b3"
+        "Variant": "S",
+        "StartIndex": 12,
+        "IsDisplayed": true,
+        "ParsedForm": "レストラン",
+        "VocabId": "53037233-e412-4149-9b9f-0ddfc88244b3"
       },
       {
-        "variant": "S",
-        "startIndex": 17,
-        "isDisplayed": true,
-        "parsedForm": "でした",
-        "vocabId": "146ed206-5b3c-445d-a835-a762487cf819"
+        "Variant": "S",
+        "StartIndex": 17,
+        "IsDisplayed": true,
+        "ParsedForm": "でした",
+        "VocabId": "146ed206-5b3c-445d-a835-a762487cf819"
       },
       {
-        "variant": "B",
-        "startIndex": 17,
-        "isDisplayed": false,
-        "parsedForm": "です",
-        "vocabId": "01fd4128-aa4d-4a4d-a529-1e7a3b5d4a0a"
+        "Variant": "B",
+        "StartIndex": 17,
+        "IsDisplayed": false,
+        "ParsedForm": "です",
+        "VocabId": "01fd4128-aa4d-4a4d-a529-1e7a3b5d4a0a"
       },
       {
-        "variant": "S",
-        "startIndex": 19,
-        "isDisplayed": false,
-        "parsedForm": "た",
-        "vocabId": "8ee8e382-e65c-4af4-81b6-ccd55babc91f"
+        "Variant": "S",
+        "StartIndex": 19,
+        "IsDisplayed": false,
+        "ParsedForm": "た",
+        "VocabId": "8ee8e382-e65c-4af4-81b6-ccd55babc91f"
       }
     ]
   },
-  "sourceName": "",
-  "sourceData": {
-    "question": "それは、「山びこ」というレストランでした。",
-    "answer": "It was a restaurant named \"Mountain Echo.\"",
-    "comments": "",
-    "externalId": "",
-    "audio": [],
-    "screenshots": []
+  "SourceName": "",
+  "SourceData": {
+    "Question": "それは、「山びこ」というレストランでした。",
+    "Answer": "It was a restaurant named \"Mountain Echo.\"",
+    "Comments": "",
+    "ExternalId": "",
+    "Audio": [],
+    "Screenshots": []
   },
-  "id": "313e149b-1a75-4a92-8673-59811a2eae1f",
-  "tags": [
+  "Id": "313e149b-1a75-4a92-8673-59811a2eae1f",
+  "Tags": [
     "source::wani::current"
   ]
 }

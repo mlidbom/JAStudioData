@@ -1,105 +1,105 @@
 {
-  "corpusQuestion": "",
-  "corpusAnswer": "",
-  "comments": "",
-  "reading": "",
-  "audio": [
+  "CorpusQuestion": "",
+  "CorpusAnswer": "",
+  "Comments": "",
+  "Reading": "",
+  "Audio": [
     {
-      "fileName": "hypertts-ec4d70cb88db2511f198280c7c6231bd7a1ad5ae1369e65e48c8ef55.mp3",
-      "isOurs": true,
-      "isTextToSpeech": true,
-      "textToSpeechVoice": "Azure ja-JP-NaokiNeural",
-      "voiceGender": "male"
+      "FileName": "hypertts-ec4d70cb88db2511f198280c7c6231bd7a1ad5ae1369e65e48c8ef55.mp3",
+      "IsOurs": true,
+      "IsTextToSpeech": true,
+      "TextToSpeechVoice": "Azure ja-JP-NaokiNeural",
+      "VoiceGender": "male"
     }
   ],
-  "screenshots": [],
-  "configuration": {
-    "highlightedWords": [
+  "Screenshots": [],
+  "Configuration": {
+    "HighlightedWords": [
       "故障"
     ],
-    "incorrectMatches": [],
-    "hiddenMatches": []
+    "IncorrectMatches": [],
+    "HiddenMatches": []
   },
-  "parsingResult": {
-    "sentence": "パソコンの故障で仕事ができない。",
-    "parserVersion": "text_analysis_0.1",
-    "parsedWords": [
+  "ParsingResult": {
+    "Sentence": "パソコンの故障で仕事ができない。",
+    "ParserVersion": "text_analysis_0.1",
+    "ParsedWords": [
       {
-        "variant": "S",
-        "startIndex": 0,
-        "isDisplayed": true,
-        "parsedForm": "パソコン",
-        "vocabId": "676f274f-eae6-4f69-af29-2965ac35452d"
+        "Variant": "S",
+        "StartIndex": 0,
+        "IsDisplayed": true,
+        "ParsedForm": "パソコン",
+        "VocabId": "676f274f-eae6-4f69-af29-2965ac35452d"
       },
       {
-        "variant": "S",
-        "startIndex": 4,
-        "isDisplayed": true,
-        "parsedForm": "の",
-        "vocabId": "33bf9bc1-0744-4973-8d45-5776bc54eac1"
+        "Variant": "S",
+        "StartIndex": 4,
+        "IsDisplayed": true,
+        "ParsedForm": "の",
+        "VocabId": "33bf9bc1-0744-4973-8d45-5776bc54eac1"
       },
       {
-        "variant": "S",
-        "startIndex": 5,
-        "isDisplayed": true,
-        "parsedForm": "故障",
-        "vocabId": "cacd9b8f-45b0-4649-9d58-06d88fbf86c2"
+        "Variant": "S",
+        "StartIndex": 5,
+        "IsDisplayed": true,
+        "ParsedForm": "故障",
+        "VocabId": "cacd9b8f-45b0-4649-9d58-06d88fbf86c2"
       },
       {
-        "variant": "S",
-        "startIndex": 7,
-        "isDisplayed": true,
-        "parsedForm": "で",
-        "vocabId": "67a62904-bc8a-4b97-8ea5-69364da19acd"
+        "Variant": "S",
+        "StartIndex": 7,
+        "IsDisplayed": true,
+        "ParsedForm": "で",
+        "VocabId": "67a62904-bc8a-4b97-8ea5-69364da19acd"
       },
       {
-        "variant": "S",
-        "startIndex": 8,
-        "isDisplayed": true,
-        "parsedForm": "仕事",
-        "vocabId": "036beb73-5ea2-4d61-b4d4-af444da2ecfb"
+        "Variant": "S",
+        "StartIndex": 8,
+        "IsDisplayed": true,
+        "ParsedForm": "仕事",
+        "VocabId": "036beb73-5ea2-4d61-b4d4-af444da2ecfb"
       },
       {
-        "variant": "S",
-        "startIndex": 10,
-        "isDisplayed": true,
-        "parsedForm": "が",
-        "vocabId": "2abe98f2-ebd9-4aae-9562-451647960317"
+        "Variant": "S",
+        "StartIndex": 10,
+        "IsDisplayed": true,
+        "ParsedForm": "が",
+        "VocabId": "2abe98f2-ebd9-4aae-9562-451647960317"
       },
       {
-        "variant": "S",
-        "startIndex": 11,
-        "isDisplayed": true,
-        "parsedForm": "できない",
-        "vocabId": "ab65d7e9-b7f5-49f4-8d21-aec98fb9cfbc"
+        "Variant": "S",
+        "StartIndex": 11,
+        "IsDisplayed": true,
+        "ParsedForm": "できない",
+        "VocabId": "ab65d7e9-b7f5-49f4-8d21-aec98fb9cfbc"
       },
       {
-        "variant": "B",
-        "startIndex": 11,
-        "isDisplayed": false,
-        "parsedForm": "できる",
-        "vocabId": "d745bbea-2a53-461f-bd13-c2546b16db56"
+        "Variant": "B",
+        "StartIndex": 11,
+        "IsDisplayed": false,
+        "ParsedForm": "できる",
+        "VocabId": "d745bbea-2a53-461f-bd13-c2546b16db56"
       },
       {
-        "variant": "S",
-        "startIndex": 13,
-        "isDisplayed": false,
-        "parsedForm": "ない",
-        "vocabId": "1d4932a0-8cac-4af7-8a41-3b8a0d69fe9f"
+        "Variant": "S",
+        "StartIndex": 13,
+        "IsDisplayed": false,
+        "ParsedForm": "ない",
+        "VocabId": "1d4932a0-8cac-4af7-8a41-3b8a0d69fe9f"
       }
     ]
   },
-  "sourceName": "",
-  "sourceData": {
-    "question": "パソコンの故障で仕事ができない。",
-    "answer": "I can't work because of my computer malfunction.",
-    "comments": "",
-    "externalId": "",
-    "audio": [],
-    "screenshots": []
+  "SourceName": "",
+  "SourceData": {
+    "Question": "パソコンの故障で仕事ができない。",
+    "Answer": "I can't work because of my computer malfunction.",
+    "Comments": "",
+    "ExternalId": "",
+    "Audio": [],
+    "Screenshots": []
   },
-  "id": "72870bd1-8747-48e9-83ee-08bbd23472b0",
-  "tags": [
+  "Id": "72870bd1-8747-48e9-83ee-08bbd23472b0",
+  "Tags": [
     "source::wani::current"
   ]
 }

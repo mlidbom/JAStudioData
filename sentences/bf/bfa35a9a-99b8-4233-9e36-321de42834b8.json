@@ -1,105 +1,105 @@
 {
-  "corpusQuestion": "",
-  "corpusAnswer": "",
-  "comments": "",
-  "reading": "",
-  "audio": [
+  "CorpusQuestion": "",
+  "CorpusAnswer": "",
+  "Comments": "",
+  "Reading": "",
+  "Audio": [
     {
-      "fileName": "hypertts-ef8c536b6269933dc0a36739da3c5d33c242f2f8c491f76a6c152402.mp3",
-      "isOurs": true,
-      "isTextToSpeech": true,
-      "textToSpeechVoice": "Azure ja-JP-KeitaNeural",
-      "voiceGender": "male"
+      "FileName": "hypertts-ef8c536b6269933dc0a36739da3c5d33c242f2f8c491f76a6c152402.mp3",
+      "IsOurs": true,
+      "IsTextToSpeech": true,
+      "TextToSpeechVoice": "Azure ja-JP-KeitaNeural",
+      "VoiceGender": "male"
     }
   ],
-  "screenshots": [],
-  "configuration": {
-    "highlightedWords": [
+  "Screenshots": [],
+  "Configuration": {
+    "HighlightedWords": [
       "給油"
     ],
-    "incorrectMatches": [],
-    "hiddenMatches": []
+    "IncorrectMatches": [],
+    "HiddenMatches": []
   },
-  "parsingResult": {
-    "sentence": "給油ポンプが車に届きません。",
-    "parserVersion": "text_analysis_0.1",
-    "parsedWords": [
+  "ParsingResult": {
+    "Sentence": "給油ポンプが車に届きません。",
+    "ParserVersion": "text_analysis_0.1",
+    "ParsedWords": [
       {
-        "variant": "S",
-        "startIndex": 0,
-        "isDisplayed": true,
-        "parsedForm": "給油",
-        "vocabId": "94c03c25-48a9-48a5-9aa1-a413257268a0"
+        "Variant": "S",
+        "StartIndex": 0,
+        "IsDisplayed": true,
+        "ParsedForm": "給油",
+        "VocabId": "94c03c25-48a9-48a5-9aa1-a413257268a0"
       },
       {
-        "variant": "S",
-        "startIndex": 2,
-        "isDisplayed": true,
-        "parsedForm": "ポンプ",
-        "vocabId": "f857794a-c363-4af0-9824-92e920fea12f"
+        "Variant": "S",
+        "StartIndex": 2,
+        "IsDisplayed": true,
+        "ParsedForm": "ポンプ",
+        "VocabId": "f857794a-c363-4af0-9824-92e920fea12f"
       },
       {
-        "variant": "S",
-        "startIndex": 5,
-        "isDisplayed": true,
-        "parsedForm": "が",
-        "vocabId": "2abe98f2-ebd9-4aae-9562-451647960317"
+        "Variant": "S",
+        "StartIndex": 5,
+        "IsDisplayed": true,
+        "ParsedForm": "が",
+        "VocabId": "2abe98f2-ebd9-4aae-9562-451647960317"
       },
       {
-        "variant": "S",
-        "startIndex": 6,
-        "isDisplayed": true,
-        "parsedForm": "車",
-        "vocabId": "ccd6cea9-6666-441c-add3-33dfafa53dd8"
+        "Variant": "S",
+        "StartIndex": 6,
+        "IsDisplayed": true,
+        "ParsedForm": "車",
+        "VocabId": "ccd6cea9-6666-441c-add3-33dfafa53dd8"
       },
       {
-        "variant": "S",
-        "startIndex": 7,
-        "isDisplayed": true,
-        "parsedForm": "に",
-        "vocabId": "7391aab7-d24e-4260-8395-e7b757406ef6"
+        "Variant": "S",
+        "StartIndex": 7,
+        "IsDisplayed": true,
+        "ParsedForm": "に",
+        "VocabId": "7391aab7-d24e-4260-8395-e7b757406ef6"
       },
       {
-        "variant": "B",
-        "startIndex": 8,
-        "isDisplayed": true,
-        "parsedForm": "届く",
-        "vocabId": "5e18b572-fef3-4e5a-9383-c48a1bf1c69c"
+        "Variant": "B",
+        "StartIndex": 8,
+        "IsDisplayed": true,
+        "ParsedForm": "届く",
+        "VocabId": "5e18b572-fef3-4e5a-9383-c48a1bf1c69c"
       },
       {
-        "variant": "S",
-        "startIndex": 10,
-        "isDisplayed": true,
-        "parsedForm": "ません",
-        "vocabId": "87a1d61e-2ec6-4d98-9b75-1ff2ca9a7bd0"
+        "Variant": "S",
+        "StartIndex": 10,
+        "IsDisplayed": true,
+        "ParsedForm": "ません",
+        "VocabId": "87a1d61e-2ec6-4d98-9b75-1ff2ca9a7bd0"
       },
       {
-        "variant": "B",
-        "startIndex": 10,
-        "isDisplayed": false,
-        "parsedForm": "ます",
-        "vocabId": "d3765dc0-d7b5-439a-81ab-84ba2f89b7b7"
+        "Variant": "B",
+        "StartIndex": 10,
+        "IsDisplayed": false,
+        "ParsedForm": "ます",
+        "VocabId": "d3765dc0-d7b5-439a-81ab-84ba2f89b7b7"
       },
       {
-        "variant": "S",
-        "startIndex": 12,
-        "isDisplayed": false,
-        "parsedForm": "ん",
-        "vocabId": "cc6433c2-80a1-498d-8f0d-9da2a46c2885"
+        "Variant": "S",
+        "StartIndex": 12,
+        "IsDisplayed": false,
+        "ParsedForm": "ん",
+        "VocabId": "cc6433c2-80a1-498d-8f0d-9da2a46c2885"
       }
     ]
   },
-  "sourceName": "",
-  "sourceData": {
-    "question": "給油ポンプが車に届きません。",
-    "answer": "The fuel pump doesn’t reach my car.",
-    "comments": "",
-    "externalId": "",
-    "audio": [],
-    "screenshots": []
+  "SourceName": "",
+  "SourceData": {
+    "Question": "給油ポンプが車に届きません。",
+    "Answer": "The fuel pump doesn’t reach my car.",
+    "Comments": "",
+    "ExternalId": "",
+    "Audio": [],
+    "Screenshots": []
   },
-  "id": "bfa35a9a-99b8-4233-9e36-321de42834b8",
-  "tags": [
+  "Id": "bfa35a9a-99b8-4233-9e36-321de42834b8",
+  "Tags": [
     "source::wani::current"
   ]
 }

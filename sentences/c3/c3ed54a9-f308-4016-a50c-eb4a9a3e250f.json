@@ -1,146 +1,146 @@
 {
-  "corpusQuestion": "",
-  "corpusAnswer": "",
-  "comments": "",
-  "reading": "",
-  "audio": [],
-  "screenshots": [],
-  "configuration": {
-    "highlightedWords": [],
-    "incorrectMatches": [],
-    "hiddenMatches": []
+  "CorpusQuestion": "",
+  "CorpusAnswer": "",
+  "Comments": "",
+  "Reading": "",
+  "Audio": [],
+  "Screenshots": [],
+  "Configuration": {
+    "HighlightedWords": [],
+    "IncorrectMatches": [],
+    "HiddenMatches": []
   },
-  "parsingResult": {
-    "sentence": "楽しめてる",
-    "parserVersion": "text_analysis_0.1",
-    "parsedWords": [
+  "ParsingResult": {
+    "Sentence": "楽しめてる",
+    "ParserVersion": "text_analysis_0.1",
+    "ParsedWords": [
       {
-        "variant": "B",
-        "startIndex": 0,
-        "isDisplayed": true,
-        "parsedForm": "楽しむ",
-        "vocabId": "25dcb9bd-97b4-476f-9bbd-255f75b15b93"
+        "Variant": "B",
+        "StartIndex": 0,
+        "IsDisplayed": true,
+        "ParsedForm": "楽しむ",
+        "VocabId": "25dcb9bd-97b4-476f-9bbd-255f75b15b93"
       },
       {
-        "variant": "S",
-        "startIndex": 2,
-        "isDisplayed": true,
-        "parsedForm": "えてる",
-        "vocabId": "d0f99b6d-835b-4fa2-b693-6a10ea34c1fb"
+        "Variant": "S",
+        "StartIndex": 2,
+        "IsDisplayed": true,
+        "ParsedForm": "えてる",
+        "VocabId": "d0f99b6d-835b-4fa2-b693-6a10ea34c1fb"
       },
       {
-        "variant": "B",
-        "startIndex": 2,
-        "isDisplayed": false,
-        "parsedForm": "える",
-        "vocabId": "915ce682-39f5-4e53-92fe-c786863a0e86"
+        "Variant": "B",
+        "StartIndex": 2,
+        "IsDisplayed": false,
+        "ParsedForm": "える",
+        "VocabId": "915ce682-39f5-4e53-92fe-c786863a0e86"
       },
       {
-        "variant": "S",
-        "startIndex": 3,
-        "isDisplayed": false,
-        "parsedForm": "てる",
-        "vocabId": "4c8d7119-0464-426c-88b7-ee97c1554eb5"
+        "Variant": "S",
+        "StartIndex": 3,
+        "IsDisplayed": false,
+        "ParsedForm": "てる",
+        "VocabId": "4c8d7119-0464-426c-88b7-ee97c1554eb5"
       }
     ]
   },
-  "sourceName": "",
-  "sourceData": {
-    "question": "楽しめてる",
-    "answer": "",
-    "comments": "",
-    "externalId": "",
-    "audio": [],
-    "screenshots": []
+  "SourceName": "",
+  "SourceData": {
+    "Question": "楽しめてる",
+    "Answer": "",
+    "Comments": "",
+    "ExternalId": "",
+    "Audio": [],
+    "Screenshots": []
   },
-  "parsingCase": {
-    "name": "godan potential and imperative",
-    "why": "Converted from SentenceAnalysisViewModelWithSelectDataTests.GodanPotentialAndImperative, against vocab copied by hand, expected the breakdown to display: 楽しむ | える | てる.",
-    "verdictOnTheDisplayedVocab": "verified",
-    "expected": {
-      "parsedWords": [
+  "ParsingCase": {
+    "Name": "godan potential and imperative",
+    "Why": "Converted from SentenceAnalysisViewModelWithSelectDataTests.GodanPotentialAndImperative, against vocab copied by hand, expected the breakdown to display: 楽しむ | える | てる.",
+    "VerdictOnTheDisplayedVocab": "verified",
+    "Expected": {
+      "ParsedWords": [
         {
-          "variant": "B",
-          "startIndex": 0,
-          "isDisplayed": true,
-          "parsedForm": "楽しむ",
-          "vocabId": "25dcb9bd-97b4-476f-9bbd-255f75b15b93"
+          "Variant": "B",
+          "StartIndex": 0,
+          "IsDisplayed": true,
+          "ParsedForm": "楽しむ",
+          "VocabId": "25dcb9bd-97b4-476f-9bbd-255f75b15b93"
         },
         {
-          "variant": "S",
-          "startIndex": 2,
-          "isDisplayed": true,
-          "parsedForm": "えてる",
-          "vocabId": "d0f99b6d-835b-4fa2-b693-6a10ea34c1fb"
+          "Variant": "S",
+          "StartIndex": 2,
+          "IsDisplayed": true,
+          "ParsedForm": "えてる",
+          "VocabId": "d0f99b6d-835b-4fa2-b693-6a10ea34c1fb"
         },
         {
-          "variant": "B",
-          "startIndex": 2,
-          "isDisplayed": false,
-          "parsedForm": "える",
-          "vocabId": "915ce682-39f5-4e53-92fe-c786863a0e86"
+          "Variant": "B",
+          "StartIndex": 2,
+          "IsDisplayed": false,
+          "ParsedForm": "える",
+          "VocabId": "915ce682-39f5-4e53-92fe-c786863a0e86"
         },
         {
-          "variant": "S",
-          "startIndex": 3,
-          "isDisplayed": false,
-          "parsedForm": "てる",
-          "vocabId": "4c8d7119-0464-426c-88b7-ee97c1554eb5"
+          "Variant": "S",
+          "StartIndex": 3,
+          "IsDisplayed": false,
+          "ParsedForm": "てる",
+          "VocabId": "4c8d7119-0464-426c-88b7-ee97c1554eb5"
         }
       ],
-      "breakdowns": [
+      "Breakdowns": [
         {
-          "options": {
+          "Options": {
             "hideAllCompounds": false
           },
-          "displayedWords": [
+          "DisplayedWords": [
             {
-              "form": "楽しむ",
-              "startIndex": 0,
-              "variant": "B",
-              "isEmergencyDisplayed": false,
-              "vocabId": "25dcb9bd-97b4-476f-9bbd-255f75b15b93"
+              "Form": "楽しむ",
+              "StartIndex": 0,
+              "Variant": "B",
+              "IsEmergencyDisplayed": false,
+              "VocabId": "25dcb9bd-97b4-476f-9bbd-255f75b15b93"
             },
             {
-              "form": "えてる",
-              "startIndex": 2,
-              "variant": "S",
-              "isEmergencyDisplayed": false,
-              "vocabId": "d0f99b6d-835b-4fa2-b693-6a10ea34c1fb"
+              "Form": "えてる",
+              "StartIndex": 2,
+              "Variant": "S",
+              "IsEmergencyDisplayed": false,
+              "VocabId": "d0f99b6d-835b-4fa2-b693-6a10ea34c1fb"
             }
           ]
         },
         {
-          "options": {
+          "Options": {
             "hideAllCompounds": true
           },
-          "displayedWords": [
+          "DisplayedWords": [
             {
-              "form": "楽しむ",
-              "startIndex": 0,
-              "variant": "B",
-              "isEmergencyDisplayed": false,
-              "vocabId": "25dcb9bd-97b4-476f-9bbd-255f75b15b93"
+              "Form": "楽しむ",
+              "StartIndex": 0,
+              "Variant": "B",
+              "IsEmergencyDisplayed": false,
+              "VocabId": "25dcb9bd-97b4-476f-9bbd-255f75b15b93"
             },
             {
-              "form": "える",
-              "startIndex": 2,
-              "variant": "B",
-              "isEmergencyDisplayed": false,
-              "vocabId": "915ce682-39f5-4e53-92fe-c786863a0e86"
+              "Form": "える",
+              "StartIndex": 2,
+              "Variant": "B",
+              "IsEmergencyDisplayed": false,
+              "VocabId": "915ce682-39f5-4e53-92fe-c786863a0e86"
             },
             {
-              "form": "てる",
-              "startIndex": 3,
-              "variant": "S",
-              "isEmergencyDisplayed": false,
-              "vocabId": "4c8d7119-0464-426c-88b7-ee97c1554eb5"
+              "Form": "てる",
+              "StartIndex": 3,
+              "Variant": "S",
+              "IsEmergencyDisplayed": false,
+              "VocabId": "4c8d7119-0464-426c-88b7-ee97c1554eb5"
             }
           ]
         }
       ]
     }
   },
-  "id": "c3ed54a9-f308-4016-a50c-eb4a9a3e250f",
-  "tags": []
+  "Id": "c3ed54a9-f308-4016-a50c-eb4a9a3e250f",
+  "Tags": []
 }

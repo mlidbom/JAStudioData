@@ -1,88 +1,88 @@
 {
-  "corpusQuestion": "",
-  "corpusAnswer": "",
-  "comments": "",
-  "reading": "",
-  "audio": [],
-  "screenshots": [],
-  "configuration": {
-    "highlightedWords": [],
-    "incorrectMatches": [],
-    "hiddenMatches": []
+  "CorpusQuestion": "",
+  "CorpusAnswer": "",
+  "Comments": "",
+  "Reading": "",
+  "Audio": [],
+  "Screenshots": [],
+  "Configuration": {
+    "HighlightedWords": [],
+    "IncorrectMatches": [],
+    "HiddenMatches": []
   },
-  "parsingResult": {
-    "sentence": "食べろ",
-    "parserVersion": "text_analysis_0.1",
-    "parsedWords": [
+  "ParsingResult": {
+    "Sentence": "食べろ",
+    "ParserVersion": "text_analysis_0.1",
+    "ParsedWords": [
       {
-        "variant": "B",
-        "startIndex": 0,
-        "isDisplayed": true,
-        "parsedForm": "食べる",
-        "vocabId": "5118b117-8c7a-4921-a78b-2b4717227e32"
+        "Variant": "B",
+        "StartIndex": 0,
+        "IsDisplayed": true,
+        "ParsedForm": "食べる",
+        "VocabId": "5118b117-8c7a-4921-a78b-2b4717227e32"
       },
       {
-        "variant": "S",
-        "startIndex": 2,
-        "isDisplayed": true,
-        "parsedForm": "ろ",
-        "vocabId": "658dbc04-6846-4257-9bbc-d830c98a267a"
+        "Variant": "S",
+        "StartIndex": 2,
+        "IsDisplayed": true,
+        "ParsedForm": "ろ",
+        "VocabId": "658dbc04-6846-4257-9bbc-d830c98a267a"
       }
     ]
   },
-  "sourceName": "",
-  "sourceData": {
-    "question": "食べろ",
-    "answer": "",
-    "comments": "",
-    "externalId": "",
-    "audio": [],
-    "screenshots": []
+  "SourceName": "",
+  "SourceData": {
+    "Question": "食べろ",
+    "Answer": "",
+    "Comments": "",
+    "ExternalId": "",
+    "Audio": [],
+    "Screenshots": []
   },
-  "parsingCase": {
-    "name": "ichidan imperative",
-    "why": "Converted from SentenceAnalysisViewModelWithSelectDataTests.IchidanImperative, against vocab copied by hand, expected the breakdown to display: 食べる | ろ.",
-    "verdictOnTheDisplayedVocab": "verified",
-    "expected": {
-      "parsedWords": [
+  "ParsingCase": {
+    "Name": "ichidan imperative",
+    "Why": "Converted from SentenceAnalysisViewModelWithSelectDataTests.IchidanImperative, against vocab copied by hand, expected the breakdown to display: 食べる | ろ.",
+    "VerdictOnTheDisplayedVocab": "verified",
+    "Expected": {
+      "ParsedWords": [
         {
-          "variant": "B",
-          "startIndex": 0,
-          "isDisplayed": true,
-          "parsedForm": "食べる",
-          "vocabId": "5118b117-8c7a-4921-a78b-2b4717227e32"
+          "Variant": "B",
+          "StartIndex": 0,
+          "IsDisplayed": true,
+          "ParsedForm": "食べる",
+          "VocabId": "5118b117-8c7a-4921-a78b-2b4717227e32"
         },
         {
-          "variant": "S",
-          "startIndex": 2,
-          "isDisplayed": true,
-          "parsedForm": "ろ",
-          "vocabId": "658dbc04-6846-4257-9bbc-d830c98a267a"
+          "Variant": "S",
+          "StartIndex": 2,
+          "IsDisplayed": true,
+          "ParsedForm": "ろ",
+          "VocabId": "658dbc04-6846-4257-9bbc-d830c98a267a"
         }
       ],
-      "breakdowns": [
+      "Breakdowns": [
         {
-          "options": {},
-          "displayedWords": [
+          "Options": {},
+          "DisplayedWords": [
             {
-              "form": "食べる",
-              "startIndex": 0,
-              "variant": "B",
-              "isEmergencyDisplayed": false,
-              "vocabId": "5118b117-8c7a-4921-a78b-2b4717227e32"
+              "Form": "食べる",
+              "StartIndex": 0,
+              "Variant": "B",
+              "IsEmergencyDisplayed": false,
+              "VocabId": "5118b117-8c7a-4921-a78b-2b4717227e32"
             },
             {
-              "form": "ろ",
-              "startIndex": 2,
-              "variant": "S",
-              "isEmergencyDisplayed": false,
-              "vocabId": "658dbc04-6846-4257-9bbc-d830c98a267a"
+              "Form": "ろ",
+              "StartIndex": 2,
+              "Variant": "S",
+              "IsEmergencyDisplayed": false,
+              "VocabId": "658dbc04-6846-4257-9bbc-d830c98a267a"
             }
           ]
         }
       ]
     }
   },
-  "id": "9a5d86c1-7a05-4733-997c-2570586cb52e",
-  "tags": []
+  "Id": "9a5d86c1-7a05-4733-997c-2570586cb52e",
+  "Tags": []
 }

@@ -1,175 +1,175 @@
 {
-  "corpusQuestion": "",
-  "corpusAnswer": "",
-  "comments": "",
-  "reading": "",
-  "audio": [],
-  "screenshots": [],
-  "configuration": {
-    "highlightedWords": [],
-    "incorrectMatches": [],
-    "hiddenMatches": []
+  "CorpusQuestion": "",
+  "CorpusAnswer": "",
+  "Comments": "",
+  "Reading": "",
+  "Audio": [],
+  "Screenshots": [],
+  "Configuration": {
+    "HighlightedWords": [],
+    "IncorrectMatches": [],
+    "HiddenMatches": []
   },
-  "parsingResult": {
-    "sentence": "教科書落ちちゃうから",
-    "parserVersion": "text_analysis_0.1",
-    "parsedWords": [
+  "ParsingResult": {
+    "Sentence": "教科書落ちちゃうから",
+    "ParserVersion": "text_analysis_0.1",
+    "ParsedWords": [
       {
-        "variant": "S",
-        "startIndex": 0,
-        "isDisplayed": true,
-        "parsedForm": "教科書",
-        "vocabId": "ef133407-b84c-4add-a226-7e9dd89375bc"
+        "Variant": "S",
+        "StartIndex": 0,
+        "IsDisplayed": true,
+        "ParsedForm": "教科書",
+        "VocabId": "ef133407-b84c-4add-a226-7e9dd89375bc"
       },
       {
-        "variant": "B",
-        "startIndex": 3,
-        "isDisplayed": true,
-        "parsedForm": "落ちる",
-        "vocabId": "01cf8b65-2def-42df-8c9f-f68959bf539e"
+        "Variant": "B",
+        "StartIndex": 3,
+        "IsDisplayed": true,
+        "ParsedForm": "落ちる",
+        "VocabId": "01cf8b65-2def-42df-8c9f-f68959bf539e"
       },
       {
-        "variant": "S",
-        "startIndex": 5,
-        "isDisplayed": true,
-        "parsedForm": "ちゃう",
-        "vocabId": "9992954d-cb2d-4651-a838-a55edf1c0dc7"
+        "Variant": "S",
+        "StartIndex": 5,
+        "IsDisplayed": true,
+        "ParsedForm": "ちゃう",
+        "VocabId": "9992954d-cb2d-4651-a838-a55edf1c0dc7"
       },
       {
-        "variant": "B",
-        "startIndex": 5,
-        "isDisplayed": false,
-        "parsedForm": "ちゃう",
-        "vocabId": "9992954d-cb2d-4651-a838-a55edf1c0dc7"
+        "Variant": "B",
+        "StartIndex": 5,
+        "IsDisplayed": false,
+        "ParsedForm": "ちゃう",
+        "VocabId": "9992954d-cb2d-4651-a838-a55edf1c0dc7"
       },
       {
-        "variant": "S",
-        "startIndex": 7,
-        "isDisplayed": true,
-        "parsedForm": "う",
-        "vocabId": "dcca0586-d8a4-4281-9f5f-a50f58a75fb2"
+        "Variant": "S",
+        "StartIndex": 7,
+        "IsDisplayed": true,
+        "ParsedForm": "う",
+        "VocabId": "dcca0586-d8a4-4281-9f5f-a50f58a75fb2"
       },
       {
-        "variant": "S",
-        "startIndex": 8,
-        "isDisplayed": true,
-        "parsedForm": "から",
-        "vocabId": "77e1176a-5b4a-446a-b814-35a53ab5fb71"
+        "Variant": "S",
+        "StartIndex": 8,
+        "IsDisplayed": true,
+        "ParsedForm": "から",
+        "VocabId": "77e1176a-5b4a-446a-b814-35a53ab5fb71"
       }
     ]
   },
-  "sourceName": "Isshuukan_Friends_(Test)_10",
-  "sourceData": {
-    "question": "教科書落ちちゃうから",
-    "answer": "I'd have nowhere to put the textbook otherwise.",
-    "comments": "",
-    "externalId": "10_2592_0.03.27.640",
-    "audio": [
+  "SourceName": "Isshuukan_Friends_(Test)_10",
+  "SourceData": {
+    "Question": "教科書落ちちゃうから",
+    "Answer": "I'd have nowhere to put the textbook otherwise.",
+    "Comments": "",
+    "ExternalId": "10_2592_0.03.27.640",
+    "Audio": [
       {
-        "fileName": "Isshuukan_Friends_(Test)_10_0.03.27.640-0.03.29.290.mp3"
+        "FileName": "Isshuukan_Friends_(Test)_10_0.03.27.640-0.03.29.290.mp3"
       }
     ],
-    "screenshots": [
+    "Screenshots": [
       {
-        "fileName": "Isshuukan_Friends_(Test)_10_0.03.28.465.jpg"
+        "FileName": "Isshuukan_Friends_(Test)_10_0.03.28.465.jpg"
       }
     ]
   },
-  "parsingCase": {
-    "name": "misc stuff",
-    "why": "Converted from SentenceAnalysisViewModelWithSelectDataTests.MiscStuff, against vocab copied by hand, expected the breakdown to display: 教科書 | 落ちる | ちゃう | う | から.",
-    "verdictOnTheDisplayedVocab": "verified",
-    "expected": {
-      "parsedWords": [
+  "ParsingCase": {
+    "Name": "misc stuff",
+    "Why": "Converted from SentenceAnalysisViewModelWithSelectDataTests.MiscStuff, against vocab copied by hand, expected the breakdown to display: 教科書 | 落ちる | ちゃう | う | から.",
+    "VerdictOnTheDisplayedVocab": "verified",
+    "Expected": {
+      "ParsedWords": [
         {
-          "variant": "S",
-          "startIndex": 0,
-          "isDisplayed": true,
-          "parsedForm": "教科書",
-          "vocabId": "ef133407-b84c-4add-a226-7e9dd89375bc"
+          "Variant": "S",
+          "StartIndex": 0,
+          "IsDisplayed": true,
+          "ParsedForm": "教科書",
+          "VocabId": "ef133407-b84c-4add-a226-7e9dd89375bc"
         },
         {
-          "variant": "B",
-          "startIndex": 3,
-          "isDisplayed": true,
-          "parsedForm": "落ちる",
-          "vocabId": "01cf8b65-2def-42df-8c9f-f68959bf539e"
+          "Variant": "B",
+          "StartIndex": 3,
+          "IsDisplayed": true,
+          "ParsedForm": "落ちる",
+          "VocabId": "01cf8b65-2def-42df-8c9f-f68959bf539e"
         },
         {
-          "variant": "S",
-          "startIndex": 5,
-          "isDisplayed": true,
-          "parsedForm": "ちゃう",
-          "vocabId": "9992954d-cb2d-4651-a838-a55edf1c0dc7"
+          "Variant": "S",
+          "StartIndex": 5,
+          "IsDisplayed": true,
+          "ParsedForm": "ちゃう",
+          "VocabId": "9992954d-cb2d-4651-a838-a55edf1c0dc7"
         },
         {
-          "variant": "B",
-          "startIndex": 5,
-          "isDisplayed": false,
-          "parsedForm": "ちゃう",
-          "vocabId": "9992954d-cb2d-4651-a838-a55edf1c0dc7"
+          "Variant": "B",
+          "StartIndex": 5,
+          "IsDisplayed": false,
+          "ParsedForm": "ちゃう",
+          "VocabId": "9992954d-cb2d-4651-a838-a55edf1c0dc7"
         },
         {
-          "variant": "S",
-          "startIndex": 7,
-          "isDisplayed": true,
-          "parsedForm": "う",
-          "vocabId": "dcca0586-d8a4-4281-9f5f-a50f58a75fb2"
+          "Variant": "S",
+          "StartIndex": 7,
+          "IsDisplayed": true,
+          "ParsedForm": "う",
+          "VocabId": "dcca0586-d8a4-4281-9f5f-a50f58a75fb2"
         },
         {
-          "variant": "S",
-          "startIndex": 8,
-          "isDisplayed": true,
-          "parsedForm": "から",
-          "vocabId": "77e1176a-5b4a-446a-b814-35a53ab5fb71"
+          "Variant": "S",
+          "StartIndex": 8,
+          "IsDisplayed": true,
+          "ParsedForm": "から",
+          "VocabId": "77e1176a-5b4a-446a-b814-35a53ab5fb71"
         }
       ],
-      "breakdowns": [
+      "Breakdowns": [
         {
-          "options": {},
-          "displayedWords": [
+          "Options": {},
+          "DisplayedWords": [
             {
-              "form": "教科書",
-              "startIndex": 0,
-              "variant": "S",
-              "isEmergencyDisplayed": false,
-              "vocabId": "ef133407-b84c-4add-a226-7e9dd89375bc"
+              "Form": "教科書",
+              "StartIndex": 0,
+              "Variant": "S",
+              "IsEmergencyDisplayed": false,
+              "VocabId": "ef133407-b84c-4add-a226-7e9dd89375bc"
             },
             {
-              "form": "落ちる",
-              "startIndex": 3,
-              "variant": "B",
-              "isEmergencyDisplayed": false,
-              "vocabId": "01cf8b65-2def-42df-8c9f-f68959bf539e"
+              "Form": "落ちる",
+              "StartIndex": 3,
+              "Variant": "B",
+              "IsEmergencyDisplayed": false,
+              "VocabId": "01cf8b65-2def-42df-8c9f-f68959bf539e"
             },
             {
-              "form": "ちゃう",
-              "startIndex": 5,
-              "variant": "S",
-              "isEmergencyDisplayed": false,
-              "vocabId": "9992954d-cb2d-4651-a838-a55edf1c0dc7"
+              "Form": "ちゃう",
+              "StartIndex": 5,
+              "Variant": "S",
+              "IsEmergencyDisplayed": false,
+              "VocabId": "9992954d-cb2d-4651-a838-a55edf1c0dc7"
             },
             {
-              "form": "う",
-              "startIndex": 7,
-              "variant": "S",
-              "isEmergencyDisplayed": false,
-              "vocabId": "dcca0586-d8a4-4281-9f5f-a50f58a75fb2"
+              "Form": "う",
+              "StartIndex": 7,
+              "Variant": "S",
+              "IsEmergencyDisplayed": false,
+              "VocabId": "dcca0586-d8a4-4281-9f5f-a50f58a75fb2"
             },
             {
-              "form": "から",
-              "startIndex": 8,
-              "variant": "S",
-              "isEmergencyDisplayed": false,
-              "vocabId": "77e1176a-5b4a-446a-b814-35a53ab5fb71"
+              "Form": "から",
+              "StartIndex": 8,
+              "Variant": "S",
+              "IsEmergencyDisplayed": false,
+              "VocabId": "77e1176a-5b4a-446a-b814-35a53ab5fb71"
             }
           ]
         }
       ]
     }
   },
-  "id": "fad56aea-54e6-4cee-8929-4424377b0c3a",
-  "tags": [
+  "Id": "fad56aea-54e6-4cee-8929-4424377b0c3a",
+  "Tags": [
     "source::anime::one-week::10"
   ]
 }

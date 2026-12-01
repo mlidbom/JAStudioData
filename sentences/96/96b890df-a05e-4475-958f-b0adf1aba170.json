@@ -1,119 +1,119 @@
 {
-  "corpusQuestion": "",
-  "corpusAnswer": "",
-  "comments": "",
-  "reading": "返[かえ]せ 盗人[ぬすびと]",
-  "audio": [],
-  "screenshots": [],
-  "configuration": {
-    "highlightedWords": [],
-    "incorrectMatches": [],
-    "hiddenMatches": []
+  "CorpusQuestion": "",
+  "CorpusAnswer": "",
+  "Comments": "",
+  "Reading": "返[かえ]せ 盗人[ぬすびと]",
+  "Audio": [],
+  "Screenshots": [],
+  "Configuration": {
+    "HighlightedWords": [],
+    "IncorrectMatches": [],
+    "HiddenMatches": []
   },
-  "parsingResult": {
-    "sentence": "返せ盗人",
-    "parserVersion": "text_analysis_0.1",
-    "parsedWords": [
+  "ParsingResult": {
+    "Sentence": "返せ盗人",
+    "ParserVersion": "text_analysis_0.1",
+    "ParsedWords": [
       {
-        "variant": "B",
-        "startIndex": 0,
-        "isDisplayed": true,
-        "parsedForm": "返す",
-        "vocabId": "6aa51efa-95a2-4d34-8c16-7debb4ceeec5"
+        "Variant": "B",
+        "StartIndex": 0,
+        "IsDisplayed": true,
+        "ParsedForm": "返す",
+        "VocabId": "6aa51efa-95a2-4d34-8c16-7debb4ceeec5"
       },
       {
-        "variant": "B",
-        "startIndex": 1,
-        "isDisplayed": true,
-        "parsedForm": "え",
-        "vocabId": "602a5d49-874c-4f77-a5de-9ddbd99ee156"
+        "Variant": "B",
+        "StartIndex": 1,
+        "IsDisplayed": true,
+        "ParsedForm": "え",
+        "VocabId": "602a5d49-874c-4f77-a5de-9ddbd99ee156"
       },
       {
-        "variant": "S",
-        "startIndex": 2,
-        "isDisplayed": true,
-        "parsedForm": "盗人",
-        "vocabId": "1c9a6df5-abc9-4433-a1f4-bca7ca5157ca"
+        "Variant": "S",
+        "StartIndex": 2,
+        "IsDisplayed": true,
+        "ParsedForm": "盗人",
+        "VocabId": "1c9a6df5-abc9-4433-a1f4-bca7ca5157ca"
       }
     ]
   },
-  "sourceName": "",
-  "sourceData": {
-    "question": "返せ盗人",
-    "answer": "Give it back!",
-    "comments": "",
-    "externalId": "ny4-nodup_03_0.09.01.660-0.09.04.190",
-    "audio": [
+  "SourceName": "",
+  "SourceData": {
+    "Question": "返せ盗人",
+    "Answer": "Give it back!",
+    "Comments": "",
+    "ExternalId": "ny4-nodup_03_0.09.01.660-0.09.04.190",
+    "Audio": [
       {
-        "fileName": "ny4-nodup_03_0.09.01.660-0.09.04.190.mp3"
+        "FileName": "ny4-nodup_03_0.09.01.660-0.09.04.190.mp3"
       }
     ],
-    "screenshots": [
+    "Screenshots": [
       {
-        "fileName": "ny4-nodup_03_0.09.02.965.jpg"
+        "FileName": "ny4-nodup_03_0.09.02.965.jpg"
       }
     ]
   },
-  "parsingCase": {
-    "name": "godan potential and imperative",
-    "why": "Converted from SentenceAnalysisViewModelWithSelectDataTests.GodanPotentialAndImperative, against vocab copied by hand, expected the breakdown to display: 返す | え | 盗人.",
-    "verdictOnTheDisplayedVocab": "verified",
-    "expected": {
-      "parsedWords": [
+  "ParsingCase": {
+    "Name": "godan potential and imperative",
+    "Why": "Converted from SentenceAnalysisViewModelWithSelectDataTests.GodanPotentialAndImperative, against vocab copied by hand, expected the breakdown to display: 返す | え | 盗人.",
+    "VerdictOnTheDisplayedVocab": "verified",
+    "Expected": {
+      "ParsedWords": [
         {
-          "variant": "B",
-          "startIndex": 0,
-          "isDisplayed": true,
-          "parsedForm": "返す",
-          "vocabId": "6aa51efa-95a2-4d34-8c16-7debb4ceeec5"
+          "Variant": "B",
+          "StartIndex": 0,
+          "IsDisplayed": true,
+          "ParsedForm": "返す",
+          "VocabId": "6aa51efa-95a2-4d34-8c16-7debb4ceeec5"
         },
         {
-          "variant": "B",
-          "startIndex": 1,
-          "isDisplayed": true,
-          "parsedForm": "え",
-          "vocabId": "602a5d49-874c-4f77-a5de-9ddbd99ee156"
+          "Variant": "B",
+          "StartIndex": 1,
+          "IsDisplayed": true,
+          "ParsedForm": "え",
+          "VocabId": "602a5d49-874c-4f77-a5de-9ddbd99ee156"
         },
         {
-          "variant": "S",
-          "startIndex": 2,
-          "isDisplayed": true,
-          "parsedForm": "盗人",
-          "vocabId": "1c9a6df5-abc9-4433-a1f4-bca7ca5157ca"
+          "Variant": "S",
+          "StartIndex": 2,
+          "IsDisplayed": true,
+          "ParsedForm": "盗人",
+          "VocabId": "1c9a6df5-abc9-4433-a1f4-bca7ca5157ca"
         }
       ],
-      "breakdowns": [
+      "Breakdowns": [
         {
-          "options": {},
-          "displayedWords": [
+          "Options": {},
+          "DisplayedWords": [
             {
-              "form": "返す",
-              "startIndex": 0,
-              "variant": "B",
-              "isEmergencyDisplayed": false,
-              "vocabId": "6aa51efa-95a2-4d34-8c16-7debb4ceeec5"
+              "Form": "返す",
+              "StartIndex": 0,
+              "Variant": "B",
+              "IsEmergencyDisplayed": false,
+              "VocabId": "6aa51efa-95a2-4d34-8c16-7debb4ceeec5"
             },
             {
-              "form": "え",
-              "startIndex": 1,
-              "variant": "B",
-              "isEmergencyDisplayed": false,
-              "vocabId": "602a5d49-874c-4f77-a5de-9ddbd99ee156"
+              "Form": "え",
+              "StartIndex": 1,
+              "Variant": "B",
+              "IsEmergencyDisplayed": false,
+              "VocabId": "602a5d49-874c-4f77-a5de-9ddbd99ee156"
             },
             {
-              "form": "盗人",
-              "startIndex": 2,
-              "variant": "S",
-              "isEmergencyDisplayed": false,
-              "vocabId": "1c9a6df5-abc9-4433-a1f4-bca7ca5157ca"
+              "Form": "盗人",
+              "StartIndex": 2,
+              "Variant": "S",
+              "IsEmergencyDisplayed": false,
+              "VocabId": "1c9a6df5-abc9-4433-a1f4-bca7ca5157ca"
             }
           ]
         }
       ]
     }
   },
-  "id": "96b890df-a05e-4475-958f-b0adf1aba170",
-  "tags": [
+  "Id": "96b890df-a05e-4475-958f-b0adf1aba170",
+  "Tags": [
     "source::anime::natsume::s4::03"
   ]
 }

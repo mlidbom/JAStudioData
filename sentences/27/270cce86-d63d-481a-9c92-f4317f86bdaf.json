@@ -1,133 +1,133 @@
 {
-  "corpusQuestion": "",
-  "corpusAnswer": "",
-  "comments": "",
-  "reading": "",
-  "audio": [],
-  "screenshots": [],
-  "configuration": {
-    "highlightedWords": [],
-    "incorrectMatches": [],
-    "hiddenMatches": []
+  "CorpusQuestion": "",
+  "CorpusAnswer": "",
+  "Comments": "",
+  "Reading": "",
+  "Audio": [],
+  "Screenshots": [],
+  "Configuration": {
+    "HighlightedWords": [],
+    "IncorrectMatches": [],
+    "HiddenMatches": []
   },
-  "parsingResult": {
-    "sentence": "飛ばされる",
-    "parserVersion": "text_analysis_0.1",
-    "parsedWords": [
+  "ParsingResult": {
+    "Sentence": "飛ばされる",
+    "ParserVersion": "text_analysis_0.1",
+    "ParsedWords": [
       {
-        "variant": "B",
-        "startIndex": 0,
-        "isDisplayed": true,
-        "parsedForm": "飛ばす",
-        "vocabId": "69255270-30f6-46e7-8882-d5a4d7bb8355"
+        "Variant": "B",
+        "StartIndex": 0,
+        "IsDisplayed": true,
+        "ParsedForm": "飛ばす",
+        "VocabId": "69255270-30f6-46e7-8882-d5a4d7bb8355"
       },
       {
-        "variant": "S",
-        "startIndex": 2,
-        "isDisplayed": true,
-        "parsedForm": "あれる",
-        "vocabId": "de54cf82-4edc-4afa-9996-189f8a4811f0"
+        "Variant": "S",
+        "StartIndex": 2,
+        "IsDisplayed": true,
+        "ParsedForm": "あれる",
+        "VocabId": "de54cf82-4edc-4afa-9996-189f8a4811f0"
       },
       {
-        "variant": "B",
-        "startIndex": 2,
-        "isDisplayed": false,
-        "parsedForm": "あれる",
-        "vocabId": "de54cf82-4edc-4afa-9996-189f8a4811f0"
+        "Variant": "B",
+        "StartIndex": 2,
+        "IsDisplayed": false,
+        "ParsedForm": "あれる",
+        "VocabId": "de54cf82-4edc-4afa-9996-189f8a4811f0"
       },
       {
-        "variant": "S",
-        "startIndex": 4,
-        "isDisplayed": true,
-        "parsedForm": "う",
-        "vocabId": "dcca0586-d8a4-4281-9f5f-a50f58a75fb2"
+        "Variant": "S",
+        "StartIndex": 4,
+        "IsDisplayed": true,
+        "ParsedForm": "う",
+        "VocabId": "dcca0586-d8a4-4281-9f5f-a50f58a75fb2"
       }
     ]
   },
-  "sourceName": "Isshuukan_Friends_(Test)_08",
-  "sourceData": {
-    "question": "飛ばされる",
-    "answer": "I'm being blown away!",
-    "comments": "",
-    "externalId": "08_2165_0.08.49.790",
-    "audio": [
+  "SourceName": "Isshuukan_Friends_(Test)_08",
+  "SourceData": {
+    "Question": "飛ばされる",
+    "Answer": "I'm being blown away!",
+    "Comments": "",
+    "ExternalId": "08_2165_0.08.49.790",
+    "Audio": [
       {
-        "fileName": "Isshuukan_Friends_(Test)_08_0.08.49.790-0.08.52.510.mp3"
+        "FileName": "Isshuukan_Friends_(Test)_08_0.08.49.790-0.08.52.510.mp3"
       }
     ],
-    "screenshots": [
+    "Screenshots": [
       {
-        "fileName": "Isshuukan_Friends_(Test)_08_0.08.51.150.jpg"
+        "FileName": "Isshuukan_Friends_(Test)_08_0.08.51.150.jpg"
       }
     ]
   },
-  "parsingCase": {
-    "name": "misc stuff",
-    "why": "Converted from SentenceAnalysisViewModelWithSelectDataTests.MiscStuff, against vocab copied by hand, expected the breakdown to display: 飛ばす | あれる | る:う.",
-    "verdictOnTheDisplayedVocab": "verified",
-    "expected": {
-      "parsedWords": [
+  "ParsingCase": {
+    "Name": "misc stuff",
+    "Why": "Converted from SentenceAnalysisViewModelWithSelectDataTests.MiscStuff, against vocab copied by hand, expected the breakdown to display: 飛ばす | あれる | る:う.",
+    "VerdictOnTheDisplayedVocab": "verified",
+    "Expected": {
+      "ParsedWords": [
         {
-          "variant": "B",
-          "startIndex": 0,
-          "isDisplayed": true,
-          "parsedForm": "飛ばす",
-          "vocabId": "69255270-30f6-46e7-8882-d5a4d7bb8355"
+          "Variant": "B",
+          "StartIndex": 0,
+          "IsDisplayed": true,
+          "ParsedForm": "飛ばす",
+          "VocabId": "69255270-30f6-46e7-8882-d5a4d7bb8355"
         },
         {
-          "variant": "S",
-          "startIndex": 2,
-          "isDisplayed": true,
-          "parsedForm": "あれる",
-          "vocabId": "de54cf82-4edc-4afa-9996-189f8a4811f0"
+          "Variant": "S",
+          "StartIndex": 2,
+          "IsDisplayed": true,
+          "ParsedForm": "あれる",
+          "VocabId": "de54cf82-4edc-4afa-9996-189f8a4811f0"
         },
         {
-          "variant": "B",
-          "startIndex": 2,
-          "isDisplayed": false,
-          "parsedForm": "あれる",
-          "vocabId": "de54cf82-4edc-4afa-9996-189f8a4811f0"
+          "Variant": "B",
+          "StartIndex": 2,
+          "IsDisplayed": false,
+          "ParsedForm": "あれる",
+          "VocabId": "de54cf82-4edc-4afa-9996-189f8a4811f0"
         },
         {
-          "variant": "S",
-          "startIndex": 4,
-          "isDisplayed": true,
-          "parsedForm": "う",
-          "vocabId": "dcca0586-d8a4-4281-9f5f-a50f58a75fb2"
+          "Variant": "S",
+          "StartIndex": 4,
+          "IsDisplayed": true,
+          "ParsedForm": "う",
+          "VocabId": "dcca0586-d8a4-4281-9f5f-a50f58a75fb2"
         }
       ],
-      "breakdowns": [
+      "Breakdowns": [
         {
-          "options": {},
-          "displayedWords": [
+          "Options": {},
+          "DisplayedWords": [
             {
-              "form": "飛ばす",
-              "startIndex": 0,
-              "variant": "B",
-              "isEmergencyDisplayed": false,
-              "vocabId": "69255270-30f6-46e7-8882-d5a4d7bb8355"
+              "Form": "飛ばす",
+              "StartIndex": 0,
+              "Variant": "B",
+              "IsEmergencyDisplayed": false,
+              "VocabId": "69255270-30f6-46e7-8882-d5a4d7bb8355"
             },
             {
-              "form": "あれる",
-              "startIndex": 2,
-              "variant": "S",
-              "isEmergencyDisplayed": false,
-              "vocabId": "de54cf82-4edc-4afa-9996-189f8a4811f0"
+              "Form": "あれる",
+              "StartIndex": 2,
+              "Variant": "S",
+              "IsEmergencyDisplayed": false,
+              "VocabId": "de54cf82-4edc-4afa-9996-189f8a4811f0"
             },
             {
-              "form": "う",
-              "startIndex": 4,
-              "variant": "S",
-              "isEmergencyDisplayed": false,
-              "vocabId": "dcca0586-d8a4-4281-9f5f-a50f58a75fb2"
+              "Form": "う",
+              "StartIndex": 4,
+              "Variant": "S",
+              "IsEmergencyDisplayed": false,
+              "VocabId": "dcca0586-d8a4-4281-9f5f-a50f58a75fb2"
             }
           ]
         }
       ]
     }
   },
-  "id": "270cce86-d63d-481a-9c92-f4317f86bdaf",
-  "tags": [
+  "Id": "270cce86-d63d-481a-9c92-f4317f86bdaf",
+  "Tags": [
     "source::anime::one-week::08"
   ]
 }

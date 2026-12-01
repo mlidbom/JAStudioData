@@ -1,123 +1,123 @@
 {
-  "corpusQuestion": "",
-  "corpusAnswer": "",
-  "comments": "",
-  "reading": "",
-  "audio": [],
-  "screenshots": [],
-  "configuration": {
-    "highlightedWords": [],
-    "incorrectMatches": [],
-    "hiddenMatches": []
+  "CorpusQuestion": "",
+  "CorpusAnswer": "",
+  "Comments": "",
+  "Reading": "",
+  "Audio": [],
+  "Screenshots": [],
+  "Configuration": {
+    "HighlightedWords": [],
+    "IncorrectMatches": [],
+    "HiddenMatches": []
   },
-  "parsingResult": {
-    "sentence": "難しく考えすぎ",
-    "parserVersion": "text_analysis_0.1",
-    "parsedWords": [
+  "ParsingResult": {
+    "Sentence": "難しく考えすぎ",
+    "ParserVersion": "text_analysis_0.1",
+    "ParsedWords": [
       {
-        "variant": "B",
-        "startIndex": 0,
-        "isDisplayed": true,
-        "parsedForm": "難しい",
-        "vocabId": "4728aa36-16cc-4fbb-8db5-31080eca32dc"
+        "Variant": "B",
+        "StartIndex": 0,
+        "IsDisplayed": true,
+        "ParsedForm": "難しい",
+        "VocabId": "4728aa36-16cc-4fbb-8db5-31080eca32dc"
       },
       {
-        "variant": "B",
-        "startIndex": 3,
-        "isDisplayed": true,
-        "parsedForm": "考える",
-        "vocabId": "4815e9ee-f991-4fb7-a00c-52afce17ecec"
+        "Variant": "B",
+        "StartIndex": 3,
+        "IsDisplayed": true,
+        "ParsedForm": "考える",
+        "VocabId": "4815e9ee-f991-4fb7-a00c-52afce17ecec"
       },
       {
-        "variant": "S",
-        "startIndex": 5,
-        "isDisplayed": true,
-        "parsedForm": "すぎ",
-        "vocabId": "64e14f15-60c7-4836-b50c-a5c719348a38"
+        "Variant": "S",
+        "StartIndex": 5,
+        "IsDisplayed": true,
+        "ParsedForm": "すぎ",
+        "VocabId": "64e14f15-60c7-4836-b50c-a5c719348a38"
       },
       {
-        "variant": "B",
-        "startIndex": 5,
-        "isDisplayed": true,
-        "parsedForm": "すぎる",
-        "vocabId": "25bda401-0dc0-4d15-801a-0a2240d7e67f"
+        "Variant": "B",
+        "StartIndex": 5,
+        "IsDisplayed": true,
+        "ParsedForm": "すぎる",
+        "VocabId": "25bda401-0dc0-4d15-801a-0a2240d7e67f"
       }
     ]
   },
-  "sourceName": "",
-  "sourceData": {
-    "question": "難しく考えすぎ",
-    "answer": "",
-    "comments": "",
-    "externalId": "",
-    "audio": [],
-    "screenshots": []
+  "SourceName": "",
+  "SourceData": {
+    "Question": "難しく考えすぎ",
+    "Answer": "",
+    "Comments": "",
+    "ExternalId": "",
+    "Audio": [],
+    "Screenshots": []
   },
-  "parsingCase": {
-    "name": "forbid adverb stem",
-    "why": "Converted from SentenceAnalysisViewModelWithSelectDataTests.ForbidAdverbStem, against vocab copied by hand, expected the breakdown to display: 難しい | 考える | すぎ.",
-    "verdictOnTheDisplayedVocab": "verified",
-    "expected": {
-      "parsedWords": [
+  "ParsingCase": {
+    "Name": "forbid adverb stem",
+    "Why": "Converted from SentenceAnalysisViewModelWithSelectDataTests.ForbidAdverbStem, against vocab copied by hand, expected the breakdown to display: 難しい | 考える | すぎ.",
+    "VerdictOnTheDisplayedVocab": "verified",
+    "Expected": {
+      "ParsedWords": [
         {
-          "variant": "B",
-          "startIndex": 0,
-          "isDisplayed": true,
-          "parsedForm": "難しい",
-          "vocabId": "4728aa36-16cc-4fbb-8db5-31080eca32dc"
+          "Variant": "B",
+          "StartIndex": 0,
+          "IsDisplayed": true,
+          "ParsedForm": "難しい",
+          "VocabId": "4728aa36-16cc-4fbb-8db5-31080eca32dc"
         },
         {
-          "variant": "B",
-          "startIndex": 3,
-          "isDisplayed": true,
-          "parsedForm": "考える",
-          "vocabId": "4815e9ee-f991-4fb7-a00c-52afce17ecec"
+          "Variant": "B",
+          "StartIndex": 3,
+          "IsDisplayed": true,
+          "ParsedForm": "考える",
+          "VocabId": "4815e9ee-f991-4fb7-a00c-52afce17ecec"
         },
         {
-          "variant": "S",
-          "startIndex": 5,
-          "isDisplayed": true,
-          "parsedForm": "すぎ",
-          "vocabId": "64e14f15-60c7-4836-b50c-a5c719348a38"
+          "Variant": "S",
+          "StartIndex": 5,
+          "IsDisplayed": true,
+          "ParsedForm": "すぎ",
+          "VocabId": "64e14f15-60c7-4836-b50c-a5c719348a38"
         },
         {
-          "variant": "B",
-          "startIndex": 5,
-          "isDisplayed": true,
-          "parsedForm": "すぎる",
-          "vocabId": "25bda401-0dc0-4d15-801a-0a2240d7e67f"
+          "Variant": "B",
+          "StartIndex": 5,
+          "IsDisplayed": true,
+          "ParsedForm": "すぎる",
+          "VocabId": "25bda401-0dc0-4d15-801a-0a2240d7e67f"
         }
       ],
-      "breakdowns": [
+      "Breakdowns": [
         {
-          "options": {},
-          "displayedWords": [
+          "Options": {},
+          "DisplayedWords": [
             {
-              "form": "難しい",
-              "startIndex": 0,
-              "variant": "B",
-              "isEmergencyDisplayed": false,
-              "vocabId": "4728aa36-16cc-4fbb-8db5-31080eca32dc"
+              "Form": "難しい",
+              "StartIndex": 0,
+              "Variant": "B",
+              "IsEmergencyDisplayed": false,
+              "VocabId": "4728aa36-16cc-4fbb-8db5-31080eca32dc"
             },
             {
-              "form": "考える",
-              "startIndex": 3,
-              "variant": "B",
-              "isEmergencyDisplayed": false,
-              "vocabId": "4815e9ee-f991-4fb7-a00c-52afce17ecec"
+              "Form": "考える",
+              "StartIndex": 3,
+              "Variant": "B",
+              "IsEmergencyDisplayed": false,
+              "VocabId": "4815e9ee-f991-4fb7-a00c-52afce17ecec"
             },
             {
-              "form": "すぎ",
-              "startIndex": 5,
-              "variant": "S",
-              "isEmergencyDisplayed": false,
-              "vocabId": "64e14f15-60c7-4836-b50c-a5c719348a38"
+              "Form": "すぎ",
+              "StartIndex": 5,
+              "Variant": "S",
+              "IsEmergencyDisplayed": false,
+              "VocabId": "64e14f15-60c7-4836-b50c-a5c719348a38"
             }
           ]
         }
       ]
     }
   },
-  "id": "bcfc70da-0536-4b18-ad94-c11aaf3e7762",
-  "tags": []
+  "Id": "bcfc70da-0536-4b18-ad94-c11aaf3e7762",
+  "Tags": []
 }

@@ -1,103 +1,103 @@
 {
-  "corpusQuestion": "",
-  "corpusAnswer": "",
-  "comments": "",
-  "reading": "",
-  "audio": [
+  "CorpusQuestion": "",
+  "CorpusAnswer": "",
+  "Comments": "",
+  "Reading": "",
+  "Audio": [
     {
-      "fileName": "hypertts-801fdb5e9046afde82f53413de98ab429bfceee8c855470287d2909c.mp3",
-      "isOurs": true,
-      "isTextToSpeech": true,
-      "textToSpeechVoice": "Azure ja-JP-DaichiNeural",
-      "voiceGender": "male"
+      "FileName": "hypertts-801fdb5e9046afde82f53413de98ab429bfceee8c855470287d2909c.mp3",
+      "IsOurs": true,
+      "IsTextToSpeech": true,
+      "TextToSpeechVoice": "Azure ja-JP-DaichiNeural",
+      "VoiceGender": "male"
     }
   ],
-  "screenshots": [],
-  "configuration": {
-    "highlightedWords": [],
-    "incorrectMatches": [],
-    "hiddenMatches": []
+  "Screenshots": [],
+  "Configuration": {
+    "HighlightedWords": [],
+    "IncorrectMatches": [],
+    "HiddenMatches": []
   },
-  "parsingResult": {
-    "sentence": "病院までタクシーで、千円ぐらいです。",
-    "parserVersion": "text_analysis_0.1",
-    "parsedWords": [
+  "ParsingResult": {
+    "Sentence": "病院までタクシーで、千円ぐらいです。",
+    "ParserVersion": "text_analysis_0.1",
+    "ParsedWords": [
       {
-        "variant": "S",
-        "startIndex": 0,
-        "isDisplayed": true,
-        "parsedForm": "病院",
-        "vocabId": "ac48df69-65b9-4ed2-a94b-743cc1ffb2a2"
+        "Variant": "S",
+        "StartIndex": 0,
+        "IsDisplayed": true,
+        "ParsedForm": "病院",
+        "VocabId": "ac48df69-65b9-4ed2-a94b-743cc1ffb2a2"
       },
       {
-        "variant": "S",
-        "startIndex": 2,
-        "isDisplayed": true,
-        "parsedForm": "まで",
-        "vocabId": "26028f99-eb3d-43f9-981f-d70539403c08"
+        "Variant": "S",
+        "StartIndex": 2,
+        "IsDisplayed": true,
+        "ParsedForm": "まで",
+        "VocabId": "26028f99-eb3d-43f9-981f-d70539403c08"
       },
       {
-        "variant": "S",
-        "startIndex": 4,
-        "isDisplayed": true,
-        "parsedForm": "タクシー",
-        "vocabId": "66ad344d-a4ea-499f-9110-9f68a5e1e569"
+        "Variant": "S",
+        "StartIndex": 4,
+        "IsDisplayed": true,
+        "ParsedForm": "タクシー",
+        "VocabId": "66ad344d-a4ea-499f-9110-9f68a5e1e569"
       },
       {
-        "variant": "S",
-        "startIndex": 8,
-        "isDisplayed": true,
-        "parsedForm": "で",
-        "vocabId": "67a62904-bc8a-4b97-8ea5-69364da19acd"
+        "Variant": "S",
+        "StartIndex": 8,
+        "IsDisplayed": true,
+        "ParsedForm": "で",
+        "VocabId": "67a62904-bc8a-4b97-8ea5-69364da19acd"
       },
       {
-        "variant": "S",
-        "startIndex": 10,
-        "isDisplayed": true,
-        "parsedForm": "千円",
-        "vocabId": "127ba104-9319-4724-b9cb-aebe9540263c"
+        "Variant": "S",
+        "StartIndex": 10,
+        "IsDisplayed": true,
+        "ParsedForm": "千円",
+        "VocabId": "127ba104-9319-4724-b9cb-aebe9540263c"
       },
       {
-        "variant": "S",
-        "startIndex": 10,
-        "isDisplayed": false,
-        "parsedForm": "千",
-        "vocabId": "fde0286d-f516-4e24-a148-f1b05a46da55"
+        "Variant": "S",
+        "StartIndex": 10,
+        "IsDisplayed": false,
+        "ParsedForm": "千",
+        "VocabId": "fde0286d-f516-4e24-a148-f1b05a46da55"
       },
       {
-        "variant": "S",
-        "startIndex": 11,
-        "isDisplayed": false,
-        "parsedForm": "円",
-        "vocabId": "6e0fe74c-b8dd-48f5-96f1-96673045a25a"
+        "Variant": "S",
+        "StartIndex": 11,
+        "IsDisplayed": false,
+        "ParsedForm": "円",
+        "VocabId": "6e0fe74c-b8dd-48f5-96f1-96673045a25a"
       },
       {
-        "variant": "S",
-        "startIndex": 12,
-        "isDisplayed": true,
-        "parsedForm": "ぐらい",
-        "vocabId": "a64d26e2-e4e1-4dd5-89ba-eda18a7aaefb"
+        "Variant": "S",
+        "StartIndex": 12,
+        "IsDisplayed": true,
+        "ParsedForm": "ぐらい",
+        "VocabId": "a64d26e2-e4e1-4dd5-89ba-eda18a7aaefb"
       },
       {
-        "variant": "S",
-        "startIndex": 15,
-        "isDisplayed": true,
-        "parsedForm": "です",
-        "vocabId": "01fd4128-aa4d-4a4d-a529-1e7a3b5d4a0a"
+        "Variant": "S",
+        "StartIndex": 15,
+        "IsDisplayed": true,
+        "ParsedForm": "です",
+        "VocabId": "01fd4128-aa4d-4a4d-a529-1e7a3b5d4a0a"
       }
     ]
   },
-  "sourceName": "",
-  "sourceData": {
-    "question": "病院までタクシーで、千円ぐらいです。",
-    "answer": "It takes about a thousand yen to get to the hospital by taxi.",
-    "comments": "",
-    "externalId": "",
-    "audio": [],
-    "screenshots": []
+  "SourceName": "",
+  "SourceData": {
+    "Question": "病院までタクシーで、千円ぐらいです。",
+    "Answer": "It takes about a thousand yen to get to the hospital by taxi.",
+    "Comments": "",
+    "ExternalId": "",
+    "Audio": [],
+    "Screenshots": []
   },
-  "id": "f1f65c9d-0bf5-40aa-b518-e3faf4d1d3e9",
-  "tags": [
+  "Id": "f1f65c9d-0bf5-40aa-b518-e3faf4d1d3e9",
+  "Tags": [
     "source::wani::current"
   ]
 }

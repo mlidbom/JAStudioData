@@ -1,202 +1,202 @@
 {
-  "corpusQuestion": "",
-  "corpusAnswer": "",
-  "comments": "",
-  "reading": "",
-  "audio": [],
-  "screenshots": [],
-  "configuration": {
-    "highlightedWords": [],
-    "incorrectMatches": [],
-    "hiddenMatches": []
+  "CorpusQuestion": "",
+  "CorpusAnswer": "",
+  "Comments": "",
+  "Reading": "",
+  "Audio": [],
+  "Screenshots": [],
+  "Configuration": {
+    "HighlightedWords": [],
+    "IncorrectMatches": [],
+    "HiddenMatches": []
   },
-  "parsingResult": {
-    "sentence": "お前に会えて",
-    "parserVersion": "text_analysis_0.1",
-    "parsedWords": [
+  "ParsingResult": {
+    "Sentence": "お前に会えて",
+    "ParserVersion": "text_analysis_0.1",
+    "ParsedWords": [
       {
-        "variant": "S",
-        "startIndex": 0,
-        "isDisplayed": true,
-        "parsedForm": "お前",
-        "vocabId": "67939635-6104-4e54-bd01-fc15842730f8"
+        "Variant": "S",
+        "StartIndex": 0,
+        "IsDisplayed": true,
+        "ParsedForm": "お前",
+        "VocabId": "67939635-6104-4e54-bd01-fc15842730f8"
       },
       {
-        "variant": "B",
-        "startIndex": 2,
-        "isDisplayed": true,
-        "parsedForm": "に会う",
-        "vocabId": "762f0846-d783-4982-83fa-2e0b0c411dd9"
+        "Variant": "B",
+        "StartIndex": 2,
+        "IsDisplayed": true,
+        "ParsedForm": "に会う",
+        "VocabId": "762f0846-d783-4982-83fa-2e0b0c411dd9"
       },
       {
-        "variant": "S",
-        "startIndex": 2,
-        "isDisplayed": false,
-        "parsedForm": "に",
-        "vocabId": "7391aab7-d24e-4260-8395-e7b757406ef6"
+        "Variant": "S",
+        "StartIndex": 2,
+        "IsDisplayed": false,
+        "ParsedForm": "に",
+        "VocabId": "7391aab7-d24e-4260-8395-e7b757406ef6"
       },
       {
-        "variant": "B",
-        "startIndex": 3,
-        "isDisplayed": false,
-        "parsedForm": "会う",
-        "vocabId": "16d6feed-5096-47bc-8dfc-101101b0b603"
+        "Variant": "B",
+        "StartIndex": 3,
+        "IsDisplayed": false,
+        "ParsedForm": "会う",
+        "VocabId": "16d6feed-5096-47bc-8dfc-101101b0b603"
       },
       {
-        "variant": "B",
-        "startIndex": 4,
-        "isDisplayed": true,
-        "parsedForm": "える",
-        "vocabId": "915ce682-39f5-4e53-92fe-c786863a0e86"
+        "Variant": "B",
+        "StartIndex": 4,
+        "IsDisplayed": true,
+        "ParsedForm": "える",
+        "VocabId": "915ce682-39f5-4e53-92fe-c786863a0e86"
       },
       {
-        "variant": "S",
-        "startIndex": 5,
-        "isDisplayed": true,
-        "parsedForm": "て",
-        "vocabId": "0ecc9765-a0fe-4d19-9237-ef65054420fb"
+        "Variant": "S",
+        "StartIndex": 5,
+        "IsDisplayed": true,
+        "ParsedForm": "て",
+        "VocabId": "0ecc9765-a0fe-4d19-9237-ef65054420fb"
       }
     ]
   },
-  "sourceName": "",
-  "sourceData": {
-    "question": "お前に会えて",
-    "answer": "",
-    "comments": "",
-    "externalId": "",
-    "audio": [],
-    "screenshots": []
+  "SourceName": "",
+  "SourceData": {
+    "Question": "お前に会えて",
+    "Answer": "",
+    "Comments": "",
+    "ExternalId": "",
+    "Audio": [],
+    "Screenshots": []
   },
-  "parsingCase": {
-    "name": "godan potential and imperative",
-    "why": "Converted from SentenceAnalysisViewModelWithSelectDataTests.GodanPotentialAndImperative, against vocab copied by hand, expected the breakdown to display: お前 | に会う | える | て.",
-    "verdictOnTheDisplayedVocab": "verified",
-    "expected": {
-      "parsedWords": [
+  "ParsingCase": {
+    "Name": "godan potential and imperative",
+    "Why": "Converted from SentenceAnalysisViewModelWithSelectDataTests.GodanPotentialAndImperative, against vocab copied by hand, expected the breakdown to display: お前 | に会う | える | て.",
+    "VerdictOnTheDisplayedVocab": "verified",
+    "Expected": {
+      "ParsedWords": [
         {
-          "variant": "S",
-          "startIndex": 0,
-          "isDisplayed": true,
-          "parsedForm": "お前",
-          "vocabId": "67939635-6104-4e54-bd01-fc15842730f8"
+          "Variant": "S",
+          "StartIndex": 0,
+          "IsDisplayed": true,
+          "ParsedForm": "お前",
+          "VocabId": "67939635-6104-4e54-bd01-fc15842730f8"
         },
         {
-          "variant": "B",
-          "startIndex": 2,
-          "isDisplayed": true,
-          "parsedForm": "に会う",
-          "vocabId": "762f0846-d783-4982-83fa-2e0b0c411dd9"
+          "Variant": "B",
+          "StartIndex": 2,
+          "IsDisplayed": true,
+          "ParsedForm": "に会う",
+          "VocabId": "762f0846-d783-4982-83fa-2e0b0c411dd9"
         },
         {
-          "variant": "S",
-          "startIndex": 2,
-          "isDisplayed": false,
-          "parsedForm": "に",
-          "vocabId": "7391aab7-d24e-4260-8395-e7b757406ef6"
+          "Variant": "S",
+          "StartIndex": 2,
+          "IsDisplayed": false,
+          "ParsedForm": "に",
+          "VocabId": "7391aab7-d24e-4260-8395-e7b757406ef6"
         },
         {
-          "variant": "B",
-          "startIndex": 3,
-          "isDisplayed": false,
-          "parsedForm": "会う",
-          "vocabId": "16d6feed-5096-47bc-8dfc-101101b0b603"
+          "Variant": "B",
+          "StartIndex": 3,
+          "IsDisplayed": false,
+          "ParsedForm": "会う",
+          "VocabId": "16d6feed-5096-47bc-8dfc-101101b0b603"
         },
         {
-          "variant": "B",
-          "startIndex": 4,
-          "isDisplayed": true,
-          "parsedForm": "える",
-          "vocabId": "915ce682-39f5-4e53-92fe-c786863a0e86"
+          "Variant": "B",
+          "StartIndex": 4,
+          "IsDisplayed": true,
+          "ParsedForm": "える",
+          "VocabId": "915ce682-39f5-4e53-92fe-c786863a0e86"
         },
         {
-          "variant": "S",
-          "startIndex": 5,
-          "isDisplayed": true,
-          "parsedForm": "て",
-          "vocabId": "0ecc9765-a0fe-4d19-9237-ef65054420fb"
+          "Variant": "S",
+          "StartIndex": 5,
+          "IsDisplayed": true,
+          "ParsedForm": "て",
+          "VocabId": "0ecc9765-a0fe-4d19-9237-ef65054420fb"
         }
       ],
-      "breakdowns": [
+      "Breakdowns": [
         {
-          "options": {
+          "Options": {
             "hideAllCompounds": false
           },
-          "displayedWords": [
+          "DisplayedWords": [
             {
-              "form": "お前",
-              "startIndex": 0,
-              "variant": "S",
-              "isEmergencyDisplayed": false,
-              "vocabId": "67939635-6104-4e54-bd01-fc15842730f8"
+              "Form": "お前",
+              "StartIndex": 0,
+              "Variant": "S",
+              "IsEmergencyDisplayed": false,
+              "VocabId": "67939635-6104-4e54-bd01-fc15842730f8"
             },
             {
-              "form": "に会う",
-              "startIndex": 2,
-              "variant": "B",
-              "isEmergencyDisplayed": false,
-              "vocabId": "762f0846-d783-4982-83fa-2e0b0c411dd9"
+              "Form": "に会う",
+              "StartIndex": 2,
+              "Variant": "B",
+              "IsEmergencyDisplayed": false,
+              "VocabId": "762f0846-d783-4982-83fa-2e0b0c411dd9"
             },
             {
-              "form": "える",
-              "startIndex": 4,
-              "variant": "B",
-              "isEmergencyDisplayed": false,
-              "vocabId": "915ce682-39f5-4e53-92fe-c786863a0e86"
+              "Form": "える",
+              "StartIndex": 4,
+              "Variant": "B",
+              "IsEmergencyDisplayed": false,
+              "VocabId": "915ce682-39f5-4e53-92fe-c786863a0e86"
             },
             {
-              "form": "て",
-              "startIndex": 5,
-              "variant": "S",
-              "isEmergencyDisplayed": false,
-              "vocabId": "0ecc9765-a0fe-4d19-9237-ef65054420fb"
+              "Form": "て",
+              "StartIndex": 5,
+              "Variant": "S",
+              "IsEmergencyDisplayed": false,
+              "VocabId": "0ecc9765-a0fe-4d19-9237-ef65054420fb"
             }
           ]
         },
         {
-          "options": {
+          "Options": {
             "hideAllCompounds": true
           },
-          "displayedWords": [
+          "DisplayedWords": [
             {
-              "form": "お前",
-              "startIndex": 0,
-              "variant": "S",
-              "isEmergencyDisplayed": false,
-              "vocabId": "67939635-6104-4e54-bd01-fc15842730f8"
+              "Form": "お前",
+              "StartIndex": 0,
+              "Variant": "S",
+              "IsEmergencyDisplayed": false,
+              "VocabId": "67939635-6104-4e54-bd01-fc15842730f8"
             },
             {
-              "form": "に",
-              "startIndex": 2,
-              "variant": "S",
-              "isEmergencyDisplayed": false,
-              "vocabId": "7391aab7-d24e-4260-8395-e7b757406ef6"
+              "Form": "に",
+              "StartIndex": 2,
+              "Variant": "S",
+              "IsEmergencyDisplayed": false,
+              "VocabId": "7391aab7-d24e-4260-8395-e7b757406ef6"
             },
             {
-              "form": "会う",
-              "startIndex": 3,
-              "variant": "B",
-              "isEmergencyDisplayed": false,
-              "vocabId": "16d6feed-5096-47bc-8dfc-101101b0b603"
+              "Form": "会う",
+              "StartIndex": 3,
+              "Variant": "B",
+              "IsEmergencyDisplayed": false,
+              "VocabId": "16d6feed-5096-47bc-8dfc-101101b0b603"
             },
             {
-              "form": "える",
-              "startIndex": 4,
-              "variant": "B",
-              "isEmergencyDisplayed": false,
-              "vocabId": "915ce682-39f5-4e53-92fe-c786863a0e86"
+              "Form": "える",
+              "StartIndex": 4,
+              "Variant": "B",
+              "IsEmergencyDisplayed": false,
+              "VocabId": "915ce682-39f5-4e53-92fe-c786863a0e86"
             },
             {
-              "form": "て",
-              "startIndex": 5,
-              "variant": "S",
-              "isEmergencyDisplayed": false,
-              "vocabId": "0ecc9765-a0fe-4d19-9237-ef65054420fb"
+              "Form": "て",
+              "StartIndex": 5,
+              "Variant": "S",
+              "IsEmergencyDisplayed": false,
+              "VocabId": "0ecc9765-a0fe-4d19-9237-ef65054420fb"
             }
           ]
         }
       ]
     }
   },
-  "id": "a5331aa1-212a-4508-88a4-fec20b958d8b",
-  "tags": []
+  "Id": "a5331aa1-212a-4508-88a4-fec20b958d8b",
+  "Tags": []
 }

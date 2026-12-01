@@ -1,109 +1,109 @@
 {
-  "corpusQuestion": "",
-  "corpusAnswer": "",
-  "comments": "",
-  "reading": "",
-  "audio": [],
-  "screenshots": [],
-  "configuration": {
-    "highlightedWords": [],
-    "incorrectMatches": [],
-    "hiddenMatches": []
+  "CorpusQuestion": "",
+  "CorpusAnswer": "",
+  "Comments": "",
+  "Reading": "",
+  "Audio": [],
+  "Screenshots": [],
+  "Configuration": {
+    "HighlightedWords": [],
+    "IncorrectMatches": [],
+    "HiddenMatches": []
   },
-  "parsingResult": {
-    "sentence": "磨げて",
-    "parserVersion": "text_analysis_0.1",
-    "parsedWords": [
+  "ParsingResult": {
+    "Sentence": "磨げて",
+    "ParserVersion": "text_analysis_0.1",
+    "ParsedWords": [
       {
-        "variant": "B",
-        "startIndex": 0,
-        "isDisplayed": true,
-        "parsedForm": "磨ぐ",
-        "vocabId": "42ccda04-b6a2-4ec0-8592-14ba4b5e42f2"
+        "Variant": "B",
+        "StartIndex": 0,
+        "IsDisplayed": true,
+        "ParsedForm": "磨ぐ",
+        "VocabId": "42ccda04-b6a2-4ec0-8592-14ba4b5e42f2"
       },
       {
-        "variant": "B",
-        "startIndex": 1,
-        "isDisplayed": true,
-        "parsedForm": "える",
-        "vocabId": "915ce682-39f5-4e53-92fe-c786863a0e86"
+        "Variant": "B",
+        "StartIndex": 1,
+        "IsDisplayed": true,
+        "ParsedForm": "える",
+        "VocabId": "915ce682-39f5-4e53-92fe-c786863a0e86"
       },
       {
-        "variant": "S",
-        "startIndex": 2,
-        "isDisplayed": true,
-        "parsedForm": "て",
-        "vocabId": "0ecc9765-a0fe-4d19-9237-ef65054420fb"
+        "Variant": "S",
+        "StartIndex": 2,
+        "IsDisplayed": true,
+        "ParsedForm": "て",
+        "VocabId": "0ecc9765-a0fe-4d19-9237-ef65054420fb"
       }
     ]
   },
-  "sourceName": "",
-  "sourceData": {
-    "question": "磨げて",
-    "answer": "",
-    "comments": "",
-    "externalId": "",
-    "audio": [],
-    "screenshots": []
+  "SourceName": "",
+  "SourceData": {
+    "Question": "磨げて",
+    "Answer": "",
+    "Comments": "",
+    "ExternalId": "",
+    "Audio": [],
+    "Screenshots": []
   },
-  "parsingCase": {
-    "name": "a godan potential form unknown to the tokenizer displays as a known one does",
-    "why": "Converted from When_analyzing_a_godan_potential_form_unknown_to_the_tokenizer, against vocab copied by hand, which expected 磨げて to display the words 泳げて does, with 磨 for 泳: 磨げる, the potential form of 磨ぐ, is missing from the tokenizer's dictionary, 泳げる isn't. Its pair is the case of 泳げて.",
-    "verdictOnTheDisplayedVocab": "verified",
-    "expected": {
-      "parsedWords": [
+  "ParsingCase": {
+    "Name": "a godan potential form unknown to the tokenizer displays as a known one does",
+    "Why": "Converted from When_analyzing_a_godan_potential_form_unknown_to_the_tokenizer, against vocab copied by hand, which expected 磨げて to display the words 泳げて does, with 磨 for 泳: 磨げる, the potential form of 磨ぐ, is missing from the tokenizer's dictionary, 泳げる isn't. Its pair is the case of 泳げて.",
+    "VerdictOnTheDisplayedVocab": "verified",
+    "Expected": {
+      "ParsedWords": [
         {
-          "variant": "B",
-          "startIndex": 0,
-          "isDisplayed": true,
-          "parsedForm": "磨ぐ",
-          "vocabId": "42ccda04-b6a2-4ec0-8592-14ba4b5e42f2"
+          "Variant": "B",
+          "StartIndex": 0,
+          "IsDisplayed": true,
+          "ParsedForm": "磨ぐ",
+          "VocabId": "42ccda04-b6a2-4ec0-8592-14ba4b5e42f2"
         },
         {
-          "variant": "B",
-          "startIndex": 1,
-          "isDisplayed": true,
-          "parsedForm": "える",
-          "vocabId": "915ce682-39f5-4e53-92fe-c786863a0e86"
+          "Variant": "B",
+          "StartIndex": 1,
+          "IsDisplayed": true,
+          "ParsedForm": "える",
+          "VocabId": "915ce682-39f5-4e53-92fe-c786863a0e86"
         },
         {
-          "variant": "S",
-          "startIndex": 2,
-          "isDisplayed": true,
-          "parsedForm": "て",
-          "vocabId": "0ecc9765-a0fe-4d19-9237-ef65054420fb"
+          "Variant": "S",
+          "StartIndex": 2,
+          "IsDisplayed": true,
+          "ParsedForm": "て",
+          "VocabId": "0ecc9765-a0fe-4d19-9237-ef65054420fb"
         }
       ],
-      "breakdowns": [
+      "Breakdowns": [
         {
-          "options": {},
-          "displayedWords": [
+          "Options": {},
+          "DisplayedWords": [
             {
-              "form": "磨ぐ",
-              "startIndex": 0,
-              "variant": "B",
-              "isEmergencyDisplayed": false,
-              "vocabId": "42ccda04-b6a2-4ec0-8592-14ba4b5e42f2"
+              "Form": "磨ぐ",
+              "StartIndex": 0,
+              "Variant": "B",
+              "IsEmergencyDisplayed": false,
+              "VocabId": "42ccda04-b6a2-4ec0-8592-14ba4b5e42f2"
             },
             {
-              "form": "える",
-              "startIndex": 1,
-              "variant": "B",
-              "isEmergencyDisplayed": false,
-              "vocabId": "915ce682-39f5-4e53-92fe-c786863a0e86"
+              "Form": "える",
+              "StartIndex": 1,
+              "Variant": "B",
+              "IsEmergencyDisplayed": false,
+              "VocabId": "915ce682-39f5-4e53-92fe-c786863a0e86"
             },
             {
-              "form": "て",
-              "startIndex": 2,
-              "variant": "S",
-              "isEmergencyDisplayed": false,
-              "vocabId": "0ecc9765-a0fe-4d19-9237-ef65054420fb"
+              "Form": "て",
+              "StartIndex": 2,
+              "Variant": "S",
+              "IsEmergencyDisplayed": false,
+              "VocabId": "0ecc9765-a0fe-4d19-9237-ef65054420fb"
             }
           ]
         }
       ]
     }
   },
-  "id": "c26016d9-df52-4c0b-9446-fac8b8b9b686",
-  "tags": []
+  "Id": "c26016d9-df52-4c0b-9446-fac8b8b9b686",
+  "Tags": []
 }

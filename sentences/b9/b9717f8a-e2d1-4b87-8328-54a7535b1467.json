@@ -1,130 +1,130 @@
 {
-  "corpusQuestion": "",
-  "corpusAnswer": "",
-  "comments": "",
-  "reading": "",
-  "audio": [],
-  "screenshots": [],
-  "configuration": {
-    "highlightedWords": [],
-    "incorrectMatches": [],
-    "hiddenMatches": []
+  "CorpusQuestion": "",
+  "CorpusAnswer": "",
+  "Comments": "",
+  "Reading": "",
+  "Audio": [],
+  "Screenshots": [],
+  "Configuration": {
+    "HighlightedWords": [],
+    "IncorrectMatches": [],
+    "HiddenMatches": []
   },
-  "parsingResult": {
-    "sentence": "お金貸せって",
-    "parserVersion": "text_analysis_0.1",
-    "parsedWords": [
+  "ParsingResult": {
+    "Sentence": "お金貸せって",
+    "ParserVersion": "text_analysis_0.1",
+    "ParsedWords": [
       {
-        "variant": "S",
-        "startIndex": 0,
-        "isDisplayed": true,
-        "parsedForm": "お金",
-        "vocabId": "a49d59c1-de62-45f0-be13-68e6f41ba355"
+        "Variant": "S",
+        "StartIndex": 0,
+        "IsDisplayed": true,
+        "ParsedForm": "お金",
+        "VocabId": "a49d59c1-de62-45f0-be13-68e6f41ba355"
       },
       {
-        "variant": "B",
-        "startIndex": 2,
-        "isDisplayed": true,
-        "parsedForm": "貸す",
-        "vocabId": "e5c4b48d-f2ac-4f65-a349-c7f5d513f901"
+        "Variant": "B",
+        "StartIndex": 2,
+        "IsDisplayed": true,
+        "ParsedForm": "貸す",
+        "VocabId": "e5c4b48d-f2ac-4f65-a349-c7f5d513f901"
       },
       {
-        "variant": "B",
-        "startIndex": 3,
-        "isDisplayed": true,
-        "parsedForm": "え",
-        "vocabId": "602a5d49-874c-4f77-a5de-9ddbd99ee156"
+        "Variant": "B",
+        "StartIndex": 3,
+        "IsDisplayed": true,
+        "ParsedForm": "え",
+        "VocabId": "602a5d49-874c-4f77-a5de-9ddbd99ee156"
       },
       {
-        "variant": "S",
-        "startIndex": 4,
-        "isDisplayed": true,
-        "parsedForm": "って",
-        "vocabId": "e7744e50-5174-4bca-afc7-6ad527634ad9"
+        "Variant": "S",
+        "StartIndex": 4,
+        "IsDisplayed": true,
+        "ParsedForm": "って",
+        "VocabId": "e7744e50-5174-4bca-afc7-6ad527634ad9"
       }
     ]
   },
-  "sourceName": "",
-  "sourceData": {
-    "question": "お金貸せって",
-    "answer": "",
-    "comments": "",
-    "externalId": "",
-    "audio": [],
-    "screenshots": []
+  "SourceName": "",
+  "SourceData": {
+    "Question": "お金貸せって",
+    "Answer": "",
+    "Comments": "",
+    "ExternalId": "",
+    "Audio": [],
+    "Screenshots": []
   },
-  "parsingCase": {
-    "name": "godan potential and imperative",
-    "why": "Converted from SentenceAnalysisViewModelWithSelectDataTests.GodanPotentialAndImperative, against vocab copied by hand, expected the breakdown to display: お金 | 貸す | え | って; and from TextAnalysisWithSelectDataTests.RequiresAStem, against vocab copied by hand, expected the forms of the parsing result, in that order: お金 | 貸す | え | って.",
-    "verdictOnTheDisplayedVocab": "verified",
-    "expected": {
-      "parsedWords": [
+  "ParsingCase": {
+    "Name": "godan potential and imperative",
+    "Why": "Converted from SentenceAnalysisViewModelWithSelectDataTests.GodanPotentialAndImperative, against vocab copied by hand, expected the breakdown to display: お金 | 貸す | え | って; and from TextAnalysisWithSelectDataTests.RequiresAStem, against vocab copied by hand, expected the forms of the parsing result, in that order: お金 | 貸す | え | って.",
+    "VerdictOnTheDisplayedVocab": "verified",
+    "Expected": {
+      "ParsedWords": [
         {
-          "variant": "S",
-          "startIndex": 0,
-          "isDisplayed": true,
-          "parsedForm": "お金",
-          "vocabId": "a49d59c1-de62-45f0-be13-68e6f41ba355"
+          "Variant": "S",
+          "StartIndex": 0,
+          "IsDisplayed": true,
+          "ParsedForm": "お金",
+          "VocabId": "a49d59c1-de62-45f0-be13-68e6f41ba355"
         },
         {
-          "variant": "B",
-          "startIndex": 2,
-          "isDisplayed": true,
-          "parsedForm": "貸す",
-          "vocabId": "e5c4b48d-f2ac-4f65-a349-c7f5d513f901"
+          "Variant": "B",
+          "StartIndex": 2,
+          "IsDisplayed": true,
+          "ParsedForm": "貸す",
+          "VocabId": "e5c4b48d-f2ac-4f65-a349-c7f5d513f901"
         },
         {
-          "variant": "B",
-          "startIndex": 3,
-          "isDisplayed": true,
-          "parsedForm": "え",
-          "vocabId": "602a5d49-874c-4f77-a5de-9ddbd99ee156"
+          "Variant": "B",
+          "StartIndex": 3,
+          "IsDisplayed": true,
+          "ParsedForm": "え",
+          "VocabId": "602a5d49-874c-4f77-a5de-9ddbd99ee156"
         },
         {
-          "variant": "S",
-          "startIndex": 4,
-          "isDisplayed": true,
-          "parsedForm": "って",
-          "vocabId": "e7744e50-5174-4bca-afc7-6ad527634ad9"
+          "Variant": "S",
+          "StartIndex": 4,
+          "IsDisplayed": true,
+          "ParsedForm": "って",
+          "VocabId": "e7744e50-5174-4bca-afc7-6ad527634ad9"
         }
       ],
-      "breakdowns": [
+      "Breakdowns": [
         {
-          "options": {},
-          "displayedWords": [
+          "Options": {},
+          "DisplayedWords": [
             {
-              "form": "お金",
-              "startIndex": 0,
-              "variant": "S",
-              "isEmergencyDisplayed": false,
-              "vocabId": "a49d59c1-de62-45f0-be13-68e6f41ba355"
+              "Form": "お金",
+              "StartIndex": 0,
+              "Variant": "S",
+              "IsEmergencyDisplayed": false,
+              "VocabId": "a49d59c1-de62-45f0-be13-68e6f41ba355"
             },
             {
-              "form": "貸す",
-              "startIndex": 2,
-              "variant": "B",
-              "isEmergencyDisplayed": false,
-              "vocabId": "e5c4b48d-f2ac-4f65-a349-c7f5d513f901"
+              "Form": "貸す",
+              "StartIndex": 2,
+              "Variant": "B",
+              "IsEmergencyDisplayed": false,
+              "VocabId": "e5c4b48d-f2ac-4f65-a349-c7f5d513f901"
             },
             {
-              "form": "え",
-              "startIndex": 3,
-              "variant": "B",
-              "isEmergencyDisplayed": false,
-              "vocabId": "602a5d49-874c-4f77-a5de-9ddbd99ee156"
+              "Form": "え",
+              "StartIndex": 3,
+              "Variant": "B",
+              "IsEmergencyDisplayed": false,
+              "VocabId": "602a5d49-874c-4f77-a5de-9ddbd99ee156"
             },
             {
-              "form": "って",
-              "startIndex": 4,
-              "variant": "S",
-              "isEmergencyDisplayed": false,
-              "vocabId": "e7744e50-5174-4bca-afc7-6ad527634ad9"
+              "Form": "って",
+              "StartIndex": 4,
+              "Variant": "S",
+              "IsEmergencyDisplayed": false,
+              "VocabId": "e7744e50-5174-4bca-afc7-6ad527634ad9"
             }
           ]
         }
       ]
     }
   },
-  "id": "b9717f8a-e2d1-4b87-8328-54a7535b1467",
-  "tags": []
+  "Id": "b9717f8a-e2d1-4b87-8328-54a7535b1467",
+  "Tags": []
 }

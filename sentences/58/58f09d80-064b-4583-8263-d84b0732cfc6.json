@@ -1,88 +1,88 @@
 {
-  "corpusQuestion": "",
-  "corpusAnswer": "",
-  "comments": "",
-  "reading": "",
-  "audio": [],
-  "screenshots": [],
-  "configuration": {
-    "highlightedWords": [],
-    "incorrectMatches": [],
-    "hiddenMatches": []
+  "CorpusQuestion": "",
+  "CorpusAnswer": "",
+  "Comments": "",
+  "Reading": "",
+  "Audio": [],
+  "Screenshots": [],
+  "Configuration": {
+    "HighlightedWords": [],
+    "IncorrectMatches": [],
+    "HiddenMatches": []
   },
-  "parsingResult": {
-    "sentence": "捕まえよ",
-    "parserVersion": "text_analysis_0.1",
-    "parsedWords": [
+  "ParsingResult": {
+    "Sentence": "捕まえよ",
+    "ParserVersion": "text_analysis_0.1",
+    "ParsedWords": [
       {
-        "variant": "B",
-        "startIndex": 0,
-        "isDisplayed": true,
-        "parsedForm": "捕まえる",
-        "vocabId": "5157eb3e-99e5-4a97-b81b-4ed123749241"
+        "Variant": "B",
+        "StartIndex": 0,
+        "IsDisplayed": true,
+        "ParsedForm": "捕まえる",
+        "VocabId": "5157eb3e-99e5-4a97-b81b-4ed123749241"
       },
       {
-        "variant": "S",
-        "startIndex": 3,
-        "isDisplayed": true,
-        "parsedForm": "よ",
-        "vocabId": "8d071a9e-11b0-4f59-82d7-c95c096b924b"
+        "Variant": "S",
+        "StartIndex": 3,
+        "IsDisplayed": true,
+        "ParsedForm": "よ",
+        "VocabId": "8d071a9e-11b0-4f59-82d7-c95c096b924b"
       }
     ]
   },
-  "sourceName": "",
-  "sourceData": {
-    "question": "捕まえよ",
-    "answer": "",
-    "comments": "",
-    "externalId": "",
-    "audio": [],
-    "screenshots": []
+  "SourceName": "",
+  "SourceData": {
+    "Question": "捕まえよ",
+    "Answer": "",
+    "Comments": "",
+    "ExternalId": "",
+    "Audio": [],
+    "Screenshots": []
   },
-  "parsingCase": {
-    "name": "ichidan imperative",
-    "why": "Converted from SentenceAnalysisViewModelWithSelectDataTests.IchidanImperative, against vocab copied by hand, expected the breakdown to display: 捕まえる | よ.",
-    "verdictOnTheDisplayedVocab": "verified",
-    "expected": {
-      "parsedWords": [
+  "ParsingCase": {
+    "Name": "ichidan imperative",
+    "Why": "Converted from SentenceAnalysisViewModelWithSelectDataTests.IchidanImperative, against vocab copied by hand, expected the breakdown to display: 捕まえる | よ.",
+    "VerdictOnTheDisplayedVocab": "verified",
+    "Expected": {
+      "ParsedWords": [
         {
-          "variant": "B",
-          "startIndex": 0,
-          "isDisplayed": true,
-          "parsedForm": "捕まえる",
-          "vocabId": "5157eb3e-99e5-4a97-b81b-4ed123749241"
+          "Variant": "B",
+          "StartIndex": 0,
+          "IsDisplayed": true,
+          "ParsedForm": "捕まえる",
+          "VocabId": "5157eb3e-99e5-4a97-b81b-4ed123749241"
         },
         {
-          "variant": "S",
-          "startIndex": 3,
-          "isDisplayed": true,
-          "parsedForm": "よ",
-          "vocabId": "8d071a9e-11b0-4f59-82d7-c95c096b924b"
+          "Variant": "S",
+          "StartIndex": 3,
+          "IsDisplayed": true,
+          "ParsedForm": "よ",
+          "VocabId": "8d071a9e-11b0-4f59-82d7-c95c096b924b"
         }
       ],
-      "breakdowns": [
+      "Breakdowns": [
         {
-          "options": {},
-          "displayedWords": [
+          "Options": {},
+          "DisplayedWords": [
             {
-              "form": "捕まえる",
-              "startIndex": 0,
-              "variant": "B",
-              "isEmergencyDisplayed": false,
-              "vocabId": "5157eb3e-99e5-4a97-b81b-4ed123749241"
+              "Form": "捕まえる",
+              "StartIndex": 0,
+              "Variant": "B",
+              "IsEmergencyDisplayed": false,
+              "VocabId": "5157eb3e-99e5-4a97-b81b-4ed123749241"
             },
             {
-              "form": "よ",
-              "startIndex": 3,
-              "variant": "S",
-              "isEmergencyDisplayed": false,
-              "vocabId": "8d071a9e-11b0-4f59-82d7-c95c096b924b"
+              "Form": "よ",
+              "StartIndex": 3,
+              "Variant": "S",
+              "IsEmergencyDisplayed": false,
+              "VocabId": "8d071a9e-11b0-4f59-82d7-c95c096b924b"
             }
           ]
         }
       ]
     }
   },
-  "id": "58f09d80-064b-4583-8263-d84b0732cfc6",
-  "tags": []
+  "Id": "58f09d80-064b-4583-8263-d84b0732cfc6",
+  "Tags": []
 }

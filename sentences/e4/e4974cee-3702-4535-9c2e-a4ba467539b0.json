@@ -1,174 +1,174 @@
 {
-  "corpusQuestion": "",
-  "corpusAnswer": "",
-  "comments": "",
-  "reading": "",
-  "audio": [],
-  "screenshots": [],
-  "configuration": {
-    "highlightedWords": [],
-    "incorrectMatches": [
+  "CorpusQuestion": "",
+  "CorpusAnswer": "",
+  "Comments": "",
+  "Reading": "",
+  "Audio": [],
+  "Screenshots": [],
+  "Configuration": {
+    "HighlightedWords": [],
+    "IncorrectMatches": [
       {
-        "word": "いらっしゃいませ",
-        "index": -1
+        "Word": "いらっしゃいませ",
+        "Index": -1
       }
     ],
-    "hiddenMatches": []
+    "HiddenMatches": []
   },
-  "parsingResult": {
-    "sentence": "いらっしゃいません",
-    "parserVersion": "text_analysis_0.1",
-    "parsedWords": [
+  "ParsingResult": {
+    "Sentence": "いらっしゃいません",
+    "ParserVersion": "text_analysis_0.1",
+    "ParsedWords": [
       {
-        "variant": "S",
-        "startIndex": 0,
-        "isDisplayed": true,
-        "parsedForm": "いらっしゃいません",
-        "vocabId": "a5fef016-26bc-4b5b-a2ed-a4fc6ce7d086"
+        "Variant": "S",
+        "StartIndex": 0,
+        "IsDisplayed": true,
+        "ParsedForm": "いらっしゃいません",
+        "VocabId": "a5fef016-26bc-4b5b-a2ed-a4fc6ce7d086"
       },
       {
-        "variant": "B",
-        "startIndex": 0,
-        "isDisplayed": false,
-        "parsedForm": "いらっしゃいます",
-        "vocabId": "0ef19ded-668c-4fff-bc66-1ddce419de31"
+        "Variant": "B",
+        "StartIndex": 0,
+        "IsDisplayed": false,
+        "ParsedForm": "いらっしゃいます",
+        "VocabId": "0ef19ded-668c-4fff-bc66-1ddce419de31"
       },
       {
-        "variant": "B",
-        "startIndex": 0,
-        "isDisplayed": false,
-        "parsedForm": "いらっしゃる",
-        "vocabId": "a1ad7b91-622e-43f3-a0d9-44eb080b1694"
+        "Variant": "B",
+        "StartIndex": 0,
+        "IsDisplayed": false,
+        "ParsedForm": "いらっしゃる",
+        "VocabId": "a1ad7b91-622e-43f3-a0d9-44eb080b1694"
       },
       {
-        "variant": "S",
-        "startIndex": 6,
-        "isDisplayed": false,
-        "parsedForm": "ません",
-        "vocabId": "87a1d61e-2ec6-4d98-9b75-1ff2ca9a7bd0"
+        "Variant": "S",
+        "StartIndex": 6,
+        "IsDisplayed": false,
+        "ParsedForm": "ません",
+        "VocabId": "87a1d61e-2ec6-4d98-9b75-1ff2ca9a7bd0"
       },
       {
-        "variant": "B",
-        "startIndex": 6,
-        "isDisplayed": false,
-        "parsedForm": "ます",
-        "vocabId": "d3765dc0-d7b5-439a-81ab-84ba2f89b7b7"
+        "Variant": "B",
+        "StartIndex": 6,
+        "IsDisplayed": false,
+        "ParsedForm": "ます",
+        "VocabId": "d3765dc0-d7b5-439a-81ab-84ba2f89b7b7"
       },
       {
-        "variant": "S",
-        "startIndex": 8,
-        "isDisplayed": false,
-        "parsedForm": "ん",
-        "vocabId": "cc6433c2-80a1-498d-8f0d-9da2a46c2885"
+        "Variant": "S",
+        "StartIndex": 8,
+        "IsDisplayed": false,
+        "ParsedForm": "ん",
+        "VocabId": "cc6433c2-80a1-498d-8f0d-9da2a46c2885"
       }
     ]
   },
-  "sourceName": "",
-  "sourceData": {
-    "question": "いらっしゃいません",
-    "answer": "",
-    "comments": "",
-    "externalId": "",
-    "audio": [],
-    "screenshots": []
+  "SourceName": "",
+  "SourceData": {
+    "Question": "いらっしゃいません",
+    "Answer": "",
+    "Comments": "",
+    "ExternalId": "",
+    "Audio": [],
+    "Screenshots": []
   },
-  "parsingCase": {
-    "name": "incorrect exclusions - incorrect matches",
-    "why": "Converted from SentenceAnalysisViewModelWithSelectDataTests.IncorrectExclusions, against vocab copied by hand, with いらっしゃいませ marked as incorrect matches, expected the breakdown to display: いらっしゃいます | ん.",
-    "verdictOnTheDisplayedVocab": "verified",
-    "expected": {
-      "parsedWords": [
+  "ParsingCase": {
+    "Name": "incorrect exclusions - incorrect matches",
+    "Why": "Converted from SentenceAnalysisViewModelWithSelectDataTests.IncorrectExclusions, against vocab copied by hand, with いらっしゃいませ marked as incorrect matches, expected the breakdown to display: いらっしゃいます | ん.",
+    "VerdictOnTheDisplayedVocab": "verified",
+    "Expected": {
+      "ParsedWords": [
         {
-          "variant": "S",
-          "startIndex": 0,
-          "isDisplayed": true,
-          "parsedForm": "いらっしゃいません",
-          "vocabId": "a5fef016-26bc-4b5b-a2ed-a4fc6ce7d086"
+          "Variant": "S",
+          "StartIndex": 0,
+          "IsDisplayed": true,
+          "ParsedForm": "いらっしゃいません",
+          "VocabId": "a5fef016-26bc-4b5b-a2ed-a4fc6ce7d086"
         },
         {
-          "variant": "B",
-          "startIndex": 0,
-          "isDisplayed": false,
-          "parsedForm": "いらっしゃいます",
-          "vocabId": "0ef19ded-668c-4fff-bc66-1ddce419de31"
+          "Variant": "B",
+          "StartIndex": 0,
+          "IsDisplayed": false,
+          "ParsedForm": "いらっしゃいます",
+          "VocabId": "0ef19ded-668c-4fff-bc66-1ddce419de31"
         },
         {
-          "variant": "B",
-          "startIndex": 0,
-          "isDisplayed": false,
-          "parsedForm": "いらっしゃる",
-          "vocabId": "a1ad7b91-622e-43f3-a0d9-44eb080b1694"
+          "Variant": "B",
+          "StartIndex": 0,
+          "IsDisplayed": false,
+          "ParsedForm": "いらっしゃる",
+          "VocabId": "a1ad7b91-622e-43f3-a0d9-44eb080b1694"
         },
         {
-          "variant": "S",
-          "startIndex": 6,
-          "isDisplayed": false,
-          "parsedForm": "ません",
-          "vocabId": "87a1d61e-2ec6-4d98-9b75-1ff2ca9a7bd0"
+          "Variant": "S",
+          "StartIndex": 6,
+          "IsDisplayed": false,
+          "ParsedForm": "ません",
+          "VocabId": "87a1d61e-2ec6-4d98-9b75-1ff2ca9a7bd0"
         },
         {
-          "variant": "B",
-          "startIndex": 6,
-          "isDisplayed": false,
-          "parsedForm": "ます",
-          "vocabId": "d3765dc0-d7b5-439a-81ab-84ba2f89b7b7"
+          "Variant": "B",
+          "StartIndex": 6,
+          "IsDisplayed": false,
+          "ParsedForm": "ます",
+          "VocabId": "d3765dc0-d7b5-439a-81ab-84ba2f89b7b7"
         },
         {
-          "variant": "S",
-          "startIndex": 8,
-          "isDisplayed": false,
-          "parsedForm": "ん",
-          "vocabId": "cc6433c2-80a1-498d-8f0d-9da2a46c2885"
+          "Variant": "S",
+          "StartIndex": 8,
+          "IsDisplayed": false,
+          "ParsedForm": "ん",
+          "VocabId": "cc6433c2-80a1-498d-8f0d-9da2a46c2885"
         }
       ],
-      "breakdowns": [
+      "Breakdowns": [
         {
-          "options": {
+          "Options": {
             "hideAllCompounds": false
           },
-          "displayedWords": [
+          "DisplayedWords": [
             {
-              "form": "いらっしゃいません",
-              "startIndex": 0,
-              "variant": "S",
-              "isEmergencyDisplayed": false,
-              "vocabId": "a5fef016-26bc-4b5b-a2ed-a4fc6ce7d086"
+              "Form": "いらっしゃいません",
+              "StartIndex": 0,
+              "Variant": "S",
+              "IsEmergencyDisplayed": false,
+              "VocabId": "a5fef016-26bc-4b5b-a2ed-a4fc6ce7d086"
             }
           ]
         },
         {
-          "options": {
+          "Options": {
             "hideAllCompounds": true
           },
-          "displayedWords": [
+          "DisplayedWords": [
             {
-              "form": "いらっしゃる",
-              "startIndex": 0,
-              "variant": "B",
-              "isEmergencyDisplayed": false,
-              "vocabId": "a1ad7b91-622e-43f3-a0d9-44eb080b1694"
+              "Form": "いらっしゃる",
+              "StartIndex": 0,
+              "Variant": "B",
+              "IsEmergencyDisplayed": false,
+              "VocabId": "a1ad7b91-622e-43f3-a0d9-44eb080b1694"
             },
             {
-              "form": "ます",
-              "startIndex": 6,
-              "variant": "B",
-              "isEmergencyDisplayed": false,
-              "vocabId": "d3765dc0-d7b5-439a-81ab-84ba2f89b7b7"
+              "Form": "ます",
+              "StartIndex": 6,
+              "Variant": "B",
+              "IsEmergencyDisplayed": false,
+              "VocabId": "d3765dc0-d7b5-439a-81ab-84ba2f89b7b7"
             },
             {
-              "form": "ん",
-              "startIndex": 8,
-              "variant": "S",
-              "isEmergencyDisplayed": false,
-              "vocabId": "cc6433c2-80a1-498d-8f0d-9da2a46c2885"
+              "Form": "ん",
+              "StartIndex": 8,
+              "Variant": "S",
+              "IsEmergencyDisplayed": false,
+              "VocabId": "cc6433c2-80a1-498d-8f0d-9da2a46c2885"
             }
           ]
         }
       ]
     }
   },
-  "id": "e4974cee-3702-4535-9c2e-a4ba467539b0",
-  "tags": [
+  "Id": "e4974cee-3702-4535-9c2e-a4ba467539b0",
+  "Tags": [
     "-::sentence::uses::incorrect-matches"
   ]
 }

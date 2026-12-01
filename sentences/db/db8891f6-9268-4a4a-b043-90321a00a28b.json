@@ -1,118 +1,118 @@
 {
-  "corpusQuestion": "",
-  "corpusAnswer": "",
-  "comments": "",
-  "reading": "",
-  "audio": [],
-  "screenshots": [],
-  "configuration": {
-    "highlightedWords": [],
-    "incorrectMatches": [],
-    "hiddenMatches": []
+  "CorpusQuestion": "",
+  "CorpusAnswer": "",
+  "Comments": "",
+  "Reading": "",
+  "Audio": [],
+  "Screenshots": [],
+  "Configuration": {
+    "HighlightedWords": [],
+    "IncorrectMatches": [],
+    "HiddenMatches": []
   },
-  "parsingResult": {
-    "sentence": "しろ",
-    "parserVersion": "text_analysis_0.1",
-    "parsedWords": [
+  "ParsingResult": {
+    "Sentence": "しろ",
+    "ParserVersion": "text_analysis_0.1",
+    "ParsedWords": [
       {
-        "variant": "S",
-        "startIndex": 0,
-        "isDisplayed": true,
-        "parsedForm": "しろ",
-        "vocabId": "870193f8-24ff-475f-ac5a-c9e54cc60e05"
+        "Variant": "S",
+        "StartIndex": 0,
+        "IsDisplayed": true,
+        "ParsedForm": "しろ",
+        "VocabId": "870193f8-24ff-475f-ac5a-c9e54cc60e05"
       },
       {
-        "variant": "B",
-        "startIndex": 0,
-        "isDisplayed": false,
-        "parsedForm": "する",
-        "vocabId": "2ae61cd0-5be8-4599-b48d-a78f97423ddb"
+        "Variant": "B",
+        "StartIndex": 0,
+        "IsDisplayed": false,
+        "ParsedForm": "する",
+        "VocabId": "2ae61cd0-5be8-4599-b48d-a78f97423ddb"
       },
       {
-        "variant": "S",
-        "startIndex": 1,
-        "isDisplayed": false,
-        "parsedForm": "ろ",
-        "vocabId": "658dbc04-6846-4257-9bbc-d830c98a267a"
+        "Variant": "S",
+        "StartIndex": 1,
+        "IsDisplayed": false,
+        "ParsedForm": "ろ",
+        "VocabId": "658dbc04-6846-4257-9bbc-d830c98a267a"
       }
     ]
   },
-  "sourceName": "",
-  "sourceData": {
-    "question": "しろ",
-    "answer": "",
-    "comments": "",
-    "externalId": "",
-    "audio": [],
-    "screenshots": []
+  "SourceName": "",
+  "SourceData": {
+    "Question": "しろ",
+    "Answer": "",
+    "Comments": "",
+    "ExternalId": "",
+    "Audio": [],
+    "Screenshots": []
   },
-  "parsingCase": {
-    "name": "yield to surface",
-    "why": "Converted from SentenceAnalysisViewModelWithSelectDataTests.YieldToSurface, against vocab copied by hand, expected the breakdown to display: しろ.",
-    "verdictOnTheDisplayedVocab": "verified",
-    "expected": {
-      "parsedWords": [
+  "ParsingCase": {
+    "Name": "yield to surface",
+    "Why": "Converted from SentenceAnalysisViewModelWithSelectDataTests.YieldToSurface, against vocab copied by hand, expected the breakdown to display: しろ.",
+    "VerdictOnTheDisplayedVocab": "verified",
+    "Expected": {
+      "ParsedWords": [
         {
-          "variant": "S",
-          "startIndex": 0,
-          "isDisplayed": true,
-          "parsedForm": "しろ",
-          "vocabId": "870193f8-24ff-475f-ac5a-c9e54cc60e05"
+          "Variant": "S",
+          "StartIndex": 0,
+          "IsDisplayed": true,
+          "ParsedForm": "しろ",
+          "VocabId": "870193f8-24ff-475f-ac5a-c9e54cc60e05"
         },
         {
-          "variant": "B",
-          "startIndex": 0,
-          "isDisplayed": false,
-          "parsedForm": "する",
-          "vocabId": "2ae61cd0-5be8-4599-b48d-a78f97423ddb"
+          "Variant": "B",
+          "StartIndex": 0,
+          "IsDisplayed": false,
+          "ParsedForm": "する",
+          "VocabId": "2ae61cd0-5be8-4599-b48d-a78f97423ddb"
         },
         {
-          "variant": "S",
-          "startIndex": 1,
-          "isDisplayed": false,
-          "parsedForm": "ろ",
-          "vocabId": "658dbc04-6846-4257-9bbc-d830c98a267a"
+          "Variant": "S",
+          "StartIndex": 1,
+          "IsDisplayed": false,
+          "ParsedForm": "ろ",
+          "VocabId": "658dbc04-6846-4257-9bbc-d830c98a267a"
         }
       ],
-      "breakdowns": [
+      "Breakdowns": [
         {
-          "options": {
+          "Options": {
             "hideAllCompounds": false
           },
-          "displayedWords": [
+          "DisplayedWords": [
             {
-              "form": "しろ",
-              "startIndex": 0,
-              "variant": "S",
-              "isEmergencyDisplayed": false,
-              "vocabId": "870193f8-24ff-475f-ac5a-c9e54cc60e05"
+              "Form": "しろ",
+              "StartIndex": 0,
+              "Variant": "S",
+              "IsEmergencyDisplayed": false,
+              "VocabId": "870193f8-24ff-475f-ac5a-c9e54cc60e05"
             }
           ]
         },
         {
-          "options": {
+          "Options": {
             "hideAllCompounds": true
           },
-          "displayedWords": [
+          "DisplayedWords": [
             {
-              "form": "する",
-              "startIndex": 0,
-              "variant": "B",
-              "isEmergencyDisplayed": false,
-              "vocabId": "2ae61cd0-5be8-4599-b48d-a78f97423ddb"
+              "Form": "する",
+              "StartIndex": 0,
+              "Variant": "B",
+              "IsEmergencyDisplayed": false,
+              "VocabId": "2ae61cd0-5be8-4599-b48d-a78f97423ddb"
             },
             {
-              "form": "ろ",
-              "startIndex": 1,
-              "variant": "S",
-              "isEmergencyDisplayed": false,
-              "vocabId": "658dbc04-6846-4257-9bbc-d830c98a267a"
+              "Form": "ろ",
+              "StartIndex": 1,
+              "Variant": "S",
+              "IsEmergencyDisplayed": false,
+              "VocabId": "658dbc04-6846-4257-9bbc-d830c98a267a"
             }
           ]
         }
       ]
     }
   },
-  "id": "db8891f6-9268-4a4a-b043-90321a00a28b",
-  "tags": []
+  "Id": "db8891f6-9268-4a4a-b043-90321a00a28b",
+  "Tags": []
 }

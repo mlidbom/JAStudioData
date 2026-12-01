@@ -1,226 +1,226 @@
 {
-  "corpusQuestion": "",
-  "corpusAnswer": "",
-  "comments": "",
-  "reading": "また 寒[さむ]くなるな~",
-  "audio": [],
-  "screenshots": [],
-  "configuration": {
-    "highlightedWords": [],
-    "incorrectMatches": [],
-    "hiddenMatches": []
+  "CorpusQuestion": "",
+  "CorpusAnswer": "",
+  "Comments": "",
+  "Reading": "また 寒[さむ]くなるな~",
+  "Audio": [],
+  "Screenshots": [],
+  "Configuration": {
+    "HighlightedWords": [],
+    "IncorrectMatches": [],
+    "HiddenMatches": []
   },
-  "parsingResult": {
-    "sentence": "また寒くなるな",
-    "parserVersion": "text_analysis_0.1",
-    "parsedWords": [
+  "ParsingResult": {
+    "Sentence": "また寒くなるな",
+    "ParserVersion": "text_analysis_0.1",
+    "ParsedWords": [
       {
-        "variant": "S",
-        "startIndex": 0,
-        "isDisplayed": true,
-        "parsedForm": "また",
-        "vocabId": "5c9495ac-3f87-4bb1-878d-67536a95a83d"
+        "Variant": "S",
+        "StartIndex": 0,
+        "IsDisplayed": true,
+        "ParsedForm": "また",
+        "VocabId": "5c9495ac-3f87-4bb1-878d-67536a95a83d"
       },
       {
-        "variant": "B",
-        "startIndex": 2,
-        "isDisplayed": true,
-        "parsedForm": "寒い",
-        "vocabId": "9dd3fab9-e649-4377-ad02-882e90f3cd22"
+        "Variant": "B",
+        "StartIndex": 2,
+        "IsDisplayed": true,
+        "ParsedForm": "寒い",
+        "VocabId": "9dd3fab9-e649-4377-ad02-882e90f3cd22"
       },
       {
-        "variant": "S",
-        "startIndex": 4,
-        "isDisplayed": true,
-        "parsedForm": "なる",
-        "vocabId": "9b45c525-8634-48f9-9a05-7b7c37a828c4"
+        "Variant": "S",
+        "StartIndex": 4,
+        "IsDisplayed": true,
+        "ParsedForm": "なる",
+        "VocabId": "9b45c525-8634-48f9-9a05-7b7c37a828c4"
       },
       {
-        "variant": "B",
-        "startIndex": 4,
-        "isDisplayed": false,
-        "parsedForm": "なる",
-        "vocabId": "9b45c525-8634-48f9-9a05-7b7c37a828c4"
+        "Variant": "B",
+        "StartIndex": 4,
+        "IsDisplayed": false,
+        "ParsedForm": "なる",
+        "VocabId": "9b45c525-8634-48f9-9a05-7b7c37a828c4"
       },
       {
-        "variant": "S",
-        "startIndex": 5,
-        "isDisplayed": true,
-        "parsedForm": "うな",
-        "vocabId": "8b1cf138-5f36-43f1-9404-2e5a358f7bd8"
+        "Variant": "S",
+        "StartIndex": 5,
+        "IsDisplayed": true,
+        "ParsedForm": "うな",
+        "VocabId": "8b1cf138-5f36-43f1-9404-2e5a358f7bd8"
       },
       {
-        "variant": "B",
-        "startIndex": 5,
-        "isDisplayed": false,
-        "parsedForm": "う",
-        "vocabId": "dcca0586-d8a4-4281-9f5f-a50f58a75fb2"
+        "Variant": "B",
+        "StartIndex": 5,
+        "IsDisplayed": false,
+        "ParsedForm": "う",
+        "VocabId": "dcca0586-d8a4-4281-9f5f-a50f58a75fb2"
       },
       {
-        "variant": "S",
-        "startIndex": 6,
-        "isDisplayed": false,
-        "parsedForm": "な",
-        "vocabId": "a47ececb-300f-4763-a687-6a99463a8d8d"
+        "Variant": "S",
+        "StartIndex": 6,
+        "IsDisplayed": false,
+        "ParsedForm": "な",
+        "VocabId": "a47ececb-300f-4763-a687-6a99463a8d8d"
       }
     ]
   },
-  "sourceName": "",
-  "sourceData": {
-    "question": "また寒くなるな",
-    "answer": "It's gonna get colder again...",
-    "comments": "",
-    "externalId": "A_Girls'_Last_Tour_S01_E08_1663",
-    "audio": [
+  "SourceName": "",
+  "SourceData": {
+    "Question": "また寒くなるな",
+    "Answer": "It's gonna get colder again...",
+    "Comments": "",
+    "ExternalId": "A_Girls'_Last_Tour_S01_E08_1663",
+    "Audio": [
       {
-        "fileName": "A_Girls'_Last_Tour_S01_08_0.08.09.822-0.08.12.408.mp3"
+        "FileName": "A_Girls'_Last_Tour_S01_08_0.08.09.822-0.08.12.408.mp3"
       }
     ],
-    "screenshots": [
+    "Screenshots": [
       {
-        "fileName": "A_Girls'_Last_Tour_S01_08_0.08.11.115.jpg"
+        "FileName": "A_Girls'_Last_Tour_S01_08_0.08.11.115.jpg"
       }
     ]
   },
-  "parsingCase": {
-    "name": "misc stuff",
-    "why": "Converted from SentenceAnalysisViewModelWithSelectDataTests.MiscStuff, against vocab copied by hand, expected the breakdown to display: また | 寒い | くなる | う | な:dict.",
-    "verdictOnTheDisplayedVocab": "verified",
-    "expected": {
-      "parsedWords": [
+  "ParsingCase": {
+    "Name": "misc stuff",
+    "Why": "Converted from SentenceAnalysisViewModelWithSelectDataTests.MiscStuff, against vocab copied by hand, expected the breakdown to display: また | 寒い | くなる | う | な:dict.",
+    "VerdictOnTheDisplayedVocab": "verified",
+    "Expected": {
+      "ParsedWords": [
         {
-          "variant": "S",
-          "startIndex": 0,
-          "isDisplayed": true,
-          "parsedForm": "また",
-          "vocabId": "5c9495ac-3f87-4bb1-878d-67536a95a83d"
+          "Variant": "S",
+          "StartIndex": 0,
+          "IsDisplayed": true,
+          "ParsedForm": "また",
+          "VocabId": "5c9495ac-3f87-4bb1-878d-67536a95a83d"
         },
         {
-          "variant": "B",
-          "startIndex": 2,
-          "isDisplayed": true,
-          "parsedForm": "寒い",
-          "vocabId": "9dd3fab9-e649-4377-ad02-882e90f3cd22"
+          "Variant": "B",
+          "StartIndex": 2,
+          "IsDisplayed": true,
+          "ParsedForm": "寒い",
+          "VocabId": "9dd3fab9-e649-4377-ad02-882e90f3cd22"
         },
         {
-          "variant": "S",
-          "startIndex": 4,
-          "isDisplayed": true,
-          "parsedForm": "なる",
-          "vocabId": "9b45c525-8634-48f9-9a05-7b7c37a828c4"
+          "Variant": "S",
+          "StartIndex": 4,
+          "IsDisplayed": true,
+          "ParsedForm": "なる",
+          "VocabId": "9b45c525-8634-48f9-9a05-7b7c37a828c4"
         },
         {
-          "variant": "B",
-          "startIndex": 4,
-          "isDisplayed": false,
-          "parsedForm": "なる",
-          "vocabId": "9b45c525-8634-48f9-9a05-7b7c37a828c4"
+          "Variant": "B",
+          "StartIndex": 4,
+          "IsDisplayed": false,
+          "ParsedForm": "なる",
+          "VocabId": "9b45c525-8634-48f9-9a05-7b7c37a828c4"
         },
         {
-          "variant": "S",
-          "startIndex": 5,
-          "isDisplayed": true,
-          "parsedForm": "うな",
-          "vocabId": "8b1cf138-5f36-43f1-9404-2e5a358f7bd8"
+          "Variant": "S",
+          "StartIndex": 5,
+          "IsDisplayed": true,
+          "ParsedForm": "うな",
+          "VocabId": "8b1cf138-5f36-43f1-9404-2e5a358f7bd8"
         },
         {
-          "variant": "B",
-          "startIndex": 5,
-          "isDisplayed": false,
-          "parsedForm": "う",
-          "vocabId": "dcca0586-d8a4-4281-9f5f-a50f58a75fb2"
+          "Variant": "B",
+          "StartIndex": 5,
+          "IsDisplayed": false,
+          "ParsedForm": "う",
+          "VocabId": "dcca0586-d8a4-4281-9f5f-a50f58a75fb2"
         },
         {
-          "variant": "S",
-          "startIndex": 6,
-          "isDisplayed": false,
-          "parsedForm": "な",
-          "vocabId": "a47ececb-300f-4763-a687-6a99463a8d8d"
+          "Variant": "S",
+          "StartIndex": 6,
+          "IsDisplayed": false,
+          "ParsedForm": "な",
+          "VocabId": "a47ececb-300f-4763-a687-6a99463a8d8d"
         }
       ],
-      "breakdowns": [
+      "Breakdowns": [
         {
-          "options": {
+          "Options": {
             "hideAllCompounds": false
           },
-          "displayedWords": [
+          "DisplayedWords": [
             {
-              "form": "また",
-              "startIndex": 0,
-              "variant": "S",
-              "isEmergencyDisplayed": false,
-              "vocabId": "5c9495ac-3f87-4bb1-878d-67536a95a83d"
+              "Form": "また",
+              "StartIndex": 0,
+              "Variant": "S",
+              "IsEmergencyDisplayed": false,
+              "VocabId": "5c9495ac-3f87-4bb1-878d-67536a95a83d"
             },
             {
-              "form": "寒い",
-              "startIndex": 2,
-              "variant": "B",
-              "isEmergencyDisplayed": false,
-              "vocabId": "9dd3fab9-e649-4377-ad02-882e90f3cd22"
+              "Form": "寒い",
+              "StartIndex": 2,
+              "Variant": "B",
+              "IsEmergencyDisplayed": false,
+              "VocabId": "9dd3fab9-e649-4377-ad02-882e90f3cd22"
             },
             {
-              "form": "なる",
-              "startIndex": 4,
-              "variant": "S",
-              "isEmergencyDisplayed": false,
-              "vocabId": "9b45c525-8634-48f9-9a05-7b7c37a828c4"
+              "Form": "なる",
+              "StartIndex": 4,
+              "Variant": "S",
+              "IsEmergencyDisplayed": false,
+              "VocabId": "9b45c525-8634-48f9-9a05-7b7c37a828c4"
             },
             {
-              "form": "うな",
-              "startIndex": 5,
-              "variant": "S",
-              "isEmergencyDisplayed": false,
-              "vocabId": "8b1cf138-5f36-43f1-9404-2e5a358f7bd8"
+              "Form": "うな",
+              "StartIndex": 5,
+              "Variant": "S",
+              "IsEmergencyDisplayed": false,
+              "VocabId": "8b1cf138-5f36-43f1-9404-2e5a358f7bd8"
             }
           ]
         },
         {
-          "options": {
+          "Options": {
             "hideAllCompounds": true
           },
-          "displayedWords": [
+          "DisplayedWords": [
             {
-              "form": "また",
-              "startIndex": 0,
-              "variant": "S",
-              "isEmergencyDisplayed": false,
-              "vocabId": "5c9495ac-3f87-4bb1-878d-67536a95a83d"
+              "Form": "また",
+              "StartIndex": 0,
+              "Variant": "S",
+              "IsEmergencyDisplayed": false,
+              "VocabId": "5c9495ac-3f87-4bb1-878d-67536a95a83d"
             },
             {
-              "form": "寒い",
-              "startIndex": 2,
-              "variant": "B",
-              "isEmergencyDisplayed": false,
-              "vocabId": "9dd3fab9-e649-4377-ad02-882e90f3cd22"
+              "Form": "寒い",
+              "StartIndex": 2,
+              "Variant": "B",
+              "IsEmergencyDisplayed": false,
+              "VocabId": "9dd3fab9-e649-4377-ad02-882e90f3cd22"
             },
             {
-              "form": "なる",
-              "startIndex": 4,
-              "variant": "S",
-              "isEmergencyDisplayed": false,
-              "vocabId": "9b45c525-8634-48f9-9a05-7b7c37a828c4"
+              "Form": "なる",
+              "StartIndex": 4,
+              "Variant": "S",
+              "IsEmergencyDisplayed": false,
+              "VocabId": "9b45c525-8634-48f9-9a05-7b7c37a828c4"
             },
             {
-              "form": "う",
-              "startIndex": 5,
-              "variant": "B",
-              "isEmergencyDisplayed": false,
-              "vocabId": "dcca0586-d8a4-4281-9f5f-a50f58a75fb2"
+              "Form": "う",
+              "StartIndex": 5,
+              "Variant": "B",
+              "IsEmergencyDisplayed": false,
+              "VocabId": "dcca0586-d8a4-4281-9f5f-a50f58a75fb2"
             },
             {
-              "form": "な",
-              "startIndex": 6,
-              "variant": "S",
-              "isEmergencyDisplayed": false,
-              "vocabId": "a47ececb-300f-4763-a687-6a99463a8d8d"
+              "Form": "な",
+              "StartIndex": 6,
+              "Variant": "S",
+              "IsEmergencyDisplayed": false,
+              "VocabId": "a47ececb-300f-4763-a687-6a99463a8d8d"
             }
           ]
         }
       ]
     }
   },
-  "id": "0bab1ac8-3114-4648-9f72-36a894c4cacc",
-  "tags": [
+  "Id": "0bab1ac8-3114-4648-9f72-36a894c4cacc",
+  "Tags": [
     "source::anime::girls-last-tour::08"
   ]
 }

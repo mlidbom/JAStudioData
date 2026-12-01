@@ -1,88 +1,88 @@
 {
-  "corpusQuestion": "",
-  "corpusAnswer": "",
-  "comments": "",
-  "reading": "",
-  "audio": [],
-  "screenshots": [],
-  "configuration": {
-    "highlightedWords": [],
-    "incorrectMatches": [],
-    "hiddenMatches": []
+  "CorpusQuestion": "",
+  "CorpusAnswer": "",
+  "Comments": "",
+  "Reading": "",
+  "Audio": [],
+  "Screenshots": [],
+  "Configuration": {
+    "HighlightedWords": [],
+    "IncorrectMatches": [],
+    "HiddenMatches": []
   },
-  "parsingResult": {
-    "sentence": "沈んで",
-    "parserVersion": "text_analysis_0.1",
-    "parsedWords": [
+  "ParsingResult": {
+    "Sentence": "沈んで",
+    "ParserVersion": "text_analysis_0.1",
+    "ParsedWords": [
       {
-        "variant": "B",
-        "startIndex": 0,
-        "isDisplayed": true,
-        "parsedForm": "沈む",
-        "vocabId": "3be74102-6f92-4116-b724-c844c5da801a"
+        "Variant": "B",
+        "StartIndex": 0,
+        "IsDisplayed": true,
+        "ParsedForm": "沈む",
+        "VocabId": "3be74102-6f92-4116-b724-c844c5da801a"
       },
       {
-        "variant": "S",
-        "startIndex": 1,
-        "isDisplayed": true,
-        "parsedForm": "んで",
-        "vocabId": "4a33fc3b-50b9-47c7-8d6a-7d6296652719"
+        "Variant": "S",
+        "StartIndex": 1,
+        "IsDisplayed": true,
+        "ParsedForm": "んで",
+        "VocabId": "4a33fc3b-50b9-47c7-8d6a-7d6296652719"
       }
     ]
   },
-  "sourceName": "",
-  "sourceData": {
-    "question": "沈んで",
-    "answer": "",
-    "comments": "",
-    "externalId": "",
-    "audio": [],
-    "screenshots": []
+  "SourceName": "",
+  "SourceData": {
+    "Question": "沈んで",
+    "Answer": "",
+    "Comments": "",
+    "ExternalId": "",
+    "Audio": [],
+    "Screenshots": []
   },
-  "parsingCase": {
-    "name": "misc stuff",
-    "why": "Converted from SentenceAnalysisViewModelWithSelectDataTests.MiscStuff, against vocab copied by hand, expected the breakdown to display: 沈む | んで.",
-    "verdictOnTheDisplayedVocab": "verified",
-    "expected": {
-      "parsedWords": [
+  "ParsingCase": {
+    "Name": "misc stuff",
+    "Why": "Converted from SentenceAnalysisViewModelWithSelectDataTests.MiscStuff, against vocab copied by hand, expected the breakdown to display: 沈む | んで.",
+    "VerdictOnTheDisplayedVocab": "verified",
+    "Expected": {
+      "ParsedWords": [
         {
-          "variant": "B",
-          "startIndex": 0,
-          "isDisplayed": true,
-          "parsedForm": "沈む",
-          "vocabId": "3be74102-6f92-4116-b724-c844c5da801a"
+          "Variant": "B",
+          "StartIndex": 0,
+          "IsDisplayed": true,
+          "ParsedForm": "沈む",
+          "VocabId": "3be74102-6f92-4116-b724-c844c5da801a"
         },
         {
-          "variant": "S",
-          "startIndex": 1,
-          "isDisplayed": true,
-          "parsedForm": "んで",
-          "vocabId": "4a33fc3b-50b9-47c7-8d6a-7d6296652719"
+          "Variant": "S",
+          "StartIndex": 1,
+          "IsDisplayed": true,
+          "ParsedForm": "んで",
+          "VocabId": "4a33fc3b-50b9-47c7-8d6a-7d6296652719"
         }
       ],
-      "breakdowns": [
+      "Breakdowns": [
         {
-          "options": {},
-          "displayedWords": [
+          "Options": {},
+          "DisplayedWords": [
             {
-              "form": "沈む",
-              "startIndex": 0,
-              "variant": "B",
-              "isEmergencyDisplayed": false,
-              "vocabId": "3be74102-6f92-4116-b724-c844c5da801a"
+              "Form": "沈む",
+              "StartIndex": 0,
+              "Variant": "B",
+              "IsEmergencyDisplayed": false,
+              "VocabId": "3be74102-6f92-4116-b724-c844c5da801a"
             },
             {
-              "form": "んで",
-              "startIndex": 1,
-              "variant": "S",
-              "isEmergencyDisplayed": false,
-              "vocabId": "4a33fc3b-50b9-47c7-8d6a-7d6296652719"
+              "Form": "んで",
+              "StartIndex": 1,
+              "Variant": "S",
+              "IsEmergencyDisplayed": false,
+              "VocabId": "4a33fc3b-50b9-47c7-8d6a-7d6296652719"
             }
           ]
         }
       ]
     }
   },
-  "id": "4a7e54bb-c0c7-4469-bf5a-f97fd7ac9fcf",
-  "tags": []
+  "Id": "4a7e54bb-c0c7-4469-bf5a-f97fd7ac9fcf",
+  "Tags": []
 }

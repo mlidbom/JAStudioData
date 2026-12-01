@@ -1,105 +1,105 @@
 {
-  "corpusQuestion": "",
-  "corpusAnswer": "",
-  "comments": "",
-  "reading": "",
-  "audio": [
+  "CorpusQuestion": "",
+  "CorpusAnswer": "",
+  "Comments": "",
+  "Reading": "",
+  "Audio": [
     {
-      "fileName": "hypertts-dd22407ef2a70c2a0b599ebe9568cf21f08a861eab93a9d077af1a1f.mp3",
-      "isOurs": true,
-      "isTextToSpeech": true,
-      "textToSpeechVoice": "Azure ja-JP-MayuNeural",
-      "voiceGender": "female"
+      "FileName": "hypertts-dd22407ef2a70c2a0b599ebe9568cf21f08a861eab93a9d077af1a1f.mp3",
+      "IsOurs": true,
+      "IsTextToSpeech": true,
+      "TextToSpeechVoice": "Azure ja-JP-MayuNeural",
+      "VoiceGender": "female"
     }
   ],
-  "screenshots": [],
-  "configuration": {
-    "highlightedWords": [
+  "Screenshots": [],
+  "Configuration": {
+    "HighlightedWords": [
       "緯度"
     ],
-    "incorrectMatches": [],
-    "hiddenMatches": []
+    "IncorrectMatches": [],
+    "HiddenMatches": []
   },
-  "parsingResult": {
-    "sentence": "GPSで経度や緯度が検索できます。",
-    "parserVersion": "text_analysis_0.1",
-    "parsedWords": [
+  "ParsingResult": {
+    "Sentence": "GPSで経度や緯度が検索できます。",
+    "ParserVersion": "text_analysis_0.1",
+    "ParsedWords": [
       {
-        "variant": "S",
-        "startIndex": 3,
-        "isDisplayed": true,
-        "parsedForm": "で",
-        "vocabId": "67a62904-bc8a-4b97-8ea5-69364da19acd"
+        "Variant": "S",
+        "StartIndex": 3,
+        "IsDisplayed": true,
+        "ParsedForm": "で",
+        "VocabId": "67a62904-bc8a-4b97-8ea5-69364da19acd"
       },
       {
-        "variant": "S",
-        "startIndex": 4,
-        "isDisplayed": true,
-        "parsedForm": "経度",
-        "vocabId": "78b80f21-f299-4b66-a0e3-20f79ae493b1"
+        "Variant": "S",
+        "StartIndex": 4,
+        "IsDisplayed": true,
+        "ParsedForm": "経度",
+        "VocabId": "78b80f21-f299-4b66-a0e3-20f79ae493b1"
       },
       {
-        "variant": "S",
-        "startIndex": 6,
-        "isDisplayed": true,
-        "parsedForm": "や",
-        "vocabId": "ee94cfe3-817e-423f-860c-1a07aebaab24"
+        "Variant": "S",
+        "StartIndex": 6,
+        "IsDisplayed": true,
+        "ParsedForm": "や",
+        "VocabId": "ee94cfe3-817e-423f-860c-1a07aebaab24"
       },
       {
-        "variant": "S",
-        "startIndex": 7,
-        "isDisplayed": true,
-        "parsedForm": "緯度",
-        "vocabId": "0b870a02-5ceb-474c-8d20-2e0bda7ead1a"
+        "Variant": "S",
+        "StartIndex": 7,
+        "IsDisplayed": true,
+        "ParsedForm": "緯度",
+        "VocabId": "0b870a02-5ceb-474c-8d20-2e0bda7ead1a"
       },
       {
-        "variant": "S",
-        "startIndex": 9,
-        "isDisplayed": true,
-        "parsedForm": "が",
-        "vocabId": "2abe98f2-ebd9-4aae-9562-451647960317"
+        "Variant": "S",
+        "StartIndex": 9,
+        "IsDisplayed": true,
+        "ParsedForm": "が",
+        "VocabId": "2abe98f2-ebd9-4aae-9562-451647960317"
       },
       {
-        "variant": "S",
-        "startIndex": 10,
-        "isDisplayed": true,
-        "parsedForm": "検索",
-        "vocabId": "9fc3308d-d20c-4b97-9a04-c68e19179438"
+        "Variant": "S",
+        "StartIndex": 10,
+        "IsDisplayed": true,
+        "ParsedForm": "検索",
+        "VocabId": "9fc3308d-d20c-4b97-9a04-c68e19179438"
       },
       {
-        "variant": "S",
-        "startIndex": 12,
-        "isDisplayed": true,
-        "parsedForm": "できます",
-        "vocabId": "cb51f8ee-004d-4125-96f3-7a7ee70d3415"
+        "Variant": "S",
+        "StartIndex": 12,
+        "IsDisplayed": true,
+        "ParsedForm": "できます",
+        "VocabId": "cb51f8ee-004d-4125-96f3-7a7ee70d3415"
       },
       {
-        "variant": "B",
-        "startIndex": 12,
-        "isDisplayed": false,
-        "parsedForm": "できる",
-        "vocabId": "d745bbea-2a53-461f-bd13-c2546b16db56"
+        "Variant": "B",
+        "StartIndex": 12,
+        "IsDisplayed": false,
+        "ParsedForm": "できる",
+        "VocabId": "d745bbea-2a53-461f-bd13-c2546b16db56"
       },
       {
-        "variant": "S",
-        "startIndex": 14,
-        "isDisplayed": false,
-        "parsedForm": "ます",
-        "vocabId": "d3765dc0-d7b5-439a-81ab-84ba2f89b7b7"
+        "Variant": "S",
+        "StartIndex": 14,
+        "IsDisplayed": false,
+        "ParsedForm": "ます",
+        "VocabId": "d3765dc0-d7b5-439a-81ab-84ba2f89b7b7"
       }
     ]
   },
-  "sourceName": "",
-  "sourceData": {
-    "question": "GPSで経度や緯度が検索できます。",
-    "answer": "I can look up the latitude and longitude on my GPS.",
-    "comments": "",
-    "externalId": "",
-    "audio": [],
-    "screenshots": []
+  "SourceName": "",
+  "SourceData": {
+    "Question": "GPSで経度や緯度が検索できます。",
+    "Answer": "I can look up the latitude and longitude on my GPS.",
+    "Comments": "",
+    "ExternalId": "",
+    "Audio": [],
+    "Screenshots": []
   },
-  "id": "2e46c296-814f-40fc-a8f4-3dc7d8821bd6",
-  "tags": [
+  "Id": "2e46c296-814f-40fc-a8f4-3dc7d8821bd6",
+  "Tags": [
     "source::wani::current"
   ]
 }

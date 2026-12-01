@@ -1,140 +1,140 @@
 {
-  "corpusQuestion": "",
-  "corpusAnswer": "",
-  "comments": "",
-  "reading": "また こよう な",
-  "audio": [],
-  "screenshots": [],
-  "configuration": {
-    "highlightedWords": [],
-    "incorrectMatches": [],
-    "hiddenMatches": []
+  "CorpusQuestion": "",
+  "CorpusAnswer": "",
+  "Comments": "",
+  "Reading": "また こよう な",
+  "Audio": [],
+  "Screenshots": [],
+  "Configuration": {
+    "HighlightedWords": [],
+    "IncorrectMatches": [],
+    "HiddenMatches": []
   },
-  "parsingResult": {
-    "sentence": "また来ような",
-    "parserVersion": "text_analysis_0.1",
-    "parsedWords": [
+  "ParsingResult": {
+    "Sentence": "また来ような",
+    "ParserVersion": "text_analysis_0.1",
+    "ParsedWords": [
       {
-        "variant": "S",
-        "startIndex": 0,
-        "isDisplayed": true,
-        "parsedForm": "また",
-        "vocabId": "5c9495ac-3f87-4bb1-878d-67536a95a83d"
+        "Variant": "S",
+        "StartIndex": 0,
+        "IsDisplayed": true,
+        "ParsedForm": "また",
+        "VocabId": "5c9495ac-3f87-4bb1-878d-67536a95a83d"
       },
       {
-        "variant": "B",
-        "startIndex": 2,
-        "isDisplayed": true,
-        "parsedForm": "来る",
-        "vocabId": "3cb7e3ef-aadf-447d-872b-d0ef86f44c25"
+        "Variant": "B",
+        "StartIndex": 2,
+        "IsDisplayed": true,
+        "ParsedForm": "来る",
+        "VocabId": "3cb7e3ef-aadf-447d-872b-d0ef86f44c25"
       },
       {
-        "variant": "S",
-        "startIndex": 3,
-        "isDisplayed": true,
-        "parsedForm": "おう",
-        "vocabId": "42cbfd74-ecd1-40b4-a265-0495417db3f0"
+        "Variant": "S",
+        "StartIndex": 3,
+        "IsDisplayed": true,
+        "ParsedForm": "おう",
+        "VocabId": "42cbfd74-ecd1-40b4-a265-0495417db3f0"
       },
       {
-        "variant": "S",
-        "startIndex": 5,
-        "isDisplayed": true,
-        "parsedForm": "な",
-        "vocabId": "89b0d902-b2dd-4f1f-a0dc-4f6565616c64"
+        "Variant": "S",
+        "StartIndex": 5,
+        "IsDisplayed": true,
+        "ParsedForm": "な",
+        "VocabId": "89b0d902-b2dd-4f1f-a0dc-4f6565616c64"
       }
     ]
   },
-  "sourceName": "Barakamon (JP Eng)",
-  "sourceData": {
-    "question": "また来ような",
-    "answer": "Let's come again.",
-    "comments": "",
-    "externalId": "1600434200000",
-    "audio": [
+  "SourceName": "Barakamon (JP Eng)",
+  "SourceData": {
+    "Question": "また来ような",
+    "Answer": "Let's come again.",
+    "Comments": "",
+    "ExternalId": "1600434200000",
+    "Audio": [
       {
-        "fileName": "1600434200000.mp3"
+        "FileName": "1600434200000.mp3"
       }
     ],
-    "screenshots": [
+    "Screenshots": [
       {
-        "fileName": "1600434200000.jpg"
+        "FileName": "1600434200000.jpg"
       }
     ]
   },
-  "parsingCase": {
-    "name": "misc stuff",
-    "why": "Converted from SentenceAnalysisViewModelWithSelectDataTests.MiscStuff, against vocab copied by hand, expected the breakdown to display: また | 来る | う | な:s.end.",
-    "verdictOnTheDisplayedVocab": "verified",
-    "expected": {
-      "parsedWords": [
+  "ParsingCase": {
+    "Name": "misc stuff",
+    "Why": "Converted from SentenceAnalysisViewModelWithSelectDataTests.MiscStuff, against vocab copied by hand, expected the breakdown to display: また | 来る | う | な:s.end.",
+    "VerdictOnTheDisplayedVocab": "verified",
+    "Expected": {
+      "ParsedWords": [
         {
-          "variant": "S",
-          "startIndex": 0,
-          "isDisplayed": true,
-          "parsedForm": "また",
-          "vocabId": "5c9495ac-3f87-4bb1-878d-67536a95a83d"
+          "Variant": "S",
+          "StartIndex": 0,
+          "IsDisplayed": true,
+          "ParsedForm": "また",
+          "VocabId": "5c9495ac-3f87-4bb1-878d-67536a95a83d"
         },
         {
-          "variant": "B",
-          "startIndex": 2,
-          "isDisplayed": true,
-          "parsedForm": "来る",
-          "vocabId": "3cb7e3ef-aadf-447d-872b-d0ef86f44c25"
+          "Variant": "B",
+          "StartIndex": 2,
+          "IsDisplayed": true,
+          "ParsedForm": "来る",
+          "VocabId": "3cb7e3ef-aadf-447d-872b-d0ef86f44c25"
         },
         {
-          "variant": "S",
-          "startIndex": 3,
-          "isDisplayed": true,
-          "parsedForm": "おう",
-          "vocabId": "42cbfd74-ecd1-40b4-a265-0495417db3f0"
+          "Variant": "S",
+          "StartIndex": 3,
+          "IsDisplayed": true,
+          "ParsedForm": "おう",
+          "VocabId": "42cbfd74-ecd1-40b4-a265-0495417db3f0"
         },
         {
-          "variant": "S",
-          "startIndex": 5,
-          "isDisplayed": true,
-          "parsedForm": "な",
-          "vocabId": "89b0d902-b2dd-4f1f-a0dc-4f6565616c64"
+          "Variant": "S",
+          "StartIndex": 5,
+          "IsDisplayed": true,
+          "ParsedForm": "な",
+          "VocabId": "89b0d902-b2dd-4f1f-a0dc-4f6565616c64"
         }
       ],
-      "breakdowns": [
+      "Breakdowns": [
         {
-          "options": {},
-          "displayedWords": [
+          "Options": {},
+          "DisplayedWords": [
             {
-              "form": "また",
-              "startIndex": 0,
-              "variant": "S",
-              "isEmergencyDisplayed": false,
-              "vocabId": "5c9495ac-3f87-4bb1-878d-67536a95a83d"
+              "Form": "また",
+              "StartIndex": 0,
+              "Variant": "S",
+              "IsEmergencyDisplayed": false,
+              "VocabId": "5c9495ac-3f87-4bb1-878d-67536a95a83d"
             },
             {
-              "form": "来る",
-              "startIndex": 2,
-              "variant": "B",
-              "isEmergencyDisplayed": false,
-              "vocabId": "3cb7e3ef-aadf-447d-872b-d0ef86f44c25"
+              "Form": "来る",
+              "StartIndex": 2,
+              "Variant": "B",
+              "IsEmergencyDisplayed": false,
+              "VocabId": "3cb7e3ef-aadf-447d-872b-d0ef86f44c25"
             },
             {
-              "form": "おう",
-              "startIndex": 3,
-              "variant": "S",
-              "isEmergencyDisplayed": false,
-              "vocabId": "42cbfd74-ecd1-40b4-a265-0495417db3f0"
+              "Form": "おう",
+              "StartIndex": 3,
+              "Variant": "S",
+              "IsEmergencyDisplayed": false,
+              "VocabId": "42cbfd74-ecd1-40b4-a265-0495417db3f0"
             },
             {
-              "form": "な",
-              "startIndex": 5,
-              "variant": "S",
-              "isEmergencyDisplayed": false,
-              "vocabId": "89b0d902-b2dd-4f1f-a0dc-4f6565616c64"
+              "Form": "な",
+              "StartIndex": 5,
+              "Variant": "S",
+              "IsEmergencyDisplayed": false,
+              "VocabId": "89b0d902-b2dd-4f1f-a0dc-4f6565616c64"
             }
           ]
         }
       ]
     }
   },
-  "id": "75b76b2b-fc61-453a-a4fe-ca698a73dbf5",
-  "tags": [
+  "Id": "75b76b2b-fc61-453a-a4fe-ca698a73dbf5",
+  "Tags": [
     "source::jlab::beginner"
   ]
 }

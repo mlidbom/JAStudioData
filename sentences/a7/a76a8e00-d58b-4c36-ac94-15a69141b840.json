@@ -1,88 +1,88 @@
 {
-  "corpusQuestion": "",
-  "corpusAnswer": "",
-  "comments": "",
-  "reading": "",
-  "audio": [],
-  "screenshots": [],
-  "configuration": {
-    "highlightedWords": [],
-    "incorrectMatches": [],
-    "hiddenMatches": []
+  "CorpusQuestion": "",
+  "CorpusAnswer": "",
+  "Comments": "",
+  "Reading": "",
+  "Audio": [],
+  "Screenshots": [],
+  "Configuration": {
+    "HighlightedWords": [],
+    "IncorrectMatches": [],
+    "HiddenMatches": []
   },
-  "parsingResult": {
-    "sentence": "食べな",
-    "parserVersion": "text_analysis_0.1",
-    "parsedWords": [
+  "ParsingResult": {
+    "Sentence": "食べな",
+    "ParserVersion": "text_analysis_0.1",
+    "ParsedWords": [
       {
-        "variant": "B",
-        "startIndex": 0,
-        "isDisplayed": true,
-        "parsedForm": "食べる",
-        "vocabId": "5118b117-8c7a-4921-a78b-2b4717227e32"
+        "Variant": "B",
+        "StartIndex": 0,
+        "IsDisplayed": true,
+        "ParsedForm": "食べる",
+        "VocabId": "5118b117-8c7a-4921-a78b-2b4717227e32"
       },
       {
-        "variant": "S",
-        "startIndex": 2,
-        "isDisplayed": true,
-        "parsedForm": "な",
-        "vocabId": "c873703d-9d57-4fe6-a318-86e5338a63db"
+        "Variant": "S",
+        "StartIndex": 2,
+        "IsDisplayed": true,
+        "ParsedForm": "な",
+        "VocabId": "c873703d-9d57-4fe6-a318-86e5338a63db"
       }
     ]
   },
-  "sourceName": "",
-  "sourceData": {
-    "question": "食べな",
-    "answer": "",
-    "comments": "",
-    "externalId": "",
-    "audio": [],
-    "screenshots": []
+  "SourceName": "",
+  "SourceData": {
+    "Question": "食べな",
+    "Answer": "",
+    "Comments": "",
+    "ExternalId": "",
+    "Audio": [],
+    "Screenshots": []
   },
-  "parsingCase": {
-    "name": "require forbid dictionary form head and start",
-    "why": "Converted from SentenceAnalysisViewModelWithSelectDataTests.RequireForbidDictionaryFormHeadAndStart, against vocab copied by hand, expected the breakdown to display: 食べる | な:masu.",
-    "verdictOnTheDisplayedVocab": "verified",
-    "expected": {
-      "parsedWords": [
+  "ParsingCase": {
+    "Name": "require forbid dictionary form head and start",
+    "Why": "Converted from SentenceAnalysisViewModelWithSelectDataTests.RequireForbidDictionaryFormHeadAndStart, against vocab copied by hand, expected the breakdown to display: 食べる | な:masu.",
+    "VerdictOnTheDisplayedVocab": "verified",
+    "Expected": {
+      "ParsedWords": [
         {
-          "variant": "B",
-          "startIndex": 0,
-          "isDisplayed": true,
-          "parsedForm": "食べる",
-          "vocabId": "5118b117-8c7a-4921-a78b-2b4717227e32"
+          "Variant": "B",
+          "StartIndex": 0,
+          "IsDisplayed": true,
+          "ParsedForm": "食べる",
+          "VocabId": "5118b117-8c7a-4921-a78b-2b4717227e32"
         },
         {
-          "variant": "S",
-          "startIndex": 2,
-          "isDisplayed": true,
-          "parsedForm": "な",
-          "vocabId": "c873703d-9d57-4fe6-a318-86e5338a63db"
+          "Variant": "S",
+          "StartIndex": 2,
+          "IsDisplayed": true,
+          "ParsedForm": "な",
+          "VocabId": "c873703d-9d57-4fe6-a318-86e5338a63db"
         }
       ],
-      "breakdowns": [
+      "Breakdowns": [
         {
-          "options": {},
-          "displayedWords": [
+          "Options": {},
+          "DisplayedWords": [
             {
-              "form": "食べる",
-              "startIndex": 0,
-              "variant": "B",
-              "isEmergencyDisplayed": false,
-              "vocabId": "5118b117-8c7a-4921-a78b-2b4717227e32"
+              "Form": "食べる",
+              "StartIndex": 0,
+              "Variant": "B",
+              "IsEmergencyDisplayed": false,
+              "VocabId": "5118b117-8c7a-4921-a78b-2b4717227e32"
             },
             {
-              "form": "な",
-              "startIndex": 2,
-              "variant": "S",
-              "isEmergencyDisplayed": false,
-              "vocabId": "c873703d-9d57-4fe6-a318-86e5338a63db"
+              "Form": "な",
+              "StartIndex": 2,
+              "Variant": "S",
+              "IsEmergencyDisplayed": false,
+              "VocabId": "c873703d-9d57-4fe6-a318-86e5338a63db"
             }
           ]
         }
       ]
     }
   },
-  "id": "a76a8e00-d58b-4c36-ac94-15a69141b840",
-  "tags": []
+  "Id": "a76a8e00-d58b-4c36-ac94-15a69141b840",
+  "Tags": []
 }

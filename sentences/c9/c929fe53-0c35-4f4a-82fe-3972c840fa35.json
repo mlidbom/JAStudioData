@@ -1,109 +1,109 @@
 {
-  "corpusQuestion": "",
-  "corpusAnswer": "",
-  "comments": "",
-  "reading": "",
-  "audio": [],
-  "screenshots": [],
-  "configuration": {
-    "highlightedWords": [],
-    "incorrectMatches": [],
-    "hiddenMatches": []
+  "CorpusQuestion": "",
+  "CorpusAnswer": "",
+  "Comments": "",
+  "Reading": "",
+  "Audio": [],
+  "Screenshots": [],
+  "Configuration": {
+    "HighlightedWords": [],
+    "IncorrectMatches": [],
+    "HiddenMatches": []
   },
-  "parsingResult": {
-    "sentence": "行ったって話",
-    "parserVersion": "text_analysis_0.1",
-    "parsedWords": [
+  "ParsingResult": {
+    "Sentence": "行ったって話",
+    "ParserVersion": "text_analysis_0.1",
+    "ParsedWords": [
       {
-        "variant": "B",
-        "startIndex": 0,
-        "isDisplayed": true,
-        "parsedForm": "行く",
-        "vocabId": "2043af67-882f-4b7f-9e91-5d0daa10eaf0"
+        "Variant": "B",
+        "StartIndex": 0,
+        "IsDisplayed": true,
+        "ParsedForm": "行く",
+        "VocabId": "2043af67-882f-4b7f-9e91-5d0daa10eaf0"
       },
       {
-        "variant": "S",
-        "startIndex": 2,
-        "isDisplayed": true,
-        "parsedForm": "たって",
-        "vocabId": "8648ac0e-7968-4ef9-9283-9dd15a5b5f98"
+        "Variant": "S",
+        "StartIndex": 2,
+        "IsDisplayed": true,
+        "ParsedForm": "たって",
+        "VocabId": "8648ac0e-7968-4ef9-9283-9dd15a5b5f98"
       },
       {
-        "variant": "S",
-        "startIndex": 5,
-        "isDisplayed": true,
-        "parsedForm": "話",
-        "vocabId": "63a9511e-9292-41a4-8835-194647930d56"
+        "Variant": "S",
+        "StartIndex": 5,
+        "IsDisplayed": true,
+        "ParsedForm": "話",
+        "VocabId": "63a9511e-9292-41a4-8835-194647930d56"
       }
     ]
   },
-  "sourceName": "",
-  "sourceData": {
-    "question": "行ったって話",
-    "answer": "",
-    "comments": "",
-    "externalId": "",
-    "audio": [],
-    "screenshots": []
+  "SourceName": "",
+  "SourceData": {
+    "Question": "行ったって話",
+    "Answer": "",
+    "Comments": "",
+    "ExternalId": "",
+    "Audio": [],
+    "Screenshots": []
   },
-  "parsingCase": {
-    "name": "misc stuff",
-    "why": "Converted from SentenceAnalysisViewModelWithSelectDataTests.MiscStuff, against vocab copied by hand, expected the breakdown to display: 行く | たって:emergency | 話.",
-    "verdictOnTheDisplayedVocab": "verified",
-    "expected": {
-      "parsedWords": [
+  "ParsingCase": {
+    "Name": "misc stuff",
+    "Why": "Converted from SentenceAnalysisViewModelWithSelectDataTests.MiscStuff, against vocab copied by hand, expected the breakdown to display: 行く | たって:emergency | 話.",
+    "VerdictOnTheDisplayedVocab": "verified",
+    "Expected": {
+      "ParsedWords": [
         {
-          "variant": "B",
-          "startIndex": 0,
-          "isDisplayed": true,
-          "parsedForm": "行く",
-          "vocabId": "2043af67-882f-4b7f-9e91-5d0daa10eaf0"
+          "Variant": "B",
+          "StartIndex": 0,
+          "IsDisplayed": true,
+          "ParsedForm": "行く",
+          "VocabId": "2043af67-882f-4b7f-9e91-5d0daa10eaf0"
         },
         {
-          "variant": "S",
-          "startIndex": 2,
-          "isDisplayed": true,
-          "parsedForm": "たって",
-          "vocabId": "8648ac0e-7968-4ef9-9283-9dd15a5b5f98"
+          "Variant": "S",
+          "StartIndex": 2,
+          "IsDisplayed": true,
+          "ParsedForm": "たって",
+          "VocabId": "8648ac0e-7968-4ef9-9283-9dd15a5b5f98"
         },
         {
-          "variant": "S",
-          "startIndex": 5,
-          "isDisplayed": true,
-          "parsedForm": "話",
-          "vocabId": "63a9511e-9292-41a4-8835-194647930d56"
+          "Variant": "S",
+          "StartIndex": 5,
+          "IsDisplayed": true,
+          "ParsedForm": "話",
+          "VocabId": "63a9511e-9292-41a4-8835-194647930d56"
         }
       ],
-      "breakdowns": [
+      "Breakdowns": [
         {
-          "options": {},
-          "displayedWords": [
+          "Options": {},
+          "DisplayedWords": [
             {
-              "form": "行く",
-              "startIndex": 0,
-              "variant": "B",
-              "isEmergencyDisplayed": false,
-              "vocabId": "2043af67-882f-4b7f-9e91-5d0daa10eaf0"
+              "Form": "行く",
+              "StartIndex": 0,
+              "Variant": "B",
+              "IsEmergencyDisplayed": false,
+              "VocabId": "2043af67-882f-4b7f-9e91-5d0daa10eaf0"
             },
             {
-              "form": "たって",
-              "startIndex": 2,
-              "variant": "S",
-              "isEmergencyDisplayed": false,
-              "vocabId": "8648ac0e-7968-4ef9-9283-9dd15a5b5f98"
+              "Form": "たって",
+              "StartIndex": 2,
+              "Variant": "S",
+              "IsEmergencyDisplayed": false,
+              "VocabId": "8648ac0e-7968-4ef9-9283-9dd15a5b5f98"
             },
             {
-              "form": "話",
-              "startIndex": 5,
-              "variant": "S",
-              "isEmergencyDisplayed": false,
-              "vocabId": "63a9511e-9292-41a4-8835-194647930d56"
+              "Form": "話",
+              "StartIndex": 5,
+              "Variant": "S",
+              "IsEmergencyDisplayed": false,
+              "VocabId": "63a9511e-9292-41a4-8835-194647930d56"
             }
           ]
         }
       ]
     }
   },
-  "id": "c929fe53-0c35-4f4a-82fe-3972c840fa35",
-  "tags": []
+  "Id": "c929fe53-0c35-4f4a-82fe-3972c840fa35",
+  "Tags": []
 }

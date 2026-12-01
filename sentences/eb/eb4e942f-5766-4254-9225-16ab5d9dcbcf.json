@@ -1,105 +1,105 @@
 {
-  "corpusQuestion": "",
-  "corpusAnswer": "",
-  "comments": "",
-  "reading": "",
-  "audio": [
+  "CorpusQuestion": "",
+  "CorpusAnswer": "",
+  "Comments": "",
+  "Reading": "",
+  "Audio": [
     {
-      "fileName": "hypertts-d70c2652d537b91fa0c1a222b68ce7597ef9b39068f14708f38e977f.mp3",
-      "isOurs": true,
-      "isTextToSpeech": true,
-      "textToSpeechVoice": "Azure ja-JP-ShioriNeural",
-      "voiceGender": "female"
+      "FileName": "hypertts-d70c2652d537b91fa0c1a222b68ce7597ef9b39068f14708f38e977f.mp3",
+      "IsOurs": true,
+      "IsTextToSpeech": true,
+      "TextToSpeechVoice": "Azure ja-JP-ShioriNeural",
+      "VoiceGender": "female"
     }
   ],
-  "screenshots": [],
-  "configuration": {
-    "highlightedWords": [
+  "Screenshots": [],
+  "Configuration": {
+    "HighlightedWords": [
       "終点"
     ],
-    "incorrectMatches": [],
-    "hiddenMatches": []
+    "IncorrectMatches": [],
+    "HiddenMatches": []
   },
-  "parsingResult": {
-    "sentence": "この電車は終点まで走行します。",
-    "parserVersion": "text_analysis_0.1",
-    "parsedWords": [
+  "ParsingResult": {
+    "Sentence": "この電車は終点まで走行します。",
+    "ParserVersion": "text_analysis_0.1",
+    "ParsedWords": [
       {
-        "variant": "S",
-        "startIndex": 0,
-        "isDisplayed": true,
-        "parsedForm": "この",
-        "vocabId": "e67e8866-8786-4b50-af9c-70a60ce6b1f6"
+        "Variant": "S",
+        "StartIndex": 0,
+        "IsDisplayed": true,
+        "ParsedForm": "この",
+        "VocabId": "e67e8866-8786-4b50-af9c-70a60ce6b1f6"
       },
       {
-        "variant": "S",
-        "startIndex": 2,
-        "isDisplayed": true,
-        "parsedForm": "電車",
-        "vocabId": "a4c3d308-516e-408e-b610-d6c8b0d920df"
+        "Variant": "S",
+        "StartIndex": 2,
+        "IsDisplayed": true,
+        "ParsedForm": "電車",
+        "VocabId": "a4c3d308-516e-408e-b610-d6c8b0d920df"
       },
       {
-        "variant": "S",
-        "startIndex": 4,
-        "isDisplayed": true,
-        "parsedForm": "は",
-        "vocabId": "825f4f56-9e9b-4eb9-92e2-099dc6d0c677"
+        "Variant": "S",
+        "StartIndex": 4,
+        "IsDisplayed": true,
+        "ParsedForm": "は",
+        "VocabId": "825f4f56-9e9b-4eb9-92e2-099dc6d0c677"
       },
       {
-        "variant": "S",
-        "startIndex": 5,
-        "isDisplayed": true,
-        "parsedForm": "終点",
-        "vocabId": "23d35abb-0d15-4f85-9c6c-ef33d9b10c82"
+        "Variant": "S",
+        "StartIndex": 5,
+        "IsDisplayed": true,
+        "ParsedForm": "終点",
+        "VocabId": "23d35abb-0d15-4f85-9c6c-ef33d9b10c82"
       },
       {
-        "variant": "S",
-        "startIndex": 7,
-        "isDisplayed": true,
-        "parsedForm": "まで",
-        "vocabId": "26028f99-eb3d-43f9-981f-d70539403c08"
+        "Variant": "S",
+        "StartIndex": 7,
+        "IsDisplayed": true,
+        "ParsedForm": "まで",
+        "VocabId": "26028f99-eb3d-43f9-981f-d70539403c08"
       },
       {
-        "variant": "S",
-        "startIndex": 9,
-        "isDisplayed": true,
-        "parsedForm": "走行",
-        "vocabId": "cb994770-9edb-4d95-899d-a93726da1a97"
+        "Variant": "S",
+        "StartIndex": 9,
+        "IsDisplayed": true,
+        "ParsedForm": "走行",
+        "VocabId": "cb994770-9edb-4d95-899d-a93726da1a97"
       },
       {
-        "variant": "S",
-        "startIndex": 11,
-        "isDisplayed": true,
-        "parsedForm": "します",
-        "vocabId": "8cb6e61d-618a-4175-be52-89f137bc202f"
+        "Variant": "S",
+        "StartIndex": 11,
+        "IsDisplayed": true,
+        "ParsedForm": "します",
+        "VocabId": "8cb6e61d-618a-4175-be52-89f137bc202f"
       },
       {
-        "variant": "B",
-        "startIndex": 11,
-        "isDisplayed": false,
-        "parsedForm": "する",
-        "vocabId": "2ae61cd0-5be8-4599-b48d-a78f97423ddb"
+        "Variant": "B",
+        "StartIndex": 11,
+        "IsDisplayed": false,
+        "ParsedForm": "する",
+        "VocabId": "2ae61cd0-5be8-4599-b48d-a78f97423ddb"
       },
       {
-        "variant": "S",
-        "startIndex": 12,
-        "isDisplayed": false,
-        "parsedForm": "ます",
-        "vocabId": "d3765dc0-d7b5-439a-81ab-84ba2f89b7b7"
+        "Variant": "S",
+        "StartIndex": 12,
+        "IsDisplayed": false,
+        "ParsedForm": "ます",
+        "VocabId": "d3765dc0-d7b5-439a-81ab-84ba2f89b7b7"
       }
     ]
   },
-  "sourceName": "",
-  "sourceData": {
-    "question": "この電車は終点まで走行します。",
-    "answer": "This train runs until the last stop.",
-    "comments": "",
-    "externalId": "",
-    "audio": [],
-    "screenshots": []
+  "SourceName": "",
+  "SourceData": {
+    "Question": "この電車は終点まで走行します。",
+    "Answer": "This train runs until the last stop.",
+    "Comments": "",
+    "ExternalId": "",
+    "Audio": [],
+    "Screenshots": []
   },
-  "id": "eb4e942f-5766-4254-9225-16ab5d9dcbcf",
-  "tags": [
+  "Id": "eb4e942f-5766-4254-9225-16ab5d9dcbcf",
+  "Tags": [
     "source::wani::current"
   ]
 }

@@ -1,128 +1,128 @@
 {
-  "corpusQuestion": "",
-  "corpusAnswer": "",
-  "comments": "",
-  "reading": "",
-  "audio": [],
-  "screenshots": [],
-  "configuration": {
-    "highlightedWords": [],
-    "incorrectMatches": [],
-    "hiddenMatches": []
+  "CorpusQuestion": "",
+  "CorpusAnswer": "",
+  "Comments": "",
+  "Reading": "",
+  "Audio": [],
+  "Screenshots": [],
+  "Configuration": {
+    "HighlightedWords": [],
+    "IncorrectMatches": [],
+    "HiddenMatches": []
   },
-  "parsingResult": {
-    "sentence": "頑張れ",
-    "parserVersion": "text_analysis_0.1",
-    "parsedWords": [
+  "ParsingResult": {
+    "Sentence": "頑張れ",
+    "ParserVersion": "text_analysis_0.1",
+    "ParsedWords": [
       {
-        "variant": "S",
-        "startIndex": 0,
-        "isDisplayed": true,
-        "parsedForm": "頑張れ",
-        "vocabId": "ebb6fbf6-3eac-47dd-adc7-64dced402b41"
+        "Variant": "S",
+        "StartIndex": 0,
+        "IsDisplayed": true,
+        "ParsedForm": "頑張れ",
+        "VocabId": "ebb6fbf6-3eac-47dd-adc7-64dced402b41"
       },
       {
-        "variant": "B",
-        "startIndex": 0,
-        "isDisplayed": false,
-        "parsedForm": "頑張る",
-        "vocabId": "5212db74-683a-4741-9142-0a31a89aa8c9"
+        "Variant": "B",
+        "StartIndex": 0,
+        "IsDisplayed": false,
+        "ParsedForm": "頑張る",
+        "VocabId": "5212db74-683a-4741-9142-0a31a89aa8c9"
       },
       {
-        "variant": "B",
-        "startIndex": 2,
-        "isDisplayed": false,
-        "parsedForm": "え",
-        "vocabId": "602a5d49-874c-4f77-a5de-9ddbd99ee156"
+        "Variant": "B",
+        "StartIndex": 2,
+        "IsDisplayed": false,
+        "ParsedForm": "え",
+        "VocabId": "602a5d49-874c-4f77-a5de-9ddbd99ee156"
       }
     ]
   },
-  "sourceName": "Isshuukan_Friends_(Test)_07",
-  "sourceData": {
-    "question": "頑張れ",
-    "answer": "Well, good luck with that.",
-    "comments": "",
-    "externalId": "07_1849_0.08.14.740",
-    "audio": [
+  "SourceName": "Isshuukan_Friends_(Test)_07",
+  "SourceData": {
+    "Question": "頑張れ",
+    "Answer": "Well, good luck with that.",
+    "Comments": "",
+    "ExternalId": "07_1849_0.08.14.740",
+    "Audio": [
       {
-        "fileName": "Isshuukan_Friends_(Test)_07_0.08.14.740-0.08.16.140.mp3"
+        "FileName": "Isshuukan_Friends_(Test)_07_0.08.14.740-0.08.16.140.mp3"
       }
     ],
-    "screenshots": [
+    "Screenshots": [
       {
-        "fileName": "Isshuukan_Friends_(Test)_07_0.08.15.440.jpg"
+        "FileName": "Isshuukan_Friends_(Test)_07_0.08.15.440.jpg"
       }
     ]
   },
-  "parsingCase": {
-    "name": "misc stuff",
-    "why": "Converted from SentenceAnalysisViewModelWithSelectDataTests.MiscStuff, against vocab copied by hand, expected the breakdown to display: 頑張れ.",
-    "verdictOnTheDisplayedVocab": "verified",
-    "expected": {
-      "parsedWords": [
+  "ParsingCase": {
+    "Name": "misc stuff",
+    "Why": "Converted from SentenceAnalysisViewModelWithSelectDataTests.MiscStuff, against vocab copied by hand, expected the breakdown to display: 頑張れ.",
+    "VerdictOnTheDisplayedVocab": "verified",
+    "Expected": {
+      "ParsedWords": [
         {
-          "variant": "S",
-          "startIndex": 0,
-          "isDisplayed": true,
-          "parsedForm": "頑張れ",
-          "vocabId": "ebb6fbf6-3eac-47dd-adc7-64dced402b41"
+          "Variant": "S",
+          "StartIndex": 0,
+          "IsDisplayed": true,
+          "ParsedForm": "頑張れ",
+          "VocabId": "ebb6fbf6-3eac-47dd-adc7-64dced402b41"
         },
         {
-          "variant": "B",
-          "startIndex": 0,
-          "isDisplayed": false,
-          "parsedForm": "頑張る",
-          "vocabId": "5212db74-683a-4741-9142-0a31a89aa8c9"
+          "Variant": "B",
+          "StartIndex": 0,
+          "IsDisplayed": false,
+          "ParsedForm": "頑張る",
+          "VocabId": "5212db74-683a-4741-9142-0a31a89aa8c9"
         },
         {
-          "variant": "B",
-          "startIndex": 2,
-          "isDisplayed": false,
-          "parsedForm": "え",
-          "vocabId": "602a5d49-874c-4f77-a5de-9ddbd99ee156"
+          "Variant": "B",
+          "StartIndex": 2,
+          "IsDisplayed": false,
+          "ParsedForm": "え",
+          "VocabId": "602a5d49-874c-4f77-a5de-9ddbd99ee156"
         }
       ],
-      "breakdowns": [
+      "Breakdowns": [
         {
-          "options": {
+          "Options": {
             "hideAllCompounds": false
           },
-          "displayedWords": [
+          "DisplayedWords": [
             {
-              "form": "頑張れ",
-              "startIndex": 0,
-              "variant": "S",
-              "isEmergencyDisplayed": false,
-              "vocabId": "ebb6fbf6-3eac-47dd-adc7-64dced402b41"
+              "Form": "頑張れ",
+              "StartIndex": 0,
+              "Variant": "S",
+              "IsEmergencyDisplayed": false,
+              "VocabId": "ebb6fbf6-3eac-47dd-adc7-64dced402b41"
             }
           ]
         },
         {
-          "options": {
+          "Options": {
             "hideAllCompounds": true
           },
-          "displayedWords": [
+          "DisplayedWords": [
             {
-              "form": "頑張る",
-              "startIndex": 0,
-              "variant": "B",
-              "isEmergencyDisplayed": false,
-              "vocabId": "5212db74-683a-4741-9142-0a31a89aa8c9"
+              "Form": "頑張る",
+              "StartIndex": 0,
+              "Variant": "B",
+              "IsEmergencyDisplayed": false,
+              "VocabId": "5212db74-683a-4741-9142-0a31a89aa8c9"
             },
             {
-              "form": "え",
-              "startIndex": 2,
-              "variant": "B",
-              "isEmergencyDisplayed": false,
-              "vocabId": "602a5d49-874c-4f77-a5de-9ddbd99ee156"
+              "Form": "え",
+              "StartIndex": 2,
+              "Variant": "B",
+              "IsEmergencyDisplayed": false,
+              "VocabId": "602a5d49-874c-4f77-a5de-9ddbd99ee156"
             }
           ]
         }
       ]
     }
   },
-  "id": "4fb32b3a-c528-4fb7-9eaf-dfde1f96edbd",
-  "tags": [
+  "Id": "4fb32b3a-c528-4fb7-9eaf-dfde1f96edbd",
+  "Tags": [
     "source::anime::one-week::07"
   ]
 }
