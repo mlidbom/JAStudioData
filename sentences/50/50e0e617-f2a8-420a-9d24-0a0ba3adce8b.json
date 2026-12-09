@@ -11,12 +11,20 @@
     "HiddenMatches": []
   },
   "ParsingResult": {
-    "Sentence": "おおっ！ 私たち 友達になれるんじゃないかな",
+    "Sentence": "おお！ 私たち 友達になれるんじゃないかな",
     "ParserVersion": "text_analysis_0.1",
     "ParsedWords": [
       {
         "Variant": "S",
-        "StartIndex": 5,
+        "StartIndex": 0,
+        "LengthInTheSentence": 2,
+        "IsDisplayed": true,
+        "ParsedForm": "おお",
+        "VocabId": "46d33b41-ac65-4898-9e95-d7265b801491"
+      },
+      {
+        "Variant": "S",
+        "StartIndex": 4,
         "LengthInTheSentence": 3,
         "IsDisplayed": true,
         "ParsedForm": "私たち",
@@ -24,7 +32,7 @@
       },
       {
         "Variant": "S",
-        "StartIndex": 5,
+        "StartIndex": 4,
         "LengthInTheSentence": 1,
         "IsDisplayed": false,
         "ParsedForm": "私",
@@ -32,7 +40,7 @@
       },
       {
         "Variant": "S",
-        "StartIndex": 6,
+        "StartIndex": 5,
         "LengthInTheSentence": 2,
         "IsDisplayed": false,
         "ParsedForm": "たち",
@@ -40,7 +48,7 @@
       },
       {
         "Variant": "S",
-        "StartIndex": 9,
+        "StartIndex": 8,
         "LengthInTheSentence": 2,
         "IsDisplayed": true,
         "ParsedForm": "友達",
@@ -48,7 +56,7 @@
       },
       {
         "Variant": "B",
-        "StartIndex": 11,
+        "StartIndex": 10,
         "LengthInTheSentence": 2,
         "IsDisplayed": true,
         "ParsedForm": "になる",
@@ -56,7 +64,7 @@
       },
       {
         "Variant": "S",
-        "StartIndex": 11,
+        "StartIndex": 10,
         "LengthInTheSentence": 1,
         "IsDisplayed": false,
         "ParsedForm": "に",
@@ -64,7 +72,7 @@
       },
       {
         "Variant": "B",
-        "StartIndex": 12,
+        "StartIndex": 11,
         "LengthInTheSentence": 1,
         "IsDisplayed": false,
         "ParsedForm": "なる",
@@ -72,7 +80,7 @@
       },
       {
         "Variant": "S",
-        "StartIndex": 13,
+        "StartIndex": 12,
         "LengthInTheSentence": 2,
         "IsDisplayed": true,
         "ParsedForm": "える",
@@ -80,7 +88,7 @@
       },
       {
         "Variant": "B",
-        "StartIndex": 13,
+        "StartIndex": 12,
         "LengthInTheSentence": 1,
         "IsDisplayed": false,
         "ParsedForm": "える",
@@ -88,7 +96,7 @@
       },
       {
         "Variant": "S",
-        "StartIndex": 14,
+        "StartIndex": 13,
         "LengthInTheSentence": 1,
         "IsDisplayed": true,
         "ParsedForm": "う",
@@ -96,7 +104,7 @@
       },
       {
         "Variant": "S",
-        "StartIndex": 15,
+        "StartIndex": 14,
         "LengthInTheSentence": 1,
         "IsDisplayed": true,
         "ParsedForm": "ん",
@@ -104,7 +112,7 @@
       },
       {
         "Variant": "S",
-        "StartIndex": 16,
+        "StartIndex": 15,
         "LengthInTheSentence": 5,
         "IsDisplayed": true,
         "ParsedForm": "じゃないか",
@@ -112,7 +120,7 @@
       },
       {
         "Variant": "S",
-        "StartIndex": 16,
+        "StartIndex": 15,
         "LengthInTheSentence": 4,
         "IsDisplayed": false,
         "ParsedForm": "じゃない",
@@ -120,7 +128,7 @@
       },
       {
         "Variant": "S",
-        "StartIndex": 16,
+        "StartIndex": 15,
         "LengthInTheSentence": 2,
         "IsDisplayed": false,
         "ParsedForm": "じゃ",
@@ -128,7 +136,7 @@
       },
       {
         "Variant": "S",
-        "StartIndex": 18,
+        "StartIndex": 17,
         "LengthInTheSentence": 3,
         "IsDisplayed": false,
         "ParsedForm": "ないか",
@@ -136,7 +144,7 @@
       },
       {
         "Variant": "S",
-        "StartIndex": 18,
+        "StartIndex": 17,
         "LengthInTheSentence": 2,
         "IsDisplayed": false,
         "ParsedForm": "ない",
@@ -144,7 +152,7 @@
       },
       {
         "Variant": "S",
-        "StartIndex": 20,
+        "StartIndex": 19,
         "LengthInTheSentence": 2,
         "IsDisplayed": false,
         "ParsedForm": "かな",
@@ -152,7 +160,7 @@
       },
       {
         "Variant": "S",
-        "StartIndex": 20,
+        "StartIndex": 19,
         "LengthInTheSentence": 1,
         "IsDisplayed": false,
         "ParsedForm": "か",
@@ -160,7 +168,7 @@
       },
       {
         "Variant": "S",
-        "StartIndex": 21,
+        "StartIndex": 20,
         "LengthInTheSentence": 1,
         "IsDisplayed": true,
         "ParsedForm": "な",
@@ -170,7 +178,7 @@
   },
   "SourceName": "",
   "SourceData": {
-    "Question": "おおっ！ 私たち 友達になれるんじゃないかな",
+    "Question": "おお！ 私たち 友達になれるんじゃないかな",
     "Answer": "Maybe we can be friends after all!",
     "Comments": "",
     "ExternalId": "A_Girls'_Last_Tour_S01_E09_1948",
