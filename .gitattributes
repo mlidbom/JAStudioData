@@ -1,0 +1,5 @@
+# Text files are kept with LF and checked out with LF, whatever core.autocrlf is on the machine: git tells text from
+# binary itself. JAStudio writes the note files with LF on every system, as Compze's serializer does since
+# Compze.Serialization.SystemTextJson 0.6.0. In a CRLF checkout, every note it saves would look changed with nothing
+# changed in it (Magnus's go on JAStudio's Cloyd topic 193db4554392418b8cba2a24a614b697, 2026-12-09).
+* text=auto eol=lf
