@@ -24,6 +24,22 @@
       },
       {
         "Variant": "S",
+        "StartIndex": 0,
+        "LengthInTheSentence": 1,
+        "IsDisplayed": false,
+        "ParsedForm": "後",
+        "VocabId": "ed7d51b7-e292-4902-be3d-b22a73894b8f"
+      },
+      {
+        "Variant": "S",
+        "StartIndex": 1,
+        "LengthInTheSentence": 1,
+        "IsDisplayed": false,
+        "ParsedForm": "で",
+        "VocabId": "67a62904-bc8a-4b97-8ea5-69364da19acd"
+      },
+      {
+        "Variant": "S",
         "StartIndex": 2,
         "LengthInTheSentence": 2,
         "IsDisplayed": true,
@@ -47,6 +63,14 @@
         "VocabId": "7391aab7-d24e-4260-8395-e7b757406ef6"
       },
       {
+        "Variant": "S",
+        "StartIndex": 4,
+        "LengthInTheSentence": 2,
+        "IsDisplayed": true,
+        "ParsedForm": "下り",
+        "VocabId": "0d9bb3e7-98de-44fb-8520-71a26501f456"
+      },
+      {
         "Variant": "B",
         "StartIndex": 4,
         "LengthInTheSentence": 2,
@@ -61,30 +85,6 @@
         "IsDisplayed": true,
         "ParsedForm": "てらっしゃい",
         "VocabId": "1555d14f-7576-4b6e-8757-1ec0fc7d2dde"
-      },
-      {
-        "Variant": "S",
-        "StartIndex": 6,
-        "LengthInTheSentence": 1,
-        "IsDisplayed": false,
-        "ParsedForm": "て",
-        "VocabId": "0ecc9765-a0fe-4d19-9237-ef65054420fb"
-      },
-      {
-        "Variant": "S",
-        "StartIndex": 7,
-        "LengthInTheSentence": 5,
-        "IsDisplayed": false,
-        "ParsedForm": "らっしゃい",
-        "VocabId": "76f4c74d-3947-44c9-8efb-6d25b9a8577c"
-      },
-      {
-        "Variant": "B",
-        "StartIndex": 7,
-        "LengthInTheSentence": 4,
-        "IsDisplayed": false,
-        "ParsedForm": "らっしゃる",
-        "VocabId": "2fd63ae7-f322-406c-bcb8-83045b5653a4"
       },
       {
         "Variant": "S",
@@ -124,7 +124,7 @@
   "ParsingCase": {
     "Name": "yield to surface",
     "Why": "Converted from SentenceAnalysisViewModelWithSelectDataTests.YieldToSurface, against vocab copied by hand, expected the breakdown to display: 後で | 下に | 下りる | て | らっしゃい | ね.",
-    "VerdictOnTheDisplayedVocab": "verified",
+    "VerdictOnTheDisplayedVocab": "broken",
     "Expected": {
       "ParsedWords": [
         {
@@ -133,6 +133,20 @@
           "IsDisplayed": true,
           "ParsedForm": "後で",
           "VocabId": "21cd8627-aa40-4dc2-968d-428391bb4bc8"
+        },
+        {
+          "Variant": "S",
+          "StartIndex": 0,
+          "IsDisplayed": false,
+          "ParsedForm": "後",
+          "VocabId": "ed7d51b7-e292-4902-be3d-b22a73894b8f"
+        },
+        {
+          "Variant": "S",
+          "StartIndex": 1,
+          "IsDisplayed": false,
+          "ParsedForm": "で",
+          "VocabId": "67a62904-bc8a-4b97-8ea5-69364da19acd"
         },
         {
           "Variant": "S",
@@ -156,6 +170,13 @@
           "VocabId": "7391aab7-d24e-4260-8395-e7b757406ef6"
         },
         {
+          "Variant": "S",
+          "StartIndex": 4,
+          "IsDisplayed": true,
+          "ParsedForm": "下り",
+          "VocabId": "0d9bb3e7-98de-44fb-8520-71a26501f456"
+        },
+        {
           "Variant": "B",
           "StartIndex": 4,
           "IsDisplayed": true,
@@ -168,27 +189,6 @@
           "IsDisplayed": true,
           "ParsedForm": "てらっしゃい",
           "VocabId": "1555d14f-7576-4b6e-8757-1ec0fc7d2dde"
-        },
-        {
-          "Variant": "S",
-          "StartIndex": 6,
-          "IsDisplayed": false,
-          "ParsedForm": "て",
-          "VocabId": "0ecc9765-a0fe-4d19-9237-ef65054420fb"
-        },
-        {
-          "Variant": "S",
-          "StartIndex": 7,
-          "IsDisplayed": false,
-          "ParsedForm": "らっしゃい",
-          "VocabId": "76f4c74d-3947-44c9-8efb-6d25b9a8577c"
-        },
-        {
-          "Variant": "B",
-          "StartIndex": 7,
-          "IsDisplayed": false,
-          "ParsedForm": "らっしゃる",
-          "VocabId": "2fd63ae7-f322-406c-bcb8-83045b5653a4"
         },
         {
           "Variant": "S",
@@ -226,11 +226,11 @@
               "VocabId": "b2ffee99-75af-446c-8a16-8f41b69f2ba8"
             },
             {
-              "Form": "下りる",
+              "Form": "下り",
               "StartIndex": 4,
-              "Variant": "B",
+              "Variant": "S",
               "IsEmergencyDisplayed": false,
-              "VocabId": "f8bda24b-56bd-43e5-b94f-3d375c1ccce5"
+              "VocabId": "0d9bb3e7-98de-44fb-8520-71a26501f456"
             },
             {
               "Form": "てらっしゃい",
@@ -254,11 +254,18 @@
           },
           "DisplayedWords": [
             {
-              "Form": "後で",
+              "Form": "後",
               "StartIndex": 0,
               "Variant": "S",
               "IsEmergencyDisplayed": false,
-              "VocabId": "21cd8627-aa40-4dc2-968d-428391bb4bc8"
+              "VocabId": "ed7d51b7-e292-4902-be3d-b22a73894b8f"
+            },
+            {
+              "Form": "で",
+              "StartIndex": 1,
+              "Variant": "S",
+              "IsEmergencyDisplayed": false,
+              "VocabId": "67a62904-bc8a-4b97-8ea5-69364da19acd"
             },
             {
               "Form": "下",
@@ -275,32 +282,18 @@
               "VocabId": "7391aab7-d24e-4260-8395-e7b757406ef6"
             },
             {
-              "Form": "下りる",
+              "Form": "下り",
               "StartIndex": 4,
-              "Variant": "B",
+              "Variant": "S",
               "IsEmergencyDisplayed": false,
-              "VocabId": "f8bda24b-56bd-43e5-b94f-3d375c1ccce5"
+              "VocabId": "0d9bb3e7-98de-44fb-8520-71a26501f456"
             },
             {
-              "Form": "て",
+              "Form": "てらっしゃい",
               "StartIndex": 6,
               "Variant": "S",
               "IsEmergencyDisplayed": false,
-              "VocabId": "0ecc9765-a0fe-4d19-9237-ef65054420fb"
-            },
-            {
-              "Form": "らっしゃる",
-              "StartIndex": 7,
-              "Variant": "B",
-              "IsEmergencyDisplayed": false,
-              "VocabId": "2fd63ae7-f322-406c-bcb8-83045b5653a4"
-            },
-            {
-              "Form": "い",
-              "StartIndex": 11,
-              "Variant": "S",
-              "IsEmergencyDisplayed": false,
-              "VocabId": "504d1590-9cb5-4f67-bdaf-1f174a93c67b"
+              "VocabId": "1555d14f-7576-4b6e-8757-1ec0fc7d2dde"
             },
             {
               "Form": "ね",

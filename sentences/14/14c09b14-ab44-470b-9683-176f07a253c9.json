@@ -15,12 +15,12 @@
     "ParserVersion": "text_analysis_0.1",
     "ParsedWords": [
       {
-        "Variant": "B",
+        "Variant": "S",
         "StartIndex": 0,
         "LengthInTheSentence": 2,
         "IsDisplayed": true,
-        "ParsedForm": "離れる",
-        "VocabId": "4fcb1777-1e38-421b-b039-2b350e44509b"
+        "ParsedForm": "離れ",
+        "VocabId": "7a423ea1-4cb0-45a0-ba68-73b5324a76eb"
       },
       {
         "Variant": "S",
@@ -44,15 +44,15 @@
   "ParsingCase": {
     "Name": "ichidan imperative",
     "Why": "Converted from SentenceAnalysisViewModelWithSelectDataTests.IchidanImperative, against vocab copied by hand, expected the breakdown to display: 離れる | よ.",
-    "VerdictOnTheDisplayedVocab": "verified",
+    "VerdictOnTheDisplayedVocab": "broken",
     "Expected": {
       "ParsedWords": [
         {
-          "Variant": "B",
+          "Variant": "S",
           "StartIndex": 0,
           "IsDisplayed": true,
-          "ParsedForm": "離れる",
-          "VocabId": "4fcb1777-1e38-421b-b039-2b350e44509b"
+          "ParsedForm": "離れ",
+          "VocabId": "7a423ea1-4cb0-45a0-ba68-73b5324a76eb"
         },
         {
           "Variant": "S",
@@ -67,11 +67,11 @@
           "Options": {},
           "DisplayedWords": [
             {
-              "Form": "離れる",
+              "Form": "離れ",
               "StartIndex": 0,
-              "Variant": "B",
+              "Variant": "S",
               "IsEmergencyDisplayed": false,
-              "VocabId": "4fcb1777-1e38-421b-b039-2b350e44509b"
+              "VocabId": "7a423ea1-4cb0-45a0-ba68-73b5324a76eb"
             },
             {
               "Form": "よ",

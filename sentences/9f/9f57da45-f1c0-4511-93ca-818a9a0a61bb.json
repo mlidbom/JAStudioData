@@ -15,12 +15,12 @@
     "ParserVersion": "text_analysis_0.1",
     "ParsedWords": [
       {
-        "Variant": "B",
+        "Variant": "S",
         "StartIndex": 0,
         "LengthInTheSentence": 2,
         "IsDisplayed": true,
-        "ParsedForm": "償う",
-        "VocabId": "04eb94ca-200c-480b-ba83-bc3079bcb71c"
+        "ParsedForm": "償い",
+        "VocabId": "6d5df70c-0148-4225-a449-0556b90f472b"
       },
       {
         "Variant": "S",
@@ -28,7 +28,7 @@
         "LengthInTheSentence": 4,
         "IsDisplayed": true,
         "ParsedForm": "きれない",
-        "VocabId": "eef8a2a5-50b4-4589-8107-a0170b738b40"
+        "VocabId": "0858ee48-e5a8-4b1b-bbc4-7c01a072f34f"
       },
       {
         "Variant": "B",
@@ -44,7 +44,7 @@
         "LengthInTheSentence": 1,
         "IsDisplayed": false,
         "ParsedForm": "きる",
-        "VocabId": "e8f59088-66ef-441d-a107-50ec758941a8"
+        "VocabId": "2f902fd2-f36c-4533-a450-ee2615c59c6f"
       },
       {
         "Variant": "S",
@@ -84,22 +84,22 @@
   "ParsingCase": {
     "Name": "requires masu stem",
     "Why": "Converted from SentenceAnalysisViewModelWithSelectDataTests.RequiresMasuStem, against vocab copied by hand, expected the breakdown to display: 償い | きれない.",
-    "VerdictOnTheDisplayedVocab": "verified",
+    "VerdictOnTheDisplayedVocab": "broken",
     "Expected": {
       "ParsedWords": [
         {
-          "Variant": "B",
+          "Variant": "S",
           "StartIndex": 0,
           "IsDisplayed": true,
-          "ParsedForm": "償う",
-          "VocabId": "04eb94ca-200c-480b-ba83-bc3079bcb71c"
+          "ParsedForm": "償い",
+          "VocabId": "6d5df70c-0148-4225-a449-0556b90f472b"
         },
         {
           "Variant": "S",
           "StartIndex": 2,
           "IsDisplayed": true,
           "ParsedForm": "きれない",
-          "VocabId": "eef8a2a5-50b4-4589-8107-a0170b738b40"
+          "VocabId": "0858ee48-e5a8-4b1b-bbc4-7c01a072f34f"
         },
         {
           "Variant": "B",
@@ -113,7 +113,7 @@
           "StartIndex": 2,
           "IsDisplayed": false,
           "ParsedForm": "きる",
-          "VocabId": "e8f59088-66ef-441d-a107-50ec758941a8"
+          "VocabId": "2f902fd2-f36c-4533-a450-ee2615c59c6f"
         },
         {
           "Variant": "S",
@@ -144,18 +144,19 @@
           },
           "DisplayedWords": [
             {
-              "Form": "償う",
+              "Form": "償い",
               "StartIndex": 0,
-              "Variant": "B",
+              "Variant": "S",
               "IsEmergencyDisplayed": false,
-              "VocabId": "04eb94ca-200c-480b-ba83-bc3079bcb71c"
+              "VocabId": "6d5df70c-0148-4225-a449-0556b90f472b"
             },
             {
               "Form": "きれない",
               "StartIndex": 2,
               "Variant": "S",
+              "ShownAs": "きれず",
               "IsEmergencyDisplayed": false,
-              "VocabId": "eef8a2a5-50b4-4589-8107-a0170b738b40"
+              "VocabId": "0858ee48-e5a8-4b1b-bbc4-7c01a072f34f"
             }
           ]
         },
@@ -165,11 +166,11 @@
           },
           "DisplayedWords": [
             {
-              "Form": "償う",
+              "Form": "償い",
               "StartIndex": 0,
-              "Variant": "B",
+              "Variant": "S",
               "IsEmergencyDisplayed": false,
-              "VocabId": "04eb94ca-200c-480b-ba83-bc3079bcb71c"
+              "VocabId": "6d5df70c-0148-4225-a449-0556b90f472b"
             },
             {
               "Form": "きれる",
